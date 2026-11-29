@@ -1,0 +1,16 @@
+{
+ "schema": "slidechain-operator-authorization-v1",
+ "authorization_source": "",
+ "authorized_by": "",
+ "scope": "",
+ "allowed_operations": [],
+ "reference": "",
+ "recorded_on": "",
+ "recorded_by": "",
+ "config_digest": "97ecbc21026bd634e7a39b180a0925151049dee69bd1177660214d43b4c468c0",
+ "host": "",
+ "run_root": "",
+ "lectures": [],
+ "not_claimed": "",
+ "_instructions": "Copy to production_v2_operator.json and fill every field truthfully from an actual operator instruction. Do not add PI-approval or signature fields: the gate refuses them. Run with SLIDECHAIN_PRODUCTION_AUTHORIZED=OPERATOR-AUTHORIZED-PRODUCTION-V2."
+}

@@ -1,0 +1,97 @@
+{
+ "evidence_class": "LOCAL-MEASURED (private Hardhat EDR); controlled transformations of real L18 records",
+ "build": {
+  "n_subjects": 220,
+  "T_reserialize": {
+   "raw_bytes_differ": 220,
+   "canonical_hash_equal": 220
+  },
+  "per_transform": 10,
+  "seed": 20261028
+ },
+ "chain": {
+  "kind": "LOCAL_PRIVATE_HARDHAT_EDR",
+  "verifier": "verifier-1.0.0",
+  "generated_utc": "2026-10-29T11:17:19.479Z",
+  "versions": 270,
+  "py_js_record_hash_mismatches": 0,
+  "register_wall_ms": 2651.3170099999998,
+  "verify_wall_ms": 1442.5650880000003,
+  "gas_mean": {
+   "Initial": 266018.41818181815,
+   "Revision": 291659.36
+  },
+  "n_gas": {
+   "Initial": 220,
+   "Revision": 50
+  },
+  "verification": {
+   "ok": true,
+   "versionsChecked": 270,
+   "receiptsChecked": 270,
+   "findings": 0,
+   "finding_types": []
+  },
+  "historical_retrieval": {
+   "ok": 90,
+   "bad": 0
+  },
+  "stale_latest": {
+   "detected": 40,
+   "missed": 0
+  },
+  "revert_registered_as_new_version_with_same_record_hash": 0
+ },
+ "by_transform": {
+  "T_drop": {
+   "n": 10,
+   "record_hash_changed": 10,
+   "commitment_changed": 0,
+   "exact_set_changed": 10,
+   "normalized_set_changed": 9,
+   "order_only": 0,
+   "same_record_hash_as_v1": 0,
+   "same_items_and_commitments_as_v1": 0
+  },
+  "T_revert": {
+   "n": 10,
+   "record_hash_changed": 10,
+   "commitment_changed": 0,
+   "exact_set_changed": 10,
+   "normalized_set_changed": 9,
+   "order_only": 0,
+   "same_record_hash_as_v1": 0,
+   "same_items_and_commitments_as_v1": 10
+  },
+  "T_case": {
+   "n": 10,
+   "record_hash_changed": 10,
+   "commitment_changed": 0,
+   "exact_set_changed": 10,
+   "normalized_set_changed": 0,
+   "order_only": 0,
+   "same_record_hash_as_v1": 0,
+   "same_items_and_commitments_as_v1": 0
+  },
+  "T_reorder": {
+   "n": 10,
+   "record_hash_changed": 10,
+   "commitment_changed": 0,
+   "exact_set_changed": 0,
+   "normalized_set_changed": 0,
+   "order_only": 10,
+   "same_record_hash_as_v1": 0,
+   "same_items_and_commitments_as_v1": 0
+  },
+  "T_prompt": {
+   "n": 10,
+   "record_hash_changed": 10,
+   "commitment_changed": 10,
+   "exact_set_changed": 0,
+   "normalized_set_changed": 0,
+   "order_only": 0,
+   "same_record_hash_as_v1": 0,
+   "same_items_and_commitments_as_v1": 0
+  }
+ }
+}

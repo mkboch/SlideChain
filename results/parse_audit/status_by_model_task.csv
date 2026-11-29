@@ -1,0 +1,15 @@
+model,task,in_legacy_four,missing_file,invalid_json,generation_empty,generation_degenerate,template_echo,parse_null,legacy_single_item,accepted_empty,ok_nonempty,unexpected_shape,n_total,usable_complete_container,completion_complete_json,completion_incomplete_json
+OpenGVLab/InternVL3-14B,concepts,True,0,0,208,0,0,0,408,13,488,0,1117,501,501,408
+OpenGVLab/InternVL3-14B,triples,True,0,0,180,0,0,1,462,108,366,0,1117,474,474,463
+Qwen/Qwen2-VL-7B-Instruct,concepts,True,0,0,0,0,0,13,772,16,316,0,1117,332,345,772
+Qwen/Qwen2-VL-7B-Instruct,triples,True,0,0,0,0,534,11,4,401,167,0,1117,568,1107,10
+Qwen/Qwen3-VL-4B-Instruct,concepts,True,0,0,0,0,0,9,934,23,151,0,1117,174,176,941
+Qwen/Qwen3-VL-4B-Instruct,triples,True,0,0,0,0,0,22,553,448,94,0,1117,542,544,573
+llava-hf/llava-onevision-qwen2-7b-ov-hf,concepts,True,42,0,0,0,0,2,713,10,350,0,1117,360,360,715
+llava-hf/llava-onevision-qwen2-7b-ov-hf,triples,True,42,0,0,0,2,5,48,815,205,0,1117,1020,1012,63
+OpenGVLab/InternVL3-8B,concepts,False,0,0,440,643,0,34,0,0,0,0,1117,0,0,677
+OpenGVLab/InternVL3-8B,triples,False,0,0,393,661,0,63,0,0,0,0,1117,0,0,724
+HuggingFaceM4/idefics2-8b,concepts,False,49,0,0,993,0,16,9,25,25,0,1117,50,7,1061
+HuggingFaceM4/idefics2-8b,triples,False,50,0,0,1038,0,5,1,22,1,0,1117,23,1,1066
+Qwen/Qwen3-VL-2B-Instruct,concepts,False,1068,0,0,0,0,1,16,3,29,0,1117,32,32,17
+Qwen/Qwen3-VL-2B-Instruct,triples,False,1068,0,0,0,0,0,17,12,20,0,1117,32,32,17

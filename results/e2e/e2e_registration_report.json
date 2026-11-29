@@ -1,0 +1,91 @@
+{
+ "kind": "LOCAL_PRIVATE_HARDHAT_EDR",
+ "contract": "VersionedProvenanceRegistry v1.1",
+ "verifier": "verifier-2.1.0",
+ "generated_utc": "2026-10-31T06:22:54.730Z",
+ "host": {
+  "cpu": "AMD EPYC 7282 16-Core Processor",
+  "logical_cpus": 64,
+  "node": "v22.10.0",
+  "loadavg_start": [
+   3.69,
+   2.84,
+   1.75
+  ]
+ },
+ "source": {
+  "manifest": "results/e2e/manifest.tsv",
+  "subjects": 4468,
+  "by_model": {
+   "OpenGVLab/InternVL3-14B": 1117,
+   "Qwen/Qwen2-VL-7B-Instruct": 1117,
+   "Qwen/Qwen3-VL-4B-Instruct": 1117,
+   "llava-hf/llava-onevision-qwen2-7b-ov-hf": 1117
+  },
+  "versions_per_subject": 1
+ },
+ "checks": {
+  "py_js_record_hash_mismatches": 0,
+  "commitment_mismatches": 0,
+  "identity_mismatches": 0,
+  "total_versions": 4468,
+  "version_count_not_1": 0,
+  "head_ok": 4468,
+  "head_bad": 0,
+  "retrieval_ok": 4468,
+  "retrieval_bad": 0
+ },
+ "verifier_full": {
+  "ok": true,
+  "complete": true,
+  "eventsObserved": 4468,
+  "totalVersions": 4468,
+  "storageVersions": 4468,
+  "versionsChecked": 4468,
+  "expectedSubjects": 4468,
+  "receiptsChecked": 4468,
+  "logChunks": 4,
+  "findings": 0,
+  "finding_types": []
+ },
+ "negative_controls": {
+  "tampered_record": {
+   "ok": false,
+   "complete": true,
+   "finding_types": [
+    "record_hash_mismatch"
+   ]
+  },
+  "withheld_subject_events": {
+   "ok": false,
+   "complete": false,
+   "finding_types": [
+    "total_events_mismatch",
+    "subjects_missing_from_events"
+   ]
+  }
+ },
+ "gas": {
+  "batch_size": 50,
+  "batches": 90,
+  "total": 1070553676,
+  "per_item_mean": 239604.67233661594,
+  "per_batch_min": 4332792,
+  "per_batch_max": 11990732,
+  "all_status_success": true
+ },
+ "wall_ms": {
+  "deploy": 16.381939999999986,
+  "build_and_check_records": 2411.666354,
+  "register_total": 5918.066325,
+  "batch_p50": 59.31714400000055,
+  "batch_p95": 116.08780500000012,
+  "retrieval_all": 15733.830710000002,
+  "verifier_full": 36741.56297200001
+ },
+ "notes": [
+  "Local private chain: no public-network latency, fees, finality or independent operation is measured.",
+  "Records stay on the server (gitignored store); only hashes are on-chain; the URI is a local store hint.",
+  "Byte integrity and identity only; semantic correctness is not assessed (record field semantic_correctness = not_assessed)."
+ ]
+}

@@ -1,0 +1,12 @@
+attack,attacker_capability,action,note_from_harness
+A1_edit_record,storage attacker,edits the content of a registered record in off-chain storage and updates any unsigned metadata,
+A2_serve_old_version_as_latest,storage attacker,withholds the newest version so that an older version is served as the latest,
+A3_forge_index_entry,storage attacker,forges an index/manifest entry so that it commits to an altered record,
+A4_drop_latest_version,storage attacker,deletes the latest version and its index entry (truncation),
+A5_insider_rewrite_with_valid_key,insider holding the valid signing/registrar key,rewrites an existing version in place and re-signs/re-publishes,
+A5b_insider_appends_malicious_version,insider holding the valid key,"appends a new, well-formed but malicious version",
+A6a_unauthorized_rekey_and_republish,infrastructure operator WITHOUT the legitimate key,wipes history and republishes altered records under a new key; verifier keeps its pinned identity,operator without the legitimate key re-keys and republishes altered history; verifier keeps pinned identity
+A6b_reset_and_republish_with_legitimate_key,operator/insider WITH the legitimate key,wipes history (e.g. chain reset/redeploy) and republishes altered history,operator/insider with the legitimate key (misuse or compromise) wipes and republishes altered history
+A6c_substituted_key_accepted_by_verifier,operator without the key + verifier misconfiguration,"as A6a, but the verifier is persuaded out-of-band to trust the substituted key/registrar","as A6a, but the verifier accepts the substituted key/registrar out-of-band (no pinning); v1's A6 measured this for B2/B3 only"
+A7_incorrect_record_at_publication,honest-but-wrong publisher,a semantically incorrect record is registered correctly at publication time,
+A8_delete_offchain_content,storage attacker,deletes off-chain record content (availability attack),

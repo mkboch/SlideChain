@@ -1,0 +1,61 @@
+backend,trial,component,calls,seconds
+B4,1,JSON-RPC getBlockNumber,1,0.00165858
+B4,1,JSON-RPC getChainId,1,0.001165027
+B4,1,JSON-RPC getCode,1,0.001248945
+B4,1,JSON-RPC getTransactionReceipt,1,0.001281245
+B4,1,JSON-RPC getContractEvents,8,0.806678855
+B4,1,JSON-RPC readContract,31609,48.691231188
+B4,1,verifier computation and scheduling (total minus awaited RPC),,5.528777471
+B5,1,sctlog phase checkpoint (repeat 1),,0.000932
+B5,1,sctlog phase consistency (repeat 1),,0.000687
+B5,1,sctlog phase entries_and_root (repeat 1),,0.027778
+B5,1,sctlog phase histories_and_content (repeat 1),,0.748653
+B5,1,sctlog phase inclusion_proofs (repeat 1),,2.602266
+B4,2,JSON-RPC getBlockNumber,1,0.001633351
+B4,2,JSON-RPC getChainId,1,0.001172577
+B4,2,JSON-RPC getCode,1,0.001180357
+B4,2,JSON-RPC getTransactionReceipt,1,0.001225616
+B4,2,JSON-RPC getContractEvents,8,0.794325322
+B4,2,JSON-RPC readContract,31609,48.480095872
+B4,2,verifier computation and scheduling (total minus awaited RPC),,5.44709571
+B5,2,sctlog phase checkpoint (repeat 1),,0.000899
+B5,2,sctlog phase consistency (repeat 1),,0.001221
+B5,2,sctlog phase entries_and_root (repeat 1),,0.040157
+B5,2,sctlog phase histories_and_content (repeat 1),,0.7304
+B5,2,sctlog phase inclusion_proofs (repeat 1),,2.615869
+B4,3,JSON-RPC getBlockNumber,1,0.001664191
+B4,3,JSON-RPC getChainId,1,0.001167887
+B4,3,JSON-RPC getCode,1,0.001225757
+B4,3,JSON-RPC getTransactionReceipt,1,0.001327206
+B4,3,JSON-RPC getContractEvents,8,0.791302779
+B4,3,JSON-RPC readContract,31609,48.591523389
+B4,3,verifier computation and scheduling (total minus awaited RPC),,5.420210937
+B5,3,sctlog phase checkpoint (repeat 1),,0.000903
+B5,3,sctlog phase consistency (repeat 1),,0.000735
+B5,3,sctlog phase entries_and_root (repeat 1),,0.034757
+B5,3,sctlog phase histories_and_content (repeat 1),,0.642858
+B5,3,sctlog phase inclusion_proofs (repeat 1),,2.579014
+B4,4,JSON-RPC getBlockNumber,1,0.001676622
+B4,4,JSON-RPC getChainId,1,0.001146807
+B4,4,JSON-RPC getCode,1,0.001164797
+B4,4,JSON-RPC getTransactionReceipt,1,0.001289426
+B4,4,JSON-RPC getContractEvents,8,0.819133582
+B4,4,JSON-RPC readContract,31609,47.678327472
+B4,4,verifier computation and scheduling (total minus awaited RPC),,5.384033401
+B5,4,sctlog phase checkpoint (repeat 1),,0.000903
+B5,4,sctlog phase consistency (repeat 1),,0.000736
+B5,4,sctlog phase entries_and_root (repeat 1),,0.033195
+B5,4,sctlog phase histories_and_content (repeat 1),,0.751466
+B5,4,sctlog phase inclusion_proofs (repeat 1),,2.62673
+B4,5,JSON-RPC getBlockNumber,1,0.001624273
+B4,5,JSON-RPC getChainId,1,0.001121588
+B4,5,JSON-RPC getCode,1,0.001242746
+B4,5,JSON-RPC getTransactionReceipt,1,0.001307806
+B4,5,JSON-RPC getContractEvents,8,0.859497609
+B4,5,JSON-RPC readContract,31609,49.54665989
+B4,5,verifier computation and scheduling (total minus awaited RPC),,5.485455064
+B5,5,sctlog phase checkpoint (repeat 1),,0.000618
+B5,5,sctlog phase consistency (repeat 1),,0.000723
+B5,5,sctlog phase entries_and_root (repeat 1),,0.022803
+B5,5,sctlog phase histories_and_content (repeat 1),,0.752218
+B5,5,sctlog phase inclusion_proofs (repeat 1),,2.478928

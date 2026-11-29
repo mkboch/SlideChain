@@ -1,0 +1,36 @@
+{
+ "generated_utc": "2026-10-31T21:58:30Z",
+ "status": "POST-HOC, not pre-registered",
+ "reason": "direct test of the docs/27 v1 inference that M_transcript_only and M_blank_image behave almost identically",
+ "conditions": [
+  "M_transcript_only",
+  "M_blank_image",
+  "M_combined"
+ ],
+ "models": [
+  "Qwen/Qwen2-VL-7B-Instruct",
+  "Qwen/Qwen3-VL-4B-Instruct",
+  "llava-hf/llava-onevision-qwen2-7b-ov-hf"
+ ],
+ "excluded_model": "OpenGVLab/InternVL3-14B (not run; 2-GPU cap)",
+ "sample": "annotations/sampling_manifest_FINAL.csv",
+ "sample_sha256": "1b37e9ec2dba825634fd93f38a62d43499b04157e5ed6286633a4936dd22cf2e",
+ "raw_records_read": 2898,
+ "raw_records_tree_sha256": "0beee5b3a51d87937dd7bf24c04a2f7e8cd41cc4e2298d67202199b54f2c0607",
+ "tree_definition": "SHA-256 over '<sha256>  <relpath>\\n' lines of every generation file read, sorted",
+ "item_identity": "metric spec v1.0 (concepts: normalized term; triples: normalized s-p-o; empty-empty distance 0)",
+ "eligibility": [
+  "ok_empty",
+  "ok_nonempty"
+ ],
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261028,
+  "cluster": "lecture"
+ },
+ "script_sha256": "dcf2ab36ba0b21d07764fd93584dcd72791005838d3f63017c5fa99ac64aa079",
+ "analyzer_sha256": "b060681a025398dbdb5256fcc566c24683086b44e92929b38fc22903e88c688d",
+ "outputs_sha256": {
+  "transcript_vs_blank.csv": "911b43fb6c11b593227ffd45e7bb257369e80e2031d09e2e381201c2d477288f"
+ }
+}

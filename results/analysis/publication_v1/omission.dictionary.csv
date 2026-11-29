@@ -1,0 +1,18 @@
+column,definition
+task,task
+identity,item identity
+itemset,item set
+baseline,single model B
+role,primary or supplementary
+n_slides,slides
+n_baseline_ineligible,slides excluded because B is ineligible
+n_union_empty_undefined,"slides with empty union (undefined, not 0)"
+n_defined,denominator for macro
+macro,mean over defined slides of |U\B|/|U| (union-relative lexical omission; NOT recall)
+macro_ci_low,lecture-cluster 95% CI
+macro_ci_high,same
+micro,sum|U\B| / sum|U|
+micro_ci_low,same
+micro_ci_high,same
+sum_union,sum |U| over defined slides
+sum_omitted,sum |U\B|

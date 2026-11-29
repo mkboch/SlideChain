@@ -1,0 +1,6 @@
+backend,backend_short,K0_detected_or_prevented,K1_detected_or_prevented,K0_prevented,K1_prevented,n_attacks,not_detected_at_K1,not_detected_at_K0
+B1_unsigned_hash_manifest,B1,1,9,0,0,11,A5b;A7,A1;A2;A3;A4;A5;A5b;A6a;A6b;A6c;A7
+B2_signed_hash_chained_log,B2,4,9,0,0,11,A5b;A7,A2;A4;A5;A5b;A6b;A6c;A7
+B3_ssh_signed_git,B3,4,9,0,0,11,A5b;A7,A2;A4;A5;A5b;A6b;A6c;A7
+B4_versioned_registry_private_local_chain,B4,7,9,1,1,11,A5b;A7,A5b;A6b;A6c;A7
+B5_witnessed_transparency_log,B5,6,9,0,0,11,A5b;A7,A5;A5b;A6b;A6c;A7

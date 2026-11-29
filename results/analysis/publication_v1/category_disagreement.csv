@@ -1,0 +1,4 @@
+itemset,n_term_matched_pairs,n_category_differs,share,ci_low,ci_high
+primary,25160,7956,0.316216,0.278758,0.357029
+S1,24743,7559,0.305501,0.269726,0.344946
+S2,22220,6785,0.305356,0.26811,0.346477

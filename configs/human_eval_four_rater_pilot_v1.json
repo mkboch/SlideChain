@@ -1,0 +1,37 @@
+{
+ "schema": "slidechain-human-eval-four-rater-pilot-v1",
+ "declared_utc": "2026-11-01T18:00:00Z",
+ "declared_before_any_label": true,
+ "status": "DESIGN of a four-participant independent evaluation of the 48-slide preliminary pilot. No participant has been recruited and no label exists. Packages are TEMPLATE-ONLY: lecture-derived text (item text, categories, pair text), slide images and transcripts are withheld until permissions D2, D3 and D7 and the human-subjects determination are on file.",
+ "protocol": ["annotations/handbook.md v0.2", "annotations/adjudication_protocol.md v0.2", "annotations/expert_protocol_v0.3_addendum.md", "annotations/four_rater_pilot_addendum_v1.md"],
+ "handbook_version": "handbook-v0.2",
+ "schema_base": "annotations/schema/annotation_schema.json (annotation-schema-v0.2)",
+ "sample": {"manifest": "annotations/expert_pilot_manifest_v1.csv", "n_slides": 48, "role": "pilot_preliminary"},
+ "participants": ["P01", "P02", "P03", "P04"],
+ "output_filenames": {"P01": "output1.csv", "P02": "output2.csv", "P03": "output3.csv", "P04": "output4.csv"},
+ "identical_rows_for_all_participants": "every participant receives the same row IDs, in the same order, with the same withheld or released content; only participant_id differs",
+ "task_b_items": "the model-blind pooled rows of annotations/sheets/concept_items.csv and triple_items.csv (scripts/build_annotation_sheets.py, seed 20261031) for the 48 pilot slides, in sheet order; item IDs unchanged; model identities stay in annotations/sealed/item_model_key.json",
+ "task_a_slots": {"concept": 15, "relation": 10, "rule": "fixed empty slots per slide (handbook §4 limits); unused slots stay blank"},
+ "task_c_pairs": {
+  "universe": "unordered pairs of distinct pooled items on the same pilot slide and task (concepts with concepts, triples with triples)",
+  "text_inputs": "concept norm(term); triple elements norm(s), norm_predicate(p), norm(o), as in configs/embedding_matching_sensitivity_v1.json",
+  "proposers": {
+   "concepts": {"M1": "configs/lexical_matching_sensitivity_v1.json M1 token-normalised key equality", "M2": "char-trigram Dice >= 0.8 (metrics.char_ngram_similarity)",
+                "E": "all-mpnet-base-v2 (pinned revision) cosine >= 0.85, the predeclared reference threshold"},
+   "triples": {"M1": "M1 key equality on s, p and o", "M2": "Dice >= 0.8 on each of s, p and o", "T_pred_strict": "configs/embedding_matching_sensitivity_v1.json at tau 0.85",
+               "T_emb_so": "same file, tau 0.85 (predicate ignored)", "T_emb_full": "same file, tau 0.85 (unguarded whole triple)"}
+  },
+  "proposed_stratum": "pairs admitted by at least one proposer; per slide and task, all if <= 10, otherwise a simple random sample without replacement of 10",
+  "control_stratum": "pairs admitted by no proposer; per slide and task, a simple random sample without replacement of 2 (all if fewer)",
+  "seed": 20261102,
+  "inclusion_probabilities": "pi = n / N within each slide x task x stratum, recorded in the sealed pair key",
+  "presentation": "pairs shuffled per slide (seeded); item order within a pair randomised (seeded); proposer and stratum hidden from participants (annotations/sealed/pair_source_key_v1.json)",
+  "schema_source_value": "model_vs_model",
+  "reference_pairs": "model item <-> reference item pairs are a SECOND STAGE after the reference inventory is adjudicated (addendum §6); not in these packages"
+ },
+ "content_columns_withheld": ["item", "categories_proposed", "s", "p", "o", "item_a", "item_b"],
+ "content_release_gate": "annotations/oversight/content_release_authorization.json with every required field completed by the PI (scripts/build_human_eval_packages.py --fill-content refuses otherwise)",
+ "agreement": {"primary": "Krippendorff's alpha (nominal) across the four participants, per field, unsure and blank excluded and counted", "secondary": "Cohen's kappa for each of the 6 participant pairs and their mean; percent agreement", "derived": "alpha on concept_positive / triple_positive (schema v0.2 positive definitions) and on Task C equivalent vs not", "uncertainty": "lecture-cluster bootstrap, B = 10000, seed 20261028", "timing": "computed after receipt hashing and BEFORE adjudication"},
+ "adjudication": {"automatic": "a field is final without adjudication only when all four participants gave the same non-unsure label (rationale 'unanimous')", "otherwise": "the adjudicator sees the four labels under shuffled rater letters (no participant identity, no model identity) and records final_label and rationale_code in {majority_upheld, minority_upheld, none_correct, ambiguous_guideline, unresolved}"},
+ "labelling_rule": "every result is labelled 'preliminary pilot (48 slides)' (v0.3 addendum §3)"
+}

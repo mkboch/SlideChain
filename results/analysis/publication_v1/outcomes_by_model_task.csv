@@ -1,0 +1,17 @@
+model,task,scope,n_records,harness_error,completed_eos,hit_token_limit,json_valid,schema_valid,ok_nonempty,ok_empty,truncated,invalid_json,schema_invalid,empty_answer,not_parsed,eligible,items_raw,items_schema_valid,items_permitted,items_grounded,items_duplicate,records_exceeding_item_cap
+OpenGVLab/InternVL3-14B,concepts,all_final,1117,0,1117,0,1116,1116,1113,3,0,1,0,0,0,1116,12643,12641,12571,9489,45,5
+OpenGVLab/InternVL3-14B,concepts,first_attempt,1117,0,1117,0,1116,1116,1113,3,0,1,0,0,0,1116,12643,12641,12571,9489,45,5
+OpenGVLab/InternVL3-14B,triples,all_final,1117,0,1117,0,1117,1117,1111,6,0,0,0,0,0,1117,6625,6620,4797,4468,3,10
+OpenGVLab/InternVL3-14B,triples,first_attempt,1117,0,1117,0,1117,1117,1111,6,0,0,0,0,0,1117,6625,6620,4797,4468,3,10
+Qwen/Qwen2-VL-7B-Instruct,concepts,all_final,1117,0,871,246,861,861,861,0,246,10,0,0,0,861,7128,7126,7027,5717,448,60
+Qwen/Qwen2-VL-7B-Instruct,concepts,first_attempt,1117,0,871,246,861,861,861,0,246,10,0,0,0,861,7128,7126,7027,5717,448,60
+Qwen/Qwen2-VL-7B-Instruct,triples,all_final,1117,0,1116,1,1106,1106,1103,3,1,10,0,0,0,1106,8388,8388,7030,6331,3130,38
+Qwen/Qwen2-VL-7B-Instruct,triples,first_attempt,1117,0,1116,1,1106,1106,1103,3,1,10,0,0,0,1106,8388,8388,7030,6331,3130,38
+Qwen/Qwen3-VL-4B-Instruct,concepts,all_final,1117,0,1116,1,1102,1102,1098,4,1,14,0,0,0,1102,13870,13868,13858,10515,87,26
+Qwen/Qwen3-VL-4B-Instruct,concepts,first_attempt,1117,0,1116,1,1102,1102,1098,4,1,14,0,0,0,1102,13870,13868,13858,10515,87,26
+Qwen/Qwen3-VL-4B-Instruct,triples,all_final,1117,0,1117,0,1116,1116,1040,76,0,1,0,0,0,1116,7775,7773,7082,3864,103,17
+Qwen/Qwen3-VL-4B-Instruct,triples,first_attempt,1117,0,1117,0,1116,1116,1040,76,0,1,0,0,0,1116,7775,7773,7082,3864,103,17
+llava-hf/llava-onevision-qwen2-7b-ov-hf,concepts,all_final,1117,0,1024,93,1014,1014,1011,3,93,10,0,0,0,1014,9188,9188,8947,8150,325,126
+llava-hf/llava-onevision-qwen2-7b-ov-hf,concepts,first_attempt,1117,0,1024,93,1014,1014,1011,3,93,10,0,0,0,1014,9188,9188,8947,8150,325,126
+llava-hf/llava-onevision-qwen2-7b-ov-hf,triples,all_final,1117,0,1040,77,1034,1034,1009,25,77,6,0,0,0,1034,8363,8361,5074,6416,1880,178
+llava-hf/llava-onevision-qwen2-7b-ov-hf,triples,first_attempt,1117,0,1040,77,1034,1034,1009,25,77,6,0,0,0,1034,8363,8361,5074,6416,1880,178

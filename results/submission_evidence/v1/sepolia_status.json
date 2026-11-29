@@ -1,0 +1,12 @@
+{
+ "phase": "D (independently operated chain experiment)",
+ "status": "NOT RUN",
+ "checked_utc": "2026-11-01T01:12:43Z",
+ "test_address": "0xc8120ebdF56710411cD3143dfa4956f8782B0159",
+ "balance_wei": {"https://ethereum-sepolia-rpc.publicnode.com": 0, "https://1rpc.io/sepolia": "no balance answer (chainId answered 0xaa36a7)"},
+ "latest_block_seen": {"https://ethereum-sepolia-rpc.publicnode.com": 12037633, "https://1rpc.io/sepolia": 12037632},
+ "blocker": "the dedicated test-only address holds no faucet-issued test ETH; public faucets require a human account action (login, captcha, browser proof-of-work or a mainnet balance) that was not performed or bypassed",
+ "ready": "guarded script chain/sepolia/sepolia_experiment.js (chainId 11155111 only, <= 50 tx, refuses keys holding > 0.1 ETH, synthetic records only); two RPC endpoints; key file outside the repository (never read or logged by this check)",
+ "what_a_run_would_show": "deployment, inclusion, successive versions, historical retrieval, verifier-held registrar policy, cross-RPC consistency, confirmation time; NOT mainnet finality and NOT superiority over witnessed logs",
+ "secrets": "only the public address and read-only RPC calls (eth_chainId, eth_getBalance, eth_blockNumber) were used"
+}

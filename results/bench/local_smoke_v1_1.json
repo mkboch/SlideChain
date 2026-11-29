@@ -1,0 +1,181 @@
+{
+ "kind": "LOCAL_PRIVATE_HARDHAT_EDR_AUTOMINE",
+ "caveat": "Not representative of public L1/L2 confirmation, finality, fees or contention.",
+ "started": "2026-10-29T01:02:38.022Z",
+ "host": "axis1",
+ "cpu": "AMD EPYC 7282 16-Core Processor",
+ "n_cpus": 64,
+ "loadavg_start": [
+  3.08,
+  2.1,
+  1.31
+ ],
+ "node": "v22.10.0",
+ "deps": {
+  "@nomicfoundation/hardhat-network-helpers": "3.0.3",
+  "@nomicfoundation/hardhat-node-test-runner": "3.0.7",
+  "@nomicfoundation/hardhat-viem": "3.0.1",
+  "hardhat": "3.0.17",
+  "viem": "2.41.2"
+ },
+ "params": {
+  "N": 40,
+  "TRIALS": 1,
+  "CONC": [
+   4,
+   16
+  ],
+  "BATCH": [
+   10,
+   50
+  ],
+  "STALE_FRACTION": 0.05,
+  "SEED": 20261028
+ },
+ "runs": [
+  {
+   "mode": "sequential",
+   "trial": 1,
+   "wall_start": "2026-10-29T01:02:38.681Z",
+   "n": 40,
+   "wall_ms": 513.4897459999997,
+   "throughput_per_s": 77.89834229718001,
+   "latency_ms": {
+    "n": 40,
+    "mean": 10.73220627500002,
+    "p50": 9.79967099999999,
+    "p95": 14.758362000000034,
+    "max": 33.20808699999998,
+    "sd": 3.9862711618716067
+   },
+   "gas": {
+    "n": 40,
+    "mean": 266518.3,
+    "p50": 266089,
+    "p95": 266101,
+    "max": 283189,
+    "sd": 2703.480816110394
+   },
+   "retries": 2,
+   "failures": 0
+  },
+  {
+   "mode": "concurrent_k4",
+   "trial": 1,
+   "wall_start": "2026-10-29T01:02:39.256Z",
+   "n": 40,
+   "wall_ms": 217.69425499999988,
+   "throughput_per_s": 183.7439394071287,
+   "latency_ms": {
+    "n": 40,
+    "mean": 17.807843700000024,
+    "p50": 16.475494000000253,
+    "p95": 23.343305999999757,
+    "max": 29.487974000000122,
+    "sd": 3.716227133599275
+   },
+   "gas": {
+    "n": 40,
+    "mean": 266518.3,
+    "p50": 266089,
+    "p95": 266101,
+    "max": 283189,
+    "sd": 2703.480816110394
+   },
+   "retries": 1,
+   "failures": 0
+  },
+  {
+   "mode": "concurrent_k16",
+   "trial": 1,
+   "wall_start": "2026-10-29T01:02:39.534Z",
+   "n": 40,
+   "wall_ms": 205.03063199999997,
+   "throughput_per_s": 195.0927995968915,
+   "latency_ms": {
+    "n": 40,
+    "mean": 63.88565657500004,
+    "p50": 64.79107999999997,
+    "p95": 78.46530299999995,
+    "max": 79.10675600000013,
+    "sd": 12.962864183244717
+   },
+   "gas": {
+    "n": 40,
+    "mean": 266518.3,
+    "p50": 266089,
+    "p95": 266101,
+    "max": 283189,
+    "sd": 2703.480816110394
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  {
+   "mode": "batched_b10",
+   "trial": 1,
+   "wall_start": "2026-10-29T01:02:39.805Z",
+   "n": 40,
+   "wall_ms": 123.03336500000023,
+   "throughput_per_s": 325.1150612681359,
+   "batch_latency_ms": {
+    "n": 4,
+    "mean": 29.046415499999966,
+    "p50": 24.344164999999975,
+    "p95": 32.931329000000005,
+    "max": 34.80227100000002,
+    "sd": 5.619090975681529
+   },
+   "gas_per_item": {
+    "n": 4,
+    "mean": 241289.2,
+    "p50": 240864.7,
+    "p95": 240869.5,
+    "max": 242560.3,
+    "sd": 847.4052867430024
+   },
+   "failures": 0
+  },
+  {
+   "mode": "batched_b50",
+   "trial": 1,
+   "wall_start": "2026-10-29T01:02:39.984Z",
+   "n": 40,
+   "wall_ms": 103.01646600000004,
+   "throughput_per_s": 388.2874413494245,
+   "batch_latency_ms": {
+    "n": 1,
+    "mean": 97.12529499999982,
+    "p50": 97.12529499999982,
+    "p95": 97.12529499999982,
+    "max": 97.12529499999982,
+    "sd": 0
+   },
+   "gas_per_item": {
+    "n": 1,
+    "mean": 239135.05,
+    "p50": 239135.05,
+    "p95": 239135.05,
+    "max": 239135.05,
+    "sd": 0
+   },
+   "failures": 0
+  },
+  {
+   "mode": "version_chain_audit",
+   "trial": 1,
+   "slides": 50,
+   "versions_per_slide": 5,
+   "versions_checked": 250,
+   "broken_links": 0,
+   "audit_wall_ms": 1062.126639,
+   "per_version_ms": 4.248569036000001
+  }
+ ],
+ "loadavg_end": [
+  3.07,
+  2.12,
+  1.32
+ ],
+ "finished": "2026-10-29T01:02:43.768Z"
+}

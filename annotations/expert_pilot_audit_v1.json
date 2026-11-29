@@ -1,0 +1,60 @@
+{
+ "n_pilot": 48,
+ "seed": 20261101,
+ "phase2_cells": {
+  "image_rich|failure": {
+   "N_h": 17,
+   "n_h": 5
+  },
+  "image_rich|non_failure": {
+   "N_h": 34,
+   "n_h": 10
+  },
+  "mathematical|failure": {
+   "N_h": 15,
+   "n_h": 5
+  },
+  "mathematical|non_failure": {
+   "N_h": 14,
+   "n_h": 4
+  },
+  "other|failure": {
+   "N_h": 16,
+   "n_h": 5
+  },
+  "other|non_failure": {
+   "N_h": 29,
+   "n_h": 9
+  },
+  "text_heavy|failure": {
+   "N_h": 11,
+   "n_h": 3
+  },
+  "text_heavy|non_failure": {
+   "N_h": 25,
+   "n_h": 7
+  }
+ },
+ "lectures_covered": 21,
+ "failure_stratum_slides": 18,
+ "min_pi": 0.014107,
+ "max_pi": 0.333333,
+ "sum_weights_est_frame_size": 1194.1,
+ "weighted_content_type_share": {
+  "image_rich": 0.187,
+  "mathematical": 0.071,
+  "other": 0.496,
+  "text_heavy": 0.246
+ },
+ "unweighted_content_type_share": {
+  "image_rich": 0.312,
+  "mathematical": 0.188,
+  "other": 0.292,
+  "text_heavy": 0.208
+ },
+ "weighted_failure_share": {
+  "false": 0.678,
+  "true": 0.322
+ },
+ "statement": "Preliminary pilot. Sample-level results are reported unweighted; corpus-level estimates use 1/pi (Hajek) with lecture-clustered uncertainty. Not a substitute for the full 161-slide double annotation."
+}

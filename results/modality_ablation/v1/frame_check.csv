@@ -1,0 +1,7 @@
+model,task,n_pairs,n_both_eligible,answer_bytes_equal,status_equal,eligible_combined,eligible_primary,mean_jaccard_distance,ci_low,ci_high,share_identical_sets
+Qwen/Qwen2-VL-7B-Instruct,concepts,161,97,48,128,115,112,0.24287,0.172576,0.300899,0.453608
+Qwen/Qwen2-VL-7B-Instruct,triples,161,159,51,160,160,159,0.416762,0.35973,0.47658,0.433962
+Qwen/Qwen3-VL-4B-Instruct,concepts,161,157,25,160,157,158,0.270591,0.227007,0.312344,0.292994
+Qwen/Qwen3-VL-4B-Instruct,triples,161,159,36,155,159,160,0.387656,0.331784,0.449984,0.314465
+llava-hf/llava-onevision-qwen2-7b-ov-hf,concepts,161,140,51,149,144,148,0.201443,0.162258,0.244067,0.457143
+llava-hf/llava-onevision-qwen2-7b-ov-hf,triples,161,147,67,150,152,153,0.332468,0.269955,0.390775,0.503401

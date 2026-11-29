@@ -1,0 +1,6 @@
+mode,trials,n_per_trial,gas_per_registration_mean,gas_per_registration_sd_within_trial_mean,gas_min_mean,gas_max,evidence_class
+sequential,5,1117,266314.7,546.0,266101.0,283189,LOCAL-MEASURED (private Hardhat EDR)
+concurrent_k4,5,1117,266314.7,545.9,266101.0,283189,LOCAL-MEASURED (private Hardhat EDR)
+concurrent_k16,5,1117,266314.7,546.0,266101.0,283189,LOCAL-MEASURED (private Hardhat EDR)
+batched_b10,5,1117,241095.4,237.9,241074.7,242560.3,LOCAL-MEASURED (private Hardhat EDR)
+batched_b50,5,1117,238841.7,241.8,238823.7,239869.29411764705,LOCAL-MEASURED (private Hardhat EDR)

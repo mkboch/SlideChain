@@ -1,0 +1,56 @@
+=== RUN   TestVersionKeyMatchesRegistry
+--- PASS: TestVersionKeyMatchesRegistry (0.00s)
+=== RUN   TestHonestLogVerifies
+I1129 13:34:58.781032 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestHonestLogVerifies4070981785/001" (this should only happen ONCE per log!)
+I1129 13:34:58.785637 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:58.941134 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestHonestLogVerifies (0.26s)
+=== RUN   TestWrongKeyIsBadSignature
+I1129 13:34:59.025084 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestWrongKeyIsBadSignature2610994928/001" (this should only happen ONCE per log!)
+I1129 13:34:59.029140 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.155749 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestWrongKeyIsBadSignature (0.14s)
+=== RUN   TestTamperedEntryBundleBreaksRootAndInclusion
+I1129 13:34:59.164282 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestTamperedEntryBundleBreaksRootAndInclusion597877131/001" (this should only happen ONCE per log!)
+I1129 13:34:59.167566 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.290188 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestTamperedEntryBundleBreaksRootAndInclusion (0.14s)
+=== RUN   TestConsistencyAppendRollbackFork
+I1129 13:34:59.299772 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestConsistencyAppendRollbackFork770483430/001" (this should only happen ONCE per log!)
+I1129 13:34:59.303158 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.435096 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+I1129 13:34:59.553740 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+I1129 13:34:59.561309 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestConsistencyAppendRollbackFork770483430/004" (this should only happen ONCE per log!)
+I1129 13:34:59.565040 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.691583 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+I1129 13:34:59.701135 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestConsistencyAppendRollbackFork770483430/005" (this should only happen ONCE per log!)
+I1129 13:34:59.705072 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.830720 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestConsistencyAppendRollbackFork (0.54s)
+=== RUN   TestMissingWitnessCosignature
+I1129 13:34:59.841262 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestMissingWitnessCosignature1280543443/001" (this should only happen ONCE per log!)
+I1129 13:34:59.844197 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:34:59.970307 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestMissingWitnessCosignature (0.14s)
+=== RUN   TestIncompleteOrUnavailableLogData
+I1129 13:34:59.984788 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestIncompleteOrUnavailableLogData1433788057/001" (this should only happen ONCE per log!)
+I1129 13:34:59.988813 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:35:00.138858 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestIncompleteOrUnavailableLogData (0.17s)
+=== RUN   TestBrokenParentLinkRecorded
+I1129 13:35:00.150928 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestBrokenParentLinkRecorded2254341030/001" (this should only happen ONCE per log!)
+I1129 13:35:00.154582 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:35:00.280724 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestBrokenParentLinkRecorded (0.14s)
+=== RUN   TestWitnessCosignaturePresentAndFreshness
+I1129 13:35:00.288962 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestWitnessCosignaturePresentAndFreshness1496433327/001" (this should only happen ONCE per log!)
+I1129 13:35:00.292322 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:35:00.413741 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestWitnessCosignaturePresentAndFreshness (2.24s)
+=== RUN   TestLeafWithWrongVersionKey
+I1129 13:35:02.527739 3243426 files.go:496] Initializing directory for POSIX log at "<TMPDIR>/TestLeafWithWrongVersionKey2485199445/001" (this should only happen ONCE per log!)
+I1129 13:35:02.531889 3243426 append_lifecycle.go:732] Failed to fetch old checkpoint: file does not exist
+I1129 13:35:02.659378 3243426 await.go:115] PublicationAwaiter exiting due to context completion
+--- PASS: TestLeafWithWrongVersionKey (0.14s)
+PASS
+ok  	slidechain/tlog/cmd/sctlog	4.043s

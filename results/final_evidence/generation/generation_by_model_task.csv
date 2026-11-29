@@ -1,0 +1,9 @@
+model,model_short,task,revision,n_attempts,ok_nonempty,ok_empty,truncated,invalid_json,schema_invalid,empty_answer,harness_error,eligible,failed,eligible_rate,failure_rate,truncation_rate,hit_token_limit_recomputed,hit_token_limit_but_valid_json,status_disagreements_vs_stored
+OpenGVLab/InternVL3-14B,InternVL3-14B,concepts,419aa10d2db7da6c64382ad3124f79a60cec42aa,1117,1113,3,0,1,0,0,0,1116,1,0.9991047449,0.0008952551,0.0,0,0,0
+OpenGVLab/InternVL3-14B,InternVL3-14B,triples,419aa10d2db7da6c64382ad3124f79a60cec42aa,1117,1111,6,0,0,0,0,0,1117,0,1.0,0.0,0.0,0,0,0
+Qwen/Qwen2-VL-7B-Instruct,Qwen2-VL-7B,concepts,eed13092ef92e448dd6875b2a00151bd3f7db0ac,1117,861,0,246,10,0,0,0,861,256,0.7708146822,0.2291853178,0.2202327663,246,0,0
+Qwen/Qwen2-VL-7B-Instruct,Qwen2-VL-7B,triples,eed13092ef92e448dd6875b2a00151bd3f7db0ac,1117,1103,3,1,10,0,0,0,1106,11,0.9901521934,0.0098478066,0.0008952551,1,0,0
+Qwen/Qwen3-VL-4B-Instruct,Qwen3-VL-4B,concepts,ebb281ec70b05090aa6165b016eac8ec08e71b17,1117,1098,4,1,14,0,0,0,1102,15,0.9865711728,0.0134288272,0.0008952551,1,0,0
+Qwen/Qwen3-VL-4B-Instruct,Qwen3-VL-4B,triples,ebb281ec70b05090aa6165b016eac8ec08e71b17,1117,1040,76,0,1,0,0,0,1116,1,0.9991047449,0.0008952551,0.0,0,0,0
+llava-hf/llava-onevision-qwen2-7b-ov-hf,LLaVA-OV-7B,concepts,0d50680527681998e456c7b78950205bedd8a068,1117,1011,3,93,10,0,0,0,1014,103,0.9077887198,0.0922112802,0.0832587287,93,0,0
+llava-hf/llava-onevision-qwen2-7b-ov-hf,LLaVA-OV-7B,triples,0d50680527681998e456c7b78950205bedd8a068,1117,1009,25,77,6,0,0,0,1034,83,0.9256938227,0.0743061773,0.0689346464,77,0,0

@@ -1,0 +1,17 @@
+{
+ "schema": "slidechain-lexical-matching-sensitivity-v1",
+ "declared_utc": "2026-11-01T01:14:05Z",
+ "declared_before_outcomes": true,
+ "status": "SENSITIVITY of a lexical statistic; not semantic correctness, not expert-validated equivalence",
+ "estimand_family": "slide-macro mean pairwise distance over the 6 model pairs, complete case (all 4 models eligible), itemset primary (schema-valid), lecture-cluster bootstrap B = 10000, seed 20261028 (identical to the primary analysis)",
+ "primary_unchanged": "M0 must reproduce 0.701 (concepts) and 0.957 (triples) from results/analysis/publication_v1 before any other method is reported; these remain the primary exact-set estimands",
+ "methods": {
+  "M0_exact": "metric spec v1.0: concepts by norm(term); triples by norm(s), norm_predicate(p), norm(o); Jaccard distance; both empty -> 0",
+  "M1_token_normalized": "M0 keys further mapped token-wise: lowercase norm-v1 text split on whitespace; drop tokens in the fixed English stopword list below; strip one trailing 's' from tokens longer than 3 characters not ending in 'ss'; tokens sorted; then exact Jaccard",
+  "M2_char_trigram_dice_0_8": "metric spec v1.0 section 9 candidate_alignment (char-trigram Dice >= 0.8, exact first, one-to-one greedy, no transitive merging); concepts on the M0 term key; triples matched only when s, p and o EACH reach Dice >= 0.8; distance = 1 - m / (|A| + |B| - m); both empty -> 0",
+  "M3_embedding": "NOT RUN: no validated sentence-similarity model is installed (the cached PubMedBERT is a masked-LM encoder, not trained for similarity); no threshold could be justified before outcomes"
+ },
+ "stopwords": ["a","an","the","of","in","on","for","to","and","or","with","by","as","at","from","is","are","be","its","this","that"],
+ "thresholds_fixed": {"M2_dice": 0.8},
+ "validation": "Not validated against expert equivalence judgements: none exist. A matched pair is a lexical CANDIDATE only. Validation plan: compare M1/M2 decisions with adjudicated equivalence on the expert sample when available (precision/recall of the matcher)."
+}

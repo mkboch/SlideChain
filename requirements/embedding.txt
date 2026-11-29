@@ -1,0 +1,11 @@
+# Environment of results/analysis/embedding_sensitivity_v1 (Python 3.10.20, CPU fp32)
+sentence-transformers==3.0.1
+transformers==4.57.6
+torch==2.4.0
+scipy==1.15.3
+numpy==1.26.4
+matplotlib==3.10.9
+datasets==2.21.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.7.0

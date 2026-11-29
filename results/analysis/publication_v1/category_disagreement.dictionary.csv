@@ -1,0 +1,7 @@
+column,definition
+itemset,item set
+n_term_matched_pairs,"denominator: (slide, model pair, normalised term) present in both models"
+n_category_differs,pairs whose sets of normalised categories for that term are not equal
+share,n_category_differs / n_term_matched_pairs
+ci_low,lecture-cluster 95% CI
+ci_high,same

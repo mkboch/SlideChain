@@ -1,0 +1,3 @@
+model,revision,n_texts_in_cache,n_reencoded,min_cosine_fresh_vs_cache,mean_cosine_fresh_vs_cache,max_abs_component_diff,sample_rule
+sentence-transformers/all-mpnet-base-v2,e8c3b32edf5434bc2275fc9bab85f82640a19130,45718,400,0.9999998212,1.0,1.118e-07,first 400 cached texts by sha256(text)
+BAAI/bge-base-en-v1.5,a5beb1e3e68b9ab74eb54cfd186867f64f240e1a,45718,400,0.9999998212,1.0,2.086e-07,first 400 cached texts by sha256(text)

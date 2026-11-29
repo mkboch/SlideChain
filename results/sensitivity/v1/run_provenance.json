@@ -1,0 +1,36 @@
+{
+ "script_sha256": "9ac619725a1fd40b2e955f6d9361df31c6b59a4fa9203be7502ec1a190238045",
+ "primary": [
+  "results/runs/qual_L18_v1_1",
+  "results/runs/prod_v2/L1",
+  "results/runs/prod_v2/L2",
+  "results/runs/prod_v2/L3",
+  "results/runs/prod_v2/L4",
+  "results/runs/prod_v2/L5",
+  "results/runs/prod_v2/L6",
+  "results/runs/prod_v2/L7",
+  "results/runs/prod_v2/L8",
+  "results/runs/prod_v2/L9",
+  "results/runs/prod_v2/L10",
+  "results/runs/prod_v2/L11",
+  "results/runs/prod_v2/L12",
+  "results/runs/prod_v2/L13",
+  "results/runs/prod_v2/L14",
+  "results/runs/prod_v2/L15",
+  "results/runs/prod_v2/L16",
+  "results/runs/prod_v2/L17",
+  "results/runs/prod_v2/L19",
+  "results/runs/prod_v2/L20",
+  "results/runs/prod_v2/L21",
+  "results/runs/prod_v2/L22",
+  "results/runs/prod_v2/L23"
+ ],
+ "sens": "results/runs/sens_v1",
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261028,
+  "unit": "lecture"
+ },
+ "generated_utc": "2026-10-30T21:48:18Z",
+ "note": "sensitivity results; never pooled with the frozen primary analysis"
+}

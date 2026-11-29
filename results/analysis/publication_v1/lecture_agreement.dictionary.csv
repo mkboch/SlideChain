@@ -1,0 +1,11 @@
+column,definition
+task,task
+identity,item identity
+itemset,item set
+lecture,lecture
+n_slides,slides in lecture
+n_slides_npairs6,slides where all 4 models are eligible
+slide_macro_dispersion_npairs6,mean per-slide dispersion over those slides
+mean_union_breadth_all4,mean union breadth over slides with 4 eligible models (descriptive)
+omission_macro_internvl_baseline,"union-relative lexical omission, macro, baseline InternVL3-14B (spec §7)"
+omission_n_defined,denominator for the omission column

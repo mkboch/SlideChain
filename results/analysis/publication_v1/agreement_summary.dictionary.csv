@@ -1,0 +1,11 @@
+column,definition
+task,task
+identity,item identity
+itemset,item set
+statistic,see docs/04 §6; union breadth is descriptive only
+n_units,denominator: slides (or model pairs for pair-weighted / pair_distance)
+point,estimate over all units
+ci_low,"lecture-cluster bootstrap percentile 95% CI (B=n_boot, seed 20261028)"
+ci_high,same
+n_clusters,lectures
+n_undefined_replicates,bootstrap replicates with no defined value

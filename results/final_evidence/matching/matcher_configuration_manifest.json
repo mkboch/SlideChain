@@ -1,0 +1,72 @@
+{
+ "lexical_config": "configs/lexical_matching_sensitivity_v1.json",
+ "lexical_config_declared_utc": "2026-11-01T01:14:05Z",
+ "embedding_config": "configs/embedding_matching_sensitivity_v1.json",
+ "embedding_config_declared_utc": "2026-11-01T03:01:58Z",
+ "declared_before_outcomes": true,
+ "models": {
+  "primary": {
+   "id": "sentence-transformers/all-mpnet-base-v2",
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "license": "apache-2.0",
+   "why": "widely used general-purpose sentence-similarity model trained with a contrastive objective on >1B sentence pairs; standard sentence-transformers mean pooling + L2 normalisation"
+  },
+  "secondary": {
+   "id": "BAAI/bge-base-en-v1.5",
+   "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+   "license": "mit",
+   "why": "robustness check with a different training recipe (CLS pooling + L2 normalisation); its cosine scale differs, so equal thresholds are NOT equally strict across models"
+  }
+ },
+ "thresholds": [
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95
+ ],
+ "reference_threshold": {
+  "value": 0.85,
+  "model": "primary",
+  "rule": "fixed here before outcomes as a conservative reference point; the full curve is the result and must be shown; no threshold is chosen from the primary data"
+ },
+ "matching_rule_lexical_M2": "metric spec v1.0 section 9 candidate_alignment (char-trigram Dice >= 0.8, exact first, one-to-one greedy, no transitive merging); concepts on the M0 term key; triples matched only when s, p and o EACH reach Dice >= 0.8; distance = 1 - m / (|A| + |B| - m); both empty -> 0",
+ "matching_rule_embedding": "one-to-one bipartite matching between the two models' item sets on the admissible-pair graph; objective = maximum cardinality, ties broken by maximum total similarity (scipy.optimize.linear_sum_assignment on weight 1000*admissible + similarity, admissible pairs only counted); exact-identical keys are always admissible, so every method is a superset of M0 matches; no transitive merging",
+ "triple_methods": {
+  "T_exact_spo": "M0 baseline (exact s, p, o identity)",
+  "T_exact_so": "predicate-agnostic exact (s, o) identity from the published so identity; a STRUCTURAL DIAGNOSTIC, not agreement on a relation",
+  "T_emb_so": "admissible iff cosine(s_a, s_b) >= tau and cosine(o_a, o_b) >= tau; predicate ignored; STRUCTURAL DIAGNOSTIC only",
+  "T_emb_full": "admissible iff cosine(full_triple_a, full_triple_b) >= tau; no direction, negation or predicate guard (reported to show what an unguarded whole-triple embedding would accept)",
+  "T_pred_strict": "admissible iff cosine(s) >= tau, cosine(o) >= tau (subject to subject and object to object only, so direction is preserved) AND canonical_predicate(p_a) == canonical_predicate(p_b) AND polarity(a) == polarity(b)",
+  "T_pred_emb": "admissible iff cosine(s) >= tau, cosine(o) >= tau, cosine(predicate) >= tau AND polarity(a) == polarity(b); reported only together with the predicate probe below"
+ },
+ "canonical_predicate": "lowercase predicate text, split on '_' and spaces; map is/are/be/was/were -> be and has/have/had -> have; strip one trailing 's' from tokens longer than 3 characters not ending in 'ss'; join with single spaces",
+ "polarity": "negative iff any token of the predicate or object text, after splitting on non-letters (apostrophes kept), is in the fixed negation list; otherwise positive",
+ "negation_tokens": [
+  "not",
+  "no",
+  "never",
+  "cannot",
+  "can't",
+  "don't",
+  "doesn't",
+  "isn't",
+  "aren't",
+  "won't",
+  "without",
+  "none",
+  "neither",
+  "nor",
+  "non"
+ ],
+ "guarded_definition_used_for_'guarded'_rows": "concepts: E_concept (no guard applies to a single term); triples: T_pred_strict (direction preserved s->s, o->o; canonical predicate equal; polarity equal)",
+ "cache_files": {
+  "primary": "results/analysis/embedding_sensitivity_v1/cache/primary.npz",
+  "secondary": "results/analysis/embedding_sensitivity_v1/cache/secondary.npz"
+ },
+ "implementation_here": "independent re-implementation (this package, scripts/s03_matching.py); scipy.optimize.linear_sum_assignment for the assignment step",
+ "status": "embedding similarity is an automatic proximity candidate, not verified medical-semantic equivalence"
+}

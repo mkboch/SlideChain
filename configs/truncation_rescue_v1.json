@@ -1,0 +1,14 @@
+{
+ "schema": "slidechain-truncation-rescue-v1",
+ "declared_utc": "2026-11-01T01:16:57Z",
+ "purpose": "missingness analysis only: are primary truncations (hit_token_limit at 1,536 tokens) recoverable with a larger cap, or are they degenerate loops?",
+ "frame": "the 418 truncated primary generations listed in results/analysis/publication_v1/inventory.csv (parse_status truncated or generation_status hit_token_limit)",
+ "n_pilot": 24, "floor_per_cell": 1, "seed": 20261101,
+ "allocation": "cells = model x task; floor 1 per cell, the rest proportional to cell size (largest remainder); SRSWOR inside cells",
+ "max_new_tokens": 4096,
+ "runner": "frozen scripts/run_inference.py (greedy, same prompt spec v1.1, same preprocessing); only max_new_tokens and the job list differ",
+ "allowed_gpus": ["0", "1"],
+ "decision_rule": {"min_eligible_share": 0.5, "meaning": "a full rescue of a cell is recommended (not run here) only if >= 50% of its pilot records complete within the cap with an eligible parse"},
+ "selection_effects": "InternVL3-14B has no truncations; cells with 1 record are anecdotal; a rescued output answers a different question (behaviour with a larger cap) and never replaces a primary record",
+ "never": "modify the primary corpus; fill its missing outputs; run all 418 without the decision rule"
+}

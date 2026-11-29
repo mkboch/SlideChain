@@ -1,0 +1,16 @@
+{
+ "version": "1",
+ "declared_utc": "2026-10-30T18:36:00Z",
+ "reason": "Instruction of 2026-10-30: SlideChain may use at most 2 GPUs. The frozen protocol fixes InternVL3-14B to a 3-GPU layer split (docs/12 item 5; a 2-GPU split ran out of memory in the pilot, docs/10), so InternVL3-14B cannot run under the cap without a protocol change. Its unfinished sensitivity conditions are deferred, not altered. See docs/25.",
+ "interrupted": [
+  {"run": "prompt_v1_1p/core", "model": "OpenGVLab/InternVL3-14B", "open_start_jobs": ["L12_S20_triples"],
+   "how": "queue shells terminated, then SIGTERM to the runner immediately after its 69th end event (2026-10-30T18:35Z); 69/138 records complete and ledgered; the open attempt produced no output"}
+ ],
+ "deferred": [
+  {"run": "prompt_v1_1p/core", "model": "OpenGVLab/InternVL3-14B", "records_done": 69, "records_expected": 138},
+  {"run": "sample_T07_seed1/sampling_subset", "model": "OpenGVLab/InternVL3-14B", "records_done": 0, "records_expected": 46},
+  {"run": "sample_T07_seed2/sampling_subset", "model": "OpenGVLab/InternVL3-14B", "records_done": 0, "records_expected": 46},
+  {"run": "sample_T07_seed3/sampling_subset", "model": "OpenGVLab/InternVL3-14B", "records_done": 0, "records_expected": 46}
+ ],
+ "resume_command": "With 3 GPUs available again: CUDA_VISIBLE_DEVICES=<3 GPUs> /scratch/manikm/myenv/bin/python -I scripts/run_sensitivity.py --condition <cond> --model OpenGVLab/InternVL3-14B --lectures $(seq 1 23) --sample configs/sensitivity_sample_v1.json --subset <subset>  (the frozen runner resumes; L12_S20_triples re-runs as attempt 2)"
+}

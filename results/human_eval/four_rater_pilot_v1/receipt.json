@@ -1,0 +1,30 @@
+{
+ "received_utc": "2026-11-13T20:22:08Z",
+ "files": [
+  {
+   "sha256": "63a3fa6d35bf662030dc0778caa6b23ccb3ed94ff3d2e488e5949ee8ce62bed9",
+   "file": "annotations/received/four_rater_pilot_v1/output1.csv",
+   "annotator_id": "P01",
+   "received_utc": "2026-11-13T20:22:08Z"
+  },
+  {
+   "sha256": "d6ba94947d06887ac985ae8d478d723424f0ec9dc58399f3cf548a480fb678c8",
+   "file": "annotations/received/four_rater_pilot_v1/output2.csv",
+   "annotator_id": "P02",
+   "received_utc": "2026-11-13T20:22:08Z"
+  },
+  {
+   "sha256": "d2894a93f7677f05f1429346781cb9cf37d576747d206e67a11222ef07900f86",
+   "file": "annotations/received/four_rater_pilot_v1/output3.csv",
+   "annotator_id": "P03",
+   "received_utc": "2026-11-13T20:22:08Z"
+  },
+  {
+   "sha256": "9a583f37d011f7cdcfb862d5c1bf49149263ad17ab329e41e3acf623b367777c",
+   "file": "annotations/received/four_rater_pilot_v1/output4.csv",
+   "annotator_id": "P04",
+   "received_utc": "2026-11-13T20:22:08Z"
+  }
+ ],
+ "template_sha256": "d2dd14143683f63a652f0e291086933e55f846a519aea0caaa9d4126da9929d1"
+}

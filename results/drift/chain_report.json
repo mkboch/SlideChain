@@ -1,0 +1,34 @@
+{
+ "kind": "LOCAL_PRIVATE_HARDHAT_EDR",
+ "verifier": "verifier-1.0.0",
+ "generated_utc": "2026-10-29T11:17:19.479Z",
+ "subjects": 220,
+ "versions": 270,
+ "py_js_record_hash_mismatches": 0,
+ "register_wall_ms": 2651.3170099999998,
+ "verify_wall_ms": 1442.5650880000003,
+ "gas_mean": {
+  "Initial": 266018.41818181815,
+  "Revision": 291659.36
+ },
+ "n_gas": {
+  "Initial": 220,
+  "Revision": 50
+ },
+ "verification": {
+  "ok": true,
+  "versionsChecked": 270,
+  "receiptsChecked": 270,
+  "findings": 0,
+  "finding_types": []
+ },
+ "historical_retrieval": {
+  "ok": 90,
+  "bad": 0
+ },
+ "stale_latest": {
+  "detected": 40,
+  "missed": 0
+ },
+ "revert_registered_as_new_version_with_same_record_hash": 0
+}

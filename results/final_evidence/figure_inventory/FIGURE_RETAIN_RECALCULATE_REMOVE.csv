@@ -1,0 +1,26 @@
+figure_id,figure_type,decision,reason,recommended_placement
+O-ARCH,Architecture diagram,A. RETAIN / ADAPT,"concept still valid; redraw for the versioned registry (versions, parent links, stale-head rule, commitments, verifier, trust boundary)",main
+O-HIST-C,Concept disagreement histogram,B. RECALCULATE / REPLACE,same question answered with complete-case mean pairwise Jaccard distance,main
+O-HIST-T,Triple disagreement histogram,B. RECALCULATE / REPLACE,"as above for triples (complete case n=1,023)",main (panel with concepts)
+O-HEAT-C,Concept Jaccard heatmap (model x model),B. RECALCULATE / REPLACE,"recompute on 4 models, pair-available denominators",supplement
+O-HEAT-T,Triple Jaccard heatmap,B. RECALCULATE / REPLACE,recompute,supplement
+O-STAB,Quartile-based stability classes (stable / moderate / unstable),C. REMOVE,replace with the continuous distribution (histogram / lecture-level box data); no stability labels,removed
+O-MODEL,Model-wise extraction statistics,B. RECALCULATE / REPLACE,"recompute per model on eligible outputs, with failure rates",main (outcomes) + supplement (density)
+O-LECT,Lecture-level semantic comparison,B. RECALCULATE / REPLACE,"lecture means, medians, IQR, n per lecture",supplement
+O-COV,Union-relative coverage plots ('coverage loss' 62 % / 40 %),B. RECALCULATE / REPLACE,"union-relative lexical omission (macro/micro, defined denominators), explicitly not recall",supplement
+O-TAMPER,Simple tamper-detection plot,B. RECALCULATE / REPLACE,replace with the 5-backend x 11-attack matrix at K0/K1,main (matrix as table or heat grid)
+O-GASDIST,Gas distribution (single-registration contract),B. RECALCULATE / REPLACE,"per-transaction gas of the 9,102-version history",supplement
+O-GASCUM,Cumulative gas and cost,B. RECALCULATE / REPLACE,cumulative gas over the 184 batch receipts; fees as labelled projections,supplement
+O-BLOCK,Transaction / block diagnostics (block timestamps),C. REMOVE,replace with wall-clock matched trials,removed
+O-TIME,Registration timing,B. RECALCULATE / REPLACE,"matched 5+5 fresh-process trials (B4 vs B5), verification breakdown",main (one compact panel or table)
+O-SCALE,Public-scale extrapolations,C. REMOVE,"keep only explicitly conditional fee projections (table), no performance extrapolation",removed (fees as a supplement table only)
+R-fig_outcomes,"generation outcomes by model x task (revision figure, 2026-10-30)",A. RETAIN / ADAPT,inputs reproduced; regenerate in the final style from figure_data,main
+R-fig_dispersion,complete-case dispersion (revision figure),A. RETAIN / ADAPT,inputs reproduced; regenerate in the final style from figure_data,main
+R-fig_union_relative_omission,union-relative lexical omission (revision figure),A. RETAIN / ADAPT,inputs reproduced; regenerate in the final style from figure_data,supplement
+R-distance_vs_tau_primary,"embedding threshold curve, MPNet (revision figure)",A. RETAIN / ADAPT,inputs reproduced; regenerate in the final style from figure_data,supplement
+R-distance_vs_tau_secondary,"embedding threshold curve, BGE (revision figure)",A. RETAIN / ADAPT,inputs reproduced; regenerate in the final style from figure_data,supplement
+N-MATCH,Matcher comparison / threshold curves,NEW (supported by verified data),,main (one panel) or supplement
+N-MOD,"Modality ablation: validity, density, within-model shift, cross-model dispersion",NEW (supported by verified data),,main (one panel) + supplement
+N-AI,Agreement among four AI-generated assessment outputs (alpha with CIs) and label distributions,NEW (supported by verified data),,supplement (table in main)
+N-HIST,"Version-history structure (versions per subject, kinds)",NEW (supported by verified data),,supplement
+N-VERIFY,Verification-time breakdown (RPC vs computation; tlog phases),NEW (supported by verified data),,supplement

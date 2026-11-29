@@ -1,0 +1,61 @@
+figure_id,backend,trial,component,calls,seconds
+Perf-verify-breakdown,B4,1,JSON-RPC getBlockNumber,1,0.00165858
+Perf-verify-breakdown,B4,1,JSON-RPC getChainId,1,0.001165027
+Perf-verify-breakdown,B4,1,JSON-RPC getCode,1,0.001248945
+Perf-verify-breakdown,B4,1,JSON-RPC getTransactionReceipt,1,0.001281245
+Perf-verify-breakdown,B4,1,JSON-RPC getContractEvents,8,0.806678855
+Perf-verify-breakdown,B4,1,JSON-RPC readContract,31609,48.691231188
+Perf-verify-breakdown,B4,1,verifier computation and scheduling (total minus awaited RPC),,5.528777471
+Perf-verify-breakdown,B5,1,sctlog phase checkpoint (repeat 1),,0.000932
+Perf-verify-breakdown,B5,1,sctlog phase consistency (repeat 1),,0.000687
+Perf-verify-breakdown,B5,1,sctlog phase entries_and_root (repeat 1),,0.027778
+Perf-verify-breakdown,B5,1,sctlog phase histories_and_content (repeat 1),,0.748653
+Perf-verify-breakdown,B5,1,sctlog phase inclusion_proofs (repeat 1),,2.602266
+Perf-verify-breakdown,B4,2,JSON-RPC getBlockNumber,1,0.001633351
+Perf-verify-breakdown,B4,2,JSON-RPC getChainId,1,0.001172577
+Perf-verify-breakdown,B4,2,JSON-RPC getCode,1,0.001180357
+Perf-verify-breakdown,B4,2,JSON-RPC getTransactionReceipt,1,0.001225616
+Perf-verify-breakdown,B4,2,JSON-RPC getContractEvents,8,0.794325322
+Perf-verify-breakdown,B4,2,JSON-RPC readContract,31609,48.480095872
+Perf-verify-breakdown,B4,2,verifier computation and scheduling (total minus awaited RPC),,5.44709571
+Perf-verify-breakdown,B5,2,sctlog phase checkpoint (repeat 1),,0.000899
+Perf-verify-breakdown,B5,2,sctlog phase consistency (repeat 1),,0.001221
+Perf-verify-breakdown,B5,2,sctlog phase entries_and_root (repeat 1),,0.040157
+Perf-verify-breakdown,B5,2,sctlog phase histories_and_content (repeat 1),,0.7304
+Perf-verify-breakdown,B5,2,sctlog phase inclusion_proofs (repeat 1),,2.615869
+Perf-verify-breakdown,B4,3,JSON-RPC getBlockNumber,1,0.001664191
+Perf-verify-breakdown,B4,3,JSON-RPC getChainId,1,0.001167887
+Perf-verify-breakdown,B4,3,JSON-RPC getCode,1,0.001225757
+Perf-verify-breakdown,B4,3,JSON-RPC getTransactionReceipt,1,0.001327206
+Perf-verify-breakdown,B4,3,JSON-RPC getContractEvents,8,0.791302779
+Perf-verify-breakdown,B4,3,JSON-RPC readContract,31609,48.591523389
+Perf-verify-breakdown,B4,3,verifier computation and scheduling (total minus awaited RPC),,5.420210937
+Perf-verify-breakdown,B5,3,sctlog phase checkpoint (repeat 1),,0.000903
+Perf-verify-breakdown,B5,3,sctlog phase consistency (repeat 1),,0.000735
+Perf-verify-breakdown,B5,3,sctlog phase entries_and_root (repeat 1),,0.034757
+Perf-verify-breakdown,B5,3,sctlog phase histories_and_content (repeat 1),,0.642858
+Perf-verify-breakdown,B5,3,sctlog phase inclusion_proofs (repeat 1),,2.579014
+Perf-verify-breakdown,B4,4,JSON-RPC getBlockNumber,1,0.001676622
+Perf-verify-breakdown,B4,4,JSON-RPC getChainId,1,0.001146807
+Perf-verify-breakdown,B4,4,JSON-RPC getCode,1,0.001164797
+Perf-verify-breakdown,B4,4,JSON-RPC getTransactionReceipt,1,0.001289426
+Perf-verify-breakdown,B4,4,JSON-RPC getContractEvents,8,0.819133582
+Perf-verify-breakdown,B4,4,JSON-RPC readContract,31609,47.678327472
+Perf-verify-breakdown,B4,4,verifier computation and scheduling (total minus awaited RPC),,5.384033401
+Perf-verify-breakdown,B5,4,sctlog phase checkpoint (repeat 1),,0.000903
+Perf-verify-breakdown,B5,4,sctlog phase consistency (repeat 1),,0.000736
+Perf-verify-breakdown,B5,4,sctlog phase entries_and_root (repeat 1),,0.033195
+Perf-verify-breakdown,B5,4,sctlog phase histories_and_content (repeat 1),,0.751466
+Perf-verify-breakdown,B5,4,sctlog phase inclusion_proofs (repeat 1),,2.62673
+Perf-verify-breakdown,B4,5,JSON-RPC getBlockNumber,1,0.001624273
+Perf-verify-breakdown,B4,5,JSON-RPC getChainId,1,0.001121588
+Perf-verify-breakdown,B4,5,JSON-RPC getCode,1,0.001242746
+Perf-verify-breakdown,B4,5,JSON-RPC getTransactionReceipt,1,0.001307806
+Perf-verify-breakdown,B4,5,JSON-RPC getContractEvents,8,0.859497609
+Perf-verify-breakdown,B4,5,JSON-RPC readContract,31609,49.54665989
+Perf-verify-breakdown,B4,5,verifier computation and scheduling (total minus awaited RPC),,5.485455064
+Perf-verify-breakdown,B5,5,sctlog phase checkpoint (repeat 1),,0.000618
+Perf-verify-breakdown,B5,5,sctlog phase consistency (repeat 1),,0.000723
+Perf-verify-breakdown,B5,5,sctlog phase entries_and_root (repeat 1),,0.022803
+Perf-verify-breakdown,B5,5,sctlog phase histories_and_content (repeat 1),,0.752218
+Perf-verify-breakdown,B5,5,sctlog phase inclusion_proofs (repeat 1),,2.478928

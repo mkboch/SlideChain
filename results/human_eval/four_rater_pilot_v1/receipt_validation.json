@@ -1,0 +1,127 @@
+{
+ "files": {
+  "output1.csv": {
+   "path": "annotations/incoming/four_rater_pilot_v1/output1.csv",
+   "sha256": "63a3fa6d35bf662030dc0778caa6b23ccb3ed94ff3d2e488e5949ee8ce62bed9",
+   "participant_id": "P01",
+   "ok": true,
+   "complete": true,
+   "completion": {
+    "B_concept": {
+     "complete": 1055,
+     "total": 1055
+    },
+    "B_triple": {
+     "complete": 1056,
+     "total": 1056
+    },
+    "C_concept_pair": {
+     "complete": 216,
+     "total": 216
+    },
+    "C_triple_pair": {
+     "complete": 431,
+     "total": 431
+    }
+   },
+   "errors": [],
+   "warnings": []
+  },
+  "output2.csv": {
+   "path": "annotations/incoming/four_rater_pilot_v1/output2.csv",
+   "sha256": "d6ba94947d06887ac985ae8d478d723424f0ec9dc58399f3cf548a480fb678c8",
+   "participant_id": "P02",
+   "ok": true,
+   "complete": true,
+   "completion": {
+    "B_concept": {
+     "complete": 1055,
+     "total": 1055
+    },
+    "B_triple": {
+     "complete": 1056,
+     "total": 1056
+    },
+    "C_concept_pair": {
+     "complete": 216,
+     "total": 216
+    },
+    "C_triple_pair": {
+     "complete": 431,
+     "total": 431
+    }
+   },
+   "errors": [],
+   "warnings": []
+  },
+  "output3.csv": {
+   "path": "annotations/incoming/four_rater_pilot_v1/output3.csv",
+   "sha256": "d2894a93f7677f05f1429346781cb9cf37d576747d206e67a11222ef07900f86",
+   "participant_id": "P03",
+   "ok": true,
+   "complete": true,
+   "completion": {
+    "B_concept": {
+     "complete": 1055,
+     "total": 1055
+    },
+    "B_triple": {
+     "complete": 1056,
+     "total": 1056
+    },
+    "C_concept_pair": {
+     "complete": 216,
+     "total": 216
+    },
+    "C_triple_pair": {
+     "complete": 431,
+     "total": 431
+    }
+   },
+   "errors": [],
+   "warnings": []
+  },
+  "output4.csv": {
+   "path": "annotations/incoming/four_rater_pilot_v1/output4.csv",
+   "sha256": "9a583f37d011f7cdcfb862d5c1bf49149263ad17ab329e41e3acf623b367777c",
+   "participant_id": "P04",
+   "ok": true,
+   "complete": true,
+   "completion": {
+    "B_concept": {
+     "complete": 1055,
+     "total": 1055
+    },
+    "B_triple": {
+     "complete": 1056,
+     "total": 1056
+    },
+    "C_concept_pair": {
+     "complete": 216,
+     "total": 216
+    },
+    "C_triple_pair": {
+     "complete": 431,
+     "total": 431
+    }
+   },
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "cross_file": {
+  "row_id_sets_identical": true,
+  "identical_label_columns": [],
+  "participants_present": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ]
+ },
+ "ok": true,
+ "complete": true,
+ "generated_utc": "2026-11-13T20:22:08Z",
+ "template_sha256": "d2dd14143683f63a652f0e291086933e55f846a519aea0caaa9d4126da9929d1",
+ "all_four_present": true
+}

@@ -1,0 +1,39 @@
+statistic,value
+n_batches,184
+mean_gas_per_version_in_batch,252931.5292831263
+median,265635.08
+min,239471.68
+max,267129.0714285714
+sd,13069.1142855901
+total_registration_gas,2301655416
+deploy_gas,1048377
+gas_per_version_overall,252873.5899802241
+"bin [239000,240000) gas per version",89
+"bin [240000,241000) gas per version",1
+"bin [241000,242000) gas per version",0
+"bin [242000,243000) gas per version",0
+"bin [243000,244000) gas per version",0
+"bin [244000,245000) gas per version",0
+"bin [245000,246000) gas per version",0
+"bin [246000,247000) gas per version",0
+"bin [247000,248000) gas per version",0
+"bin [248000,249000) gas per version",0
+"bin [249000,250000) gas per version",0
+"bin [250000,251000) gas per version",0
+"bin [251000,252000) gas per version",0
+"bin [252000,253000) gas per version",0
+"bin [253000,254000) gas per version",0
+"bin [254000,255000) gas per version",0
+"bin [255000,256000) gas per version",0
+"bin [256000,257000) gas per version",0
+"bin [257000,258000) gas per version",0
+"bin [258000,259000) gas per version",0
+"bin [259000,260000) gas per version",0
+"bin [260000,261000) gas per version",0
+"bin [261000,262000) gas per version",0
+"bin [262000,263000) gas per version",0
+"bin [263000,264000) gas per version",0
+"bin [264000,265000) gas per version",0
+"bin [265000,266000) gas per version",92
+"bin [266000,267000) gas per version",1
+"bin [267000,268000) gas per version",1

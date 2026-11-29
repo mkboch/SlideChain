@@ -1,0 +1,63 @@
+{
+ "automated_checks_ok": true,
+ "visual_inspection": "recorded separately in the figure audit doc",
+ "figures": {
+  "fig_dispersion.svg": {
+   "ok": true,
+   "problems": [],
+   "details": {
+    "markers": 28,
+    "csv_rows": 28,
+    "whiskers": 28,
+    "rows_with_ci": 28,
+    "degenerate_ci_rows": 0,
+    "edge_ink_px": {
+     "left": 0,
+     "right": 0,
+     "top": 0,
+     "bottom": 0
+    }
+   },
+   "png": "figures/png/fig_dispersion.png",
+   "width_px": "760",
+   "height_px": "706"
+  },
+  "fig_outcomes.svg": {
+   "ok": true,
+   "problems": [],
+   "details": {
+    "bars": 8,
+    "csv_rows": 8,
+    "edge_ink_px": {
+     "left": 0,
+     "right": 0,
+     "top": 0,
+     "bottom": 0
+    }
+   },
+   "png": "figures/png/fig_outcomes.png",
+   "width_px": "795",
+   "height_px": "334"
+  },
+  "fig_union_relative_omission.svg": {
+   "ok": true,
+   "problems": [],
+   "details": {
+    "markers": 16,
+    "csv_rows": 16,
+    "whiskers": 16,
+    "rows_with_ci": 16,
+    "degenerate_ci_rows": 0,
+    "edge_ink_px": {
+     "left": 0,
+     "right": 0,
+     "top": 0,
+     "bottom": 0
+    }
+   },
+   "png": "figures/png/fig_union_relative_omission.png",
+   "width_px": "760",
+   "height_px": "442"
+  }
+ }
+}

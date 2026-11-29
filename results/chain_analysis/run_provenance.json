@@ -1,0 +1,24 @@
+{
+ "script": "scripts/chain_cost_analysis.py",
+ "script_sha256": "23c5b54e3d6f9368a07be0492ca9a0f86e9039e79ef3218290d54b989b8d4416",
+ "bench": "results/bench/local_full_v1_1_2026-10-29.json",
+ "bench_sha256": "6a6c1809284ad94bcdb91dd74bb3a132dd71ce89555523fce831796fdb06f849",
+ "bench_kind": "LOCAL_PRIVATE_HARDHAT_EDR_AUTOMINE",
+ "gwei_scenarios": [
+  0.1,
+  0.5,
+  1,
+  5,
+  10,
+  30
+ ],
+ "eth_usd_scenarios": [
+  2000,
+  3000,
+  4000
+ ],
+ "n_corpus": 1117,
+ "legacy_gas": 231430,
+ "legacy_reported_usd": 780,
+ "generated_utc": "2026-10-29T11:13:41Z"
+}

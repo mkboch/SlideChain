@@ -1,0 +1,17 @@
+{
+ "schema": "slidechain-history-plan-v1",
+ "declared_utc": "2026-11-01T00:47:00Z",
+ "declared_note": "Declared before any v2/v3 record is built or registered; the rule uses only identifiers and evidence classes, not outputs.",
+ "chain": "NEW local private Hardhat EDR instance (not the instance of results/e2e/e2e_registration_report.json, which no longer exists)",
+ "v1": {"kind": "Initial", "subjects": "all 4,468 subjects of results/e2e/manifest.tsv", "content": "byte-identical canonical records of results/e2e/store (read-only)"},
+ "v2": {"kind": "Correction", "type": "metadata_correction",
+        "subjects": "subjects with evidence_class != not_established in results/provenance_v2/code_commitments/subject_code_commitments.tsv",
+        "content": "parent record + correction block naming checkedCodeFilesDigest and its evidence class; tasks/items unchanged; NOT a new model inference",
+        "codeDigest": "0x + SHA-256(canonical {schema: slidechain-code-commitment-v2, sessionCodeDigest: parent codeDigest, checkedCodeFilesDigest})"},
+ "v3": {"kind": "Revision", "type": "real_alternative_generation",
+        "subjects": "the 69 core slides of configs/sensitivity_sample_v1.json x 4 models, from results/runs/sens_v1/B2_low/core (pre-registered image-budget condition B2_low; all four models complete 138/138)",
+        "eligibility": "both task records present with a ledgered end event; otherwise the subject gets no v3 (reported)",
+        "content": "record built by slidechain_rev.provenance_record.build_record from the B2_low generations and session, kind Revision, plus a derivation block (condition, overrides, condition-file SHA-256)",
+        "parent": "current head (v2 if the subject has one, else v1)"},
+ "not_used": "synthetic strings; prompt-paraphrase InternVL partial run; modality-ablation outputs (different prompt wording)"
+}

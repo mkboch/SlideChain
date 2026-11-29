@@ -1,0 +1,34 @@
+{
+ "generated_utc": "2026-11-01T03:08:09Z",
+ "purpose": "Reproduction of the five-backend attack comparison: both harnesses rerun on 2026-11-01 (chain/test/baselines.test.js for B1-B4; chain/bench/tlog_matrix.js for B5/B5s); committed originals restored unchanged",
+ "pairs": [
+  {
+   "harness": "chain/test/baselines.test.js",
+   "original": "results/baselines/detection_matrix_local.json",
+   "original_sha256": "41c3d6a26bef2845d1bd0524c3561f904875ee957f40031eff3b9724e0269f62",
+   "rerun": "results/baselines/rerun_2026-11-01/detection_matrix_local_rerun.json",
+   "rerun_sha256": "36e0053c264be76c026bfaa4d4ef7c88f64a15357ec5a90a40a2197865c5db68",
+   "matrix_cells_identical": true,
+   "n_cells": 44,
+   "other_top_level_keys_differing": [
+    "generated_utc"
+   ]
+  },
+  {
+   "harness": "chain/bench/tlog_matrix.js",
+   "original": "results/tlog/detection_matrix_tlog.json",
+   "original_sha256": "b692705afe0265fe0b9c63e0e2b71a2845f904a9532f4eaa947863086725ae8c",
+   "rerun": "results/baselines/rerun_2026-11-01/detection_matrix_tlog_rerun.json",
+   "rerun_sha256": "3bd5aec16ca2b0f3bde20815005b30d542bb39d4d3a0728041806414cd08842b",
+   "matrix_cells_identical": true,
+   "n_cells": 14,
+   "other_top_level_keys_differing": [
+    "generated_utc",
+    "identities",
+    "witness_events",
+    "properties"
+   ]
+  }
+ ],
+ "explained_differences": "generated_utc; fresh per-run witness key and loopback port in identities and in the witness refusal messages; A6a freshness bound (honest head time + 2 s, rounded up: 3 s vs 4 s); witness_state timestamps. No outcome differs."
+}

@@ -1,0 +1,2 @@
+metric,definition,n_term_matched_pairs,n_category_differs,point,ci_low,ci_high,matches_pipeline
+category_disagreement_share,"share of (slide, model pair, normalised term) matches whose sets of normalised categories differ",25160,7956,0.3162162162,0.2787582975,0.3570290953,True

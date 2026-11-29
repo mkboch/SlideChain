@@ -1,0 +1,24 @@
+{
+ "generated_utc": "2026-11-01T00:47:37Z",
+ "plan": "configs/provenance_histories_v1.json",
+ "plan_sha256": "f8d15eaa6f4e9c4849a1fcb365e267ff4383514c66b530ae5ee8b2f6324f0030",
+ "subjects": 4468,
+ "versions_total": 9102,
+ "v1_initial": 4468,
+ "v2_metadata_correction": 4358,
+ "v3_real_revision": 276,
+ "v3_skipped": [],
+ "subjects_by_history_length": {
+  "1": 104,
+  "2": 4094,
+  "3": 270
+ },
+ "kinds": {
+  "Initial": 4468,
+  "Correction": 4358,
+  "Revision": 276
+ },
+ "problems": [],
+ "manifest_sha256": "454a8a8f44cc5b6461b5cb82327ce25d3d4bac03c1e572575f07bb3af132fd92",
+ "seconds": 5.2
+}

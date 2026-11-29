@@ -1,0 +1,2 @@
+# Standard library only, plus Pillow for one optional test (skipped without it).
+pillow>=10

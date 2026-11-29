@@ -1,0 +1,24 @@
+column,definition
+model,HF model id
+task,task
+scope,all_final = final record of every job; first_attempt = only jobs whose final record is attempt 1 (resumed attempts excluded)
+n_records,denominator: records in this group
+harness_error,generation_status=generation_error (harness/infrastructure)
+completed_eos,stopped at the model's EOS
+hit_token_limit,stopped at max_new_tokens=1536
+json_valid,answer is one complete JSON value (parser layer)
+schema_valid,JSON has the {task: [...]} container (parser layer)
+ok_nonempty,"eligible, >=1 item"
+ok_empty,"eligible, valid empty extraction (a success, not a failure)"
+truncated,"failure: token limit reached, JSON incomplete"
+invalid_json,failure: stopped normally but not one JSON value
+schema_invalid,failure: JSON of the wrong shape
+empty_answer,failure: no generated text
+not_parsed,"harness error, no answer"
+eligible,records entering agreement metrics (ok_nonempty + ok_empty)
+items_raw,items parsed (all records)
+items_schema_valid,items with the required fields
+items_permitted,schema-valid items with an allowed category/predicate
+items_grounded,schema-valid items whose span(s) occur in the transcript (lexical check; not correctness)
+items_duplicate,items identical to an earlier item in the same output (parser flag)
+records_exceeding_item_cap,"records with more than 15 concepts / 10 triples (flagged, items not cut)"

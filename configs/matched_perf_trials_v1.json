@@ -1,0 +1,19 @@
+{
+ "schema": "slidechain-matched-perf-trials-v1",
+ "declared_before_outcomes": true,
+ "purpose": "Five controlled trials per substrate on the same 9,102 Registrations (results/provenance_v2/histories/manifest.tsv), each in a FRESH OS process, interleaved B4, B5, B4, B5, ... so slow drift of host load affects both equally. Earlier runs (results/provenance_v2/history_registration_report.json, results/tlog/perf_report.json, results/bench/throughput_reconcile_v1.json, results/bench/local_full_v1_1_2026-10-29.json) are kept unchanged.",
+ "trials_per_backend": 5,
+ "order": "B4_1, B5_1, B4_2, B5_2, ..., B4_5, B5_5",
+ "cooldown_seconds_between_trials": 10,
+ "host_preconditions": "no other job of this project running; 1-minute load average recorded at each trial start; GPUs not used",
+ "backends": {
+  "B4": {"command": "npx hardhat run bench/registry_trial.js (cwd chain/)", "confirmation": "registerBatch receipt returned with status success (automine, single node)", "batch": 50,
+         "verification": "verifier-2.2.0 full mode (JavaScript, viem, in-process EDR JSON-RPC), trustedRegistrars + pinned chainId, codeHash, deployment tx and block, strict inventory, receipts for every head, whole store"},
+  "B5": {"command": "node bench/tlog_perf.js with TLOG_CONFIGS=lowlat_batch50 TLOG_TRIALS=1 (cwd chain/)", "confirmation": "entry covered by a log-signed checkpoint cosigned by the witness and published (fail-closed)", "batch": 50,
+         "checkpoint_interval": "100ms", "batch_max_age": "50ms",
+         "verification": "sctlog verify (Go): signatures, witness cosignature, entries -> root, 9,102 inclusion proofs, consistency vs an earlier checkpoint, version chains, content hashes from the store, inventory; 3 repeats per trial"}
+ },
+ "measures": ["start/end UTC", "subjects and versions", "registration wall time to confirmation of the last version", "throughput = versions / registration wall time", "verification wall time", "process-tree peak RSS (sum over live descendants, sampled every 250 ms)", "process-tree CPU seconds (user + system, os.wait4 of the root, which includes waited descendants)", "gas (B4)", "errors and retries", "log storage bytes (B5)"],
+ "statistics": "per backend: n, mean, sample SD (n-1), median, min, max of each trial-level measure; recomputed independently by scripts/check_matched_perf.py from the raw per-trial files",
+ "interpretation_rule": "Differences are between two IMPLEMENTATIONS (JavaScript + in-process EVM + JSON-RPC vs Go + local files + loopback witness) on one host; they are not attributed to the substrate unless a component-level measurement isolates the cause"
+}

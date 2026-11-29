@@ -1,0 +1,56 @@
+backend_short,attack_short,K0,K1,category,witness_hypothetical
+B1,A1,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A2,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A3,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A4,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A5,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A5b,not_detected,not_detected,not detected,n/a
+B1,A6a,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A6b,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A6c,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B1,A7,not_detected,not_detected,not detected,n/a
+B1,A8,detected,detected,detected (no checkpoint needed),n/a
+B2,A1,detected,detected,detected (no checkpoint needed),n/a
+B2,A2,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B2,A3,detected,detected,detected (no checkpoint needed),n/a
+B2,A4,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B2,A5,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B2,A5b,not_detected,not_detected,not detected,n/a
+B2,A6a,detected,detected,detected (no checkpoint needed),n/a
+B2,A6b,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B2,A6c,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B2,A7,not_detected,not_detected,not detected,n/a
+B2,A8,detected,detected,detected (no checkpoint needed),n/a
+B3,A1,detected,detected,detected (no checkpoint needed),n/a
+B3,A2,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B3,A3,detected,detected,detected (no checkpoint needed),n/a
+B3,A4,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B3,A5,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B3,A5b,not_detected,not_detected,not detected,n/a
+B3,A6a,detected,detected,detected (no checkpoint needed),n/a
+B3,A6b,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B3,A6c,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B3,A7,not_detected,not_detected,not detected,n/a
+B3,A8,detected,detected,detected (no checkpoint needed),n/a
+B4,A1,detected,detected,detected (no checkpoint needed),n/a
+B4,A2,detected,detected,detected (no checkpoint needed),n/a
+B4,A3,detected,detected,detected (no checkpoint needed),n/a
+B4,A4,detected,detected,detected (no checkpoint needed),n/a
+B4,A5,prevented,prevented,prevented,n/a
+B4,A5b,not_detected,not_detected,not detected,n/a
+B4,A6a,detected,detected,detected (no checkpoint needed),n/a
+B4,A6b,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B4,A6c,not_detected,detected,detected only with a prior checkpoint/receipt (K1),n/a
+B4,A7,not_detected,not_detected,not detected,n/a
+B4,A8,detected,detected,detected (no checkpoint needed),n/a
+B5,A1,detected,detected,detected (no checkpoint needed),DETECTED(hash_not_committed+record_hash_mismatch)
+B5,A2,detected,detected,detected (no checkpoint needed),DETECTED(not_current_head)
+B5,A3,detected,detected,detected (no checkpoint needed),DETECTED(hash_not_committed)
+B5,A4,detected,detected,detected (no checkpoint needed),DETECTED(content_missing+content_unavailable)
+B5,A5,not_detected,detected,detected only with a prior checkpoint/receipt (K1),DETECTED(witness_cosignature_missing)
+B5,A5b,not_detected,not_detected,not detected,NOT_DETECTED
+B5,A6a,detected,detected,detected (no checkpoint needed),DETECTED(bad_signature)
+B5,A6b,not_detected,detected,detected only with a prior checkpoint/receipt (K1),DETECTED(witness_cosignature_missing)
+B5,A6c,not_detected,detected,detected only with a prior checkpoint/receipt (K1),DETECTED(witness_cosignature_missing)
+B5,A7,not_detected,not_detected,not detected,NOT_DETECTED
+B5,A8,detected,detected,detected (no checkpoint needed),DETECTED(content_missing+content_unavailable)

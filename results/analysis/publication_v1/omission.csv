@@ -1,0 +1,49 @@
+task,identity,itemset,baseline,role,n_slides,n_baseline_ineligible,n_union_empty_undefined,n_defined,macro,macro_ci_low,macro_ci_high,micro,micro_ci_low,micro_ci_high,sum_union,sum_omitted
+concepts,term,primary,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,0,1116,0.480331,0.468736,0.49238,0.49612,0.484816,0.508109,24998,12402
+concepts,term,primary,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,0,861,0.654035,0.637871,0.669376,0.663187,0.649707,0.677126,19827,13149
+concepts,term,primary,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,0,1102,0.419049,0.406012,0.432341,0.443237,0.43176,0.455055,24752,10971
+concepts,term,primary,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,0,1014,0.600282,0.586466,0.613599,0.614266,0.601555,0.627059,22977,14114
+concepts,term,S1,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,0,1116,0.479797,0.468482,0.491703,0.495571,0.48446,0.507343,24834,12307
+concepts,term,S1,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,0,861,0.659006,0.641704,0.675685,0.665905,0.652126,0.680097,19698,13117
+concepts,term,S1,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,0,1102,0.415243,0.401616,0.429402,0.43993,0.4276,0.452386,24588,10817
+concepts,term,S1,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,0,1014,0.608965,0.59449,0.622672,0.621675,0.608243,0.635121,22819,14186
+concepts,term,S2,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,11,1105,0.467524,0.453372,0.481313,0.478883,0.464937,0.492104,18019,8629
+concepts,term,S2,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,11,850,0.620841,0.603187,0.637675,0.628608,0.612789,0.645245,14066,8842
+concepts,term,S2,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,11,1091,0.397553,0.382607,0.413192,0.414704,0.401226,0.42812,17832,7395
+concepts,term,S2,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,7,1007,0.520244,0.50373,0.53653,0.539558,0.522931,0.556451,16634,8975
+concepts,term+cat,primary,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,0,1116,0.558899,0.546257,0.571736,0.572214,0.558958,0.585561,29447,16850
+concepts,term+cat,primary,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,0,861,0.712932,0.698031,0.727504,0.716225,0.703633,0.729353,23575,16885
+concepts,term+cat,primary,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,0,1102,0.506516,0.495736,0.517395,0.527306,0.516373,0.537863,29169,15381
+concepts,term+cat,primary,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,0,1014,0.661424,0.646848,0.675392,0.672642,0.65975,0.685063,27166,18273
+concepts,term+cat,S1,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,0,1116,0.55573,0.544156,0.567316,0.568877,0.556634,0.581159,29059,16531
+concepts,term+cat,S1,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,0,861,0.714772,0.699506,0.729641,0.716595,0.70409,0.729575,23260,16668
+concepts,term+cat,S1,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,0,1102,0.499773,0.488607,0.511173,0.521281,0.510076,0.532038,28781,15003
+concepts,term+cat,S1,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,0,1014,0.666254,0.650259,0.68179,0.676804,0.662689,0.690544,26798,18137
+concepts,term+cat,S2,OpenGVLab/InternVL3-14B,primary (spec §7),1117,1,11,1105,0.556547,0.542944,0.569761,0.567395,0.552467,0.582348,21708,12317
+concepts,term+cat,S2,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,256,11,850,0.691271,0.674158,0.708,0.69477,0.680688,0.709981,17151,11916
+concepts,term+cat,S2,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,15,11,1091,0.49608,0.482739,0.510101,0.51403,0.501004,0.526688,21489,11046
+concepts,term+cat,S2,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,103,7,1007,0.598892,0.580465,0.617118,0.618087,0.600387,0.635128,20125,12439
+triples,spo,primary,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,0,1117,0.710891,0.702004,0.71972,0.724636,0.718349,0.731006,24030,17413
+triples,spo,primary,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,0,1106,0.773205,0.760096,0.784549,0.779206,0.768997,0.788716,23814,18556
+triples,spo,primary,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,0,1116,0.683809,0.675896,0.692974,0.680603,0.674598,0.687219,24014,16344
+triples,spo,primary,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,0,1034,0.714574,0.708282,0.720798,0.715496,0.709602,0.721801,22780,16299
+triples,spo,S1,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,3,1114,0.7198,0.709155,0.730153,0.73543,0.726611,0.743794,18120,13326
+triples,spo,S1,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,3,1103,0.754059,0.73766,0.769027,0.757942,0.744825,0.770623,17942,13599
+triples,spo,S1,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,3,1113,0.611708,0.597975,0.628393,0.614633,0.604745,0.626613,18110,11131
+triples,spo,S1,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,3,1031,0.789899,0.775304,0.804137,0.778786,0.767303,0.790645,17083,13304
+triples,spo,S2,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,31,1086,0.695571,0.681449,0.709424,0.722868,0.711853,0.733016,11352,8206
+triples,spo,S2,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,31,1075,0.7129,0.693081,0.731911,0.715618,0.700537,0.730717,11263,8060
+triples,spo,S2,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,31,1085,0.709282,0.688397,0.731524,0.692437,0.676532,0.710192,11344,7855
+triples,spo,S2,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,29,1005,0.744052,0.724873,0.762558,0.728631,0.711376,0.744863,10705,7800
+triples,so,primary,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,0,1117,0.67894,0.66826,0.68909,0.696136,0.688472,0.703284,21661,15079
+triples,so,primary,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,0,1106,0.760709,0.745708,0.773797,0.769772,0.757745,0.781112,21470,16527
+triples,so,primary,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,0,1116,0.657358,0.649026,0.666737,0.656549,0.650913,0.662788,21645,14211
+triples,so,primary,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,0,1034,0.713921,0.70671,0.720513,0.716586,0.710445,0.722556,20493,14685
+triples,so,S1,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,3,1114,0.695166,0.682673,0.706643,0.711059,0.700594,0.720462,16512,11741
+triples,so,S1,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,3,1103,0.745075,0.726988,0.761259,0.750397,0.735349,0.764876,16358,12275
+triples,so,S1,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,3,1113,0.589009,0.576178,0.604186,0.590837,0.581168,0.60174,16502,9750
+triples,so,S1,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,3,1031,0.797932,0.78341,0.812078,0.790666,0.779635,0.802511,15535,12283
+triples,so,S2,OpenGVLab/InternVL3-14B,primary (spec §7),1117,0,31,1086,0.667482,0.651244,0.68279,0.691313,0.678541,0.702969,10130,7003
+triples,so,S2,Qwen/Qwen2-VL-7B-Instruct,"supplementary (same definition, baseline varied)",1117,11,31,1075,0.700832,0.679229,0.721769,0.702286,0.685288,0.719302,10060,7065
+triples,so,S2,Qwen/Qwen3-VL-4B-Instruct,"supplementary (same definition, baseline varied)",1117,1,31,1085,0.688692,0.668271,0.710478,0.667556,0.651066,0.686052,10122,6757
+triples,so,S2,llava-hf/llava-onevision-qwen2-7b-ov-hf,"supplementary (same definition, baseline varied)",1117,83,29,1005,0.748843,0.729723,0.766615,0.741001,0.725579,0.755516,9529,7061

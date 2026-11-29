@@ -1,0 +1,437 @@
+{
+ "kind": "LOCAL_PRIVATE_HARDHAT_EDR (new instance; real multi-version histories)",
+ "contract": "VersionedProvenanceRegistry v1.1",
+ "verifier": "verifier-2.2.0",
+ "generated_utc": "2026-11-01T01:01:51.256Z",
+ "host": {
+  "cpu": "AMD EPYC 7282 16-Core Processor",
+  "logical_cpus": 64,
+  "node": "v22.10.0",
+  "loadavg_start": [
+   2.02,
+   1.91,
+   1.44
+  ]
+ },
+ "source": {
+  "manifest": "results/provenance_v2/histories/manifest.tsv",
+  "manifest_sha256": "0x454a8a8f44cc5b6461b5cb82327ce25d3d4bac03c1e572575f07bb3af132fd92",
+  "subjects": 4468,
+  "versions": 9102,
+  "by_kind": {
+   "Initial": 4468,
+   "Correction": 4358,
+   "Revision": 276
+  },
+  "by_history_length": {
+   "1": 104,
+   "2": 4094,
+   "3": 270
+  }
+ },
+ "pinned_identity": {
+  "chainId": 31337,
+  "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "codeHash": "0x301fa8ef6f777db85eda5655a210c93a4e0143ade211967f2741f35fb6669b83",
+  "deployTxHash": "0x22ce4a562c4d53a65cceece34e9718388605d2c97b08c5f17ac9bd96b0983efd",
+  "deployBlockHash": "0x43ed6eb08359fa6bbf47e5a1fd14dd9c02f1bb506d3421a44617f9cc469bafe7",
+  "trustedRegistrars": [
+   "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+  ],
+  "note": "pinned at deployment by the verifier (trust on first use); private chain, single RPC"
+ },
+ "direct_audit": {
+  "subjects": 4468,
+  "versions_expected": 9102,
+  "total_versions": 9102,
+  "count_mismatch": 0,
+  "head_mismatch": 0,
+  "parent_mismatch": 0,
+  "key_mismatch": 0,
+  "registrar_other": 0,
+  "content_hash_mismatch": 0,
+  "kind_counts": {
+   "Initial": 4468,
+   "Correction": 4358,
+   "Revision": 276
+  },
+  "events": 9102,
+  "storage_sum": 9102,
+  "py_js_hash_mismatch": 0,
+  "ms": 49816.701712
+ },
+ "verifier_full": {
+  "ok": true,
+  "complete": true,
+  "eventsObserved": 9102,
+  "totalVersions": 9102,
+  "storageVersions": 9102,
+  "versionsChecked": 9102,
+  "receiptsChecked": 4468,
+  "trust": {
+   "chainIdentity": [
+    "chainId",
+    "codeHash",
+    "deployTxHash",
+    "deployBlockHash"
+   ],
+   "registrarPolicy": "verifier_held",
+   "trustedRegistrars": 1,
+   "registrarsObserved": [
+    "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+   ],
+   "rpc": "single endpoint; a coherently lying node is not detectable"
+  },
+  "findings": 0,
+  "finding_types": {}
+ },
+ "negative_controls": {
+  "untrusted_writer": {
+   "policy": {
+    "ok": false,
+    "complete": false,
+    "eventsObserved": 9103,
+    "totalVersions": 9103,
+    "storageVersions": 9103,
+    "versionsChecked": 9103,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 2,
+    "finding_types": {
+     "expected_version_count_mismatch": 1,
+     "registrar_not_trusted": 1
+    }
+   },
+   "no_policy": {
+    "ok": false,
+    "complete": false,
+    "eventsObserved": 9103,
+    "totalVersions": 9103,
+    "storageVersions": 9103,
+    "versionsChecked": 9103,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "contract_allowlist_only",
+     "trustedRegistrars": null,
+     "registrarsObserved": [
+      "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 1,
+    "finding_types": {
+     "expected_version_count_mismatch": 1
+    }
+   }
+  },
+  "omitted_event": {
+   "ok": false,
+   "complete": false,
+   "eventsObserved": 9101,
+   "totalVersions": 9102,
+   "storageVersions": 9102,
+   "versionsChecked": 9102,
+   "receiptsChecked": 4468,
+   "trust": {
+    "chainIdentity": [
+     "chainId",
+     "codeHash",
+     "deployTxHash",
+     "deployBlockHash"
+    ],
+    "registrarPolicy": "verifier_held",
+    "trustedRegistrars": 1,
+    "registrarsObserved": [
+     "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    ],
+    "rpc": "single endpoint; a coherently lying node is not detectable"
+   },
+   "findings": 2,
+   "finding_types": {
+    "event_missing": 1,
+    "total_events_mismatch": 1
+   }
+  },
+  "altered_payload": {
+   "ok": false,
+   "complete": true,
+   "eventsObserved": 9102,
+   "totalVersions": 9102,
+   "storageVersions": 9102,
+   "versionsChecked": 9102,
+   "receiptsChecked": 4468,
+   "trust": {
+    "chainIdentity": [
+     "chainId",
+     "codeHash",
+     "deployTxHash",
+     "deployBlockHash"
+    ],
+    "registrarPolicy": "verifier_held",
+    "trustedRegistrars": 1,
+    "registrarsObserved": [
+     "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    ],
+    "rpc": "single endpoint; a coherently lying node is not detectable"
+   },
+   "findings": 1,
+   "finding_types": {
+    "record_hash_mismatch": 1
+   }
+  },
+  "coherent_lying_rpc": {
+   "verifier_without_inventory_or_receipt_for_subject": {
+    "ok": true,
+    "complete": true,
+    "eventsObserved": 9100,
+    "totalVersions": 9100,
+    "storageVersions": 9100,
+    "versionsChecked": 9100,
+    "receiptsChecked": 4467,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 0,
+    "finding_types": {}
+   },
+   "verifier_with_inventory": {
+    "ok": false,
+    "complete": false,
+    "eventsObserved": 9100,
+    "totalVersions": 9100,
+    "storageVersions": 9100,
+    "versionsChecked": 9100,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 1,
+    "finding_types": {
+     "expected_subject_missing": 1
+    }
+   }
+  },
+  "substituted_registrar": {
+   "same_address": true,
+   "same_chainId": true,
+   "pinned_chainId_address_policy": {
+    "ok": false,
+    "complete": true,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 9102,
+    "finding_types": {
+     "registrar_not_trusted": 9102
+    }
+   },
+   "pinned_full_identity_policy": {
+    "ok": false,
+    "complete": false,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 9104,
+    "finding_types": {
+     "deploy_tx_not_found": 1,
+     "deploy_block_unknown": 1,
+     "registrar_not_trusted": 9102
+    }
+   },
+   "pinned_chainId_no_policy": {
+    "ok": true,
+    "complete": true,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId"
+     ],
+     "registrarPolicy": "contract_allowlist_only",
+     "trustedRegistrars": null,
+     "registrarsObserved": [
+      "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 0,
+    "finding_types": {}
+   }
+  },
+  "substituted_endpoint": {
+   "same_address": true,
+   "K0_chainId_address_policy": {
+    "ok": true,
+    "complete": true,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 0,
+    "trust": {
+     "chainIdentity": [
+      "chainId"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 0,
+    "finding_types": {}
+   },
+   "K0_full_identity_pin": {
+    "ok": false,
+    "complete": false,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 0,
+    "trust": {
+     "chainIdentity": [
+      "chainId",
+      "codeHash",
+      "deployTxHash",
+      "deployBlockHash"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 1,
+    "finding_types": {
+     "deploy_block_hash_mismatch": 1
+    }
+   },
+   "K1_receipts": {
+    "ok": false,
+    "complete": true,
+    "eventsObserved": 9102,
+    "totalVersions": 9102,
+    "storageVersions": 9102,
+    "versionsChecked": 9102,
+    "receiptsChecked": 4468,
+    "trust": {
+     "chainIdentity": [
+      "chainId"
+     ],
+     "registrarPolicy": "verifier_held",
+     "trustedRegistrars": 1,
+     "registrarsObserved": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+     ],
+     "rpc": "single endpoint; a coherently lying node is not detectable"
+    },
+    "findings": 1,
+    "finding_types": {
+     "receipt_missing": 1
+    }
+   }
+  }
+ },
+ "gas": {
+  "batch_size": 50,
+  "batches": 184,
+  "total": 2301655416,
+  "all_success": true,
+  "per_item_mean_by_version": {
+   "1": 239604.67233661594,
+   "2": 265663.94981668197,
+   "3": 265719.4925925926
+  }
+ },
+ "wall_ms": {
+  "deploy": 18.83489499999996,
+  "register_total": 12931.084416999998,
+  "batch_p50": 64.3718779999981,
+  "batch_p95": 124.63998100000026,
+  "direct_audit": 49816.701712,
+  "verifier_full": 54816.89062399999
+ },
+ "notes": [
+  "v1 records are the frozen-derived records of results/e2e/store, unchanged; v2 is a metadata correction (no new inference); v3 are real B2_low generations.",
+  "The original 2026-10-31 instance (verifier-2.1.0 report) no longer exists; this is a new, separately reported run. That report is not rewritten.",
+  "Local private chain: no public-network latency, fees, finality or independent operation is measured."
+ ]
+}

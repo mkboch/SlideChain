@@ -1,0 +1,9 @@
+figure_id,condition,task,n_attempts,eligible,eligible_rate,truncated,invalid_json,mean_items_per_eligible_output_by_model,cross_model_mean_distance,cross_model_ci_low,cross_model_ci_high,cross_model_n_slides
+Mod-summary,M_combined,concepts,483,416,0.8612836439,59,8,Qwen2-VL-7B=8.800 (n=115); Qwen3-VL-4B=12.707 (n=157); LLaVA-OV-7B=9.062 (n=144),0.717360142,0.6873965131,0.7461965561,108
+Mod-summary,M_combined,triples,483,471,0.9751552795,8,4,Qwen2-VL-7B=7.444 (n=160); Qwen3-VL-4B=6.579 (n=159); LLaVA-OV-7B=7.638 (n=152),0.9620363148,0.9516180915,0.971317118,149
+Mod-summary,M_image_only,concepts,483,446,0.9233954451,34,3,Qwen2-VL-7B=2.929 (n=154); Qwen3-VL-4B=8.250 (n=160); LLaVA-OV-7B=5.939 (n=132),0.7178568268,0.6615141387,0.7665562435,127
+Mod-summary,M_image_only,triples,483,464,0.9606625259,16,3,Qwen2-VL-7B=4.314 (n=159); Qwen3-VL-4B=4.181 (n=160); LLaVA-OV-7B=2.890 (n=145),0.91382978,0.8887648583,0.9362982917,142
+Mod-summary,M_transcript_only,concepts,483,424,0.8778467909,54,5,Qwen2-VL-7B=9.880 (n=117); Qwen3-VL-4B=11.350 (n=160); LLaVA-OV-7B=8.211 (n=147),0.6682412989,0.6336623019,0.703353672,107
+Mod-summary,M_transcript_only,triples,483,472,0.9772256729,6,5,Qwen2-VL-7B=8.377 (n=159); Qwen3-VL-4B=6.466 (n=161); LLaVA-OV-7B=7.487 (n=152),0.9664026577,0.9583857352,0.9743911877,150
+Mod-summary,M_blank_image,concepts,483,418,0.8654244306,58,7,Qwen2-VL-7B=9.922 (n=115); Qwen3-VL-4B=10.881 (n=160); LLaVA-OV-7B=9.392 (n=143),0.6409153641,0.6198562114,0.6604775681,102
+Mod-summary,M_blank_image,triples,483,466,0.9648033126,11,6,Qwen2-VL-7B=8.516 (n=159); Qwen3-VL-4B=6.441 (n=161); LLaVA-OV-7B=8.699 (n=146),0.9601724863,0.9472949912,0.9714400121,145

@@ -1,0 +1,9 @@
+figure_id,model,model_short,task,n_attempts,n_eligible,n_failed,failure_rate,n_empty,empty_rate_among_eligible,mean_items_per_eligible_slide,median,sd,q1,q3,iqr,min,max,unit,matches_pipeline
+S-model-dist,OpenGVLab/InternVL3-14B,InternVL3-14B,concepts,1117,1116,1,0.0008952551,3,0.002688172,11.2867383513,14.0,3.6533961996,9.0,14.0,5.0,0,17,unique normalised item keys per eligible output,True
+S-model-dist,Qwen/Qwen2-VL-7B-Instruct,Qwen2-VL-7B,concepts,1117,861,256,0.2291853178,0,0.0,7.756097561,8,4.7905891864,3.0,12.0,9.0,1,19,unique normalised item keys per eligible output,True
+S-model-dist,Qwen/Qwen3-VL-4B-Instruct,Qwen3-VL-4B,concepts,1117,1102,15,0.0134288272,4,0.0036297641,12.5054446461,14.0,3.626457843,11.0,15.0,4.0,0,26,unique normalised item keys per eligible output,True
+S-model-dist,llava-hf/llava-onevision-qwen2-7b-ov-hf,LLaVA-OV-7B,concepts,1117,1014,103,0.0922112802,3,0.0029585799,8.7406311637,8.0,3.8040330336,6.0,11.0,5.0,0,20,unique normalised item keys per eligible output,True
+S-model-dist,OpenGVLab/InternVL3-14B,InternVL3-14B,triples,1117,1117,0,0.0,6,0.0053715309,5.9239033124,6,2.155789858,5.0,7.0,2.0,0,14,unique normalised item keys per eligible output,True
+S-model-dist,Qwen/Qwen2-VL-7B-Instruct,Qwen2-VL-7B,triples,1117,1106,11,0.0098478066,3,0.0027124774,4.7540687161,5.0,3.0111567343,2.0,7.0,5.0,0,12,unique normalised item keys per eligible output,True
+S-model-dist,Qwen/Qwen3-VL-4B-Instruct,Qwen3-VL-4B,triples,1117,1116,1,0.0008952551,76,0.0681003584,6.8727598566,7.0,2.8970267578,5.0,10.0,5.0,0,14,unique normalised item keys per eligible output,True
+S-model-dist,llava-hf/llava-onevision-qwen2-7b-ov-hf,LLaVA-OV-7B,triples,1117,1034,83,0.0743061773,25,0.0241779497,6.2678916828,6.0,2.7473112798,5.0,8.0,3.0,0,13,unique normalised item keys per eligible output,True

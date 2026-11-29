@@ -1,0 +1,2 @@
+# Analysis environment (standard library + Pillow). See requirements/README.md for the embedding and inference environments.
+-r requirements/analysis.txt

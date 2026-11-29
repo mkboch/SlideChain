@@ -1,0 +1,108 @@
+{
+ "generated_utc": "2026-11-01T03:13:28Z",
+ "config": "configs/embedding_matching_sensitivity_v1.json",
+ "config_sha256": "2e5ded82c40a8b4ac4b1df432fbcbda4183139ad0e4c7254d353cf875666d079",
+ "script_sha256": "f3e4ddb16fb62fbdbbe9b094d54db80e5847a339cff9e48bd57a41f32e2642d9",
+ "analyze_corpus_sha256": "1c24a05b8a77cde9192028d7bf3cc6dc458f7ef6fb691e4999e2cdca64f9a8f9",
+ "metrics_sha256": "40ba01b052ab8640397453c814048108c5c07767a55b8704e2a8c128bc8aa4cb",
+ "n_records": 8936,
+ "exact_baselines_reproduce_published": {
+  "M0_exact": true,
+  "T_exact_spo": true,
+  "T_exact_so": true
+ },
+ "published": {
+  "concepts/term": 0.701273,
+  "triples/spo": 0.957009,
+  "triples/so": 0.931475
+ },
+ "models": {
+  "primary": {
+   "id": "sentence-transformers/all-mpnet-base-v2",
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "snapshot": "/scratch/manikm/huggingface_cache/hub/models--sentence-transformers--all-mpnet-base-v2/snapshots/e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "files_sha256": {
+    "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+    "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+    "data_config.json": "32edcb108fc2516b920734a862ae0692bcae1c5d45d5f8d972cb0d53434a4c54",
+    "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+    "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+    "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+    "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+    "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+    "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56"
+   },
+   "max_seq_length": 384,
+   "modules": [
+    "Transformer",
+    "Pooling",
+    "Normalize"
+   ],
+   "pooling": {
+    "word_embedding_dimension": 768,
+    "pooling_mode_cls_token": false,
+    "pooling_mode_mean_tokens": true,
+    "pooling_mode_max_tokens": false,
+    "pooling_mode_mean_sqrt_len_tokens": false
+   },
+   "n_unique_texts_embedded": 45718
+  },
+  "secondary": {
+   "id": "BAAI/bge-base-en-v1.5",
+   "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+   "snapshot": "/scratch/manikm/huggingface_cache/hub/models--BAAI--bge-base-en-v1.5/snapshots/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+   "files_sha256": {
+    "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+    "config_sentence_transformers.json": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+    "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "1_Pooling/config.json": "c9bef85e8bbf4b2eab4941b3fb62bd33f88686748b478f2e264d256472d9643b"
+   },
+   "max_seq_length": 512,
+   "modules": [
+    "Transformer",
+    "Pooling",
+    "Normalize"
+   ],
+   "pooling": {
+    "word_embedding_dimension": 768,
+    "pooling_mode_cls_token": true,
+    "pooling_mode_mean_tokens": false,
+    "pooling_mode_max_tokens": false,
+    "pooling_mode_mean_sqrt_len_tokens": false
+   },
+   "n_unique_texts_embedded": 45718
+  }
+ },
+ "python": "3.10.20",
+ "packages": {
+  "sentence-transformers": "3.0.1",
+  "transformers": "4.57.6",
+  "torch": "2.4.0",
+  "tokenizers": "0.22.2",
+  "safetensors": "0.7.0",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "datasets": "2.21.0",
+  "huggingface-hub": "0.36.2",
+  "matplotlib": "3.10.9"
+ },
+ "torch_threads": 32,
+ "device": "cpu",
+ "status": "SENSITIVITY of a model-output agreement statistic to the matching rule. An embedding match is an automatic proximity CANDIDATE, never human-verified semantic equivalence and never factual correctness.",
+ "validation": "Not validated against expert equivalence judgements: none exist. Planned: precision/recall of each matcher against adjudicated equivalence on the expert sample (annotations/expert_protocol_v0.3_addendum.md) when labels exist.",
+ "outputs_sha256": {
+  "summary.csv": "3d858d2942e1cfd5b13678535b1d252e7a936668015e0ccebcf439eed7654006",
+  "probes.csv": "ab26e4c0e8a834d8fffd1d612f02cbd360a16f4fbb890b0a52a53a11c974e7af",
+  "stsb_calibration.csv": "6438e1c429a57cd392d12ed352ae621738518693347ae4dcf2e9f8e206cb14f0",
+  "examples.csv": "7c5f03fad8e8977f0ed0a660ffde9cda8504181dc67607b9286445e0251b80ac"
+ },
+ "seconds": 546.8
+}

@@ -1,0 +1,11 @@
+column,definition
+task,task
+itemset,primary=schema-valid; S1=+allowed type; S2=S1+transcript-grounded (spec §2b)
+model,HF model id
+n_eligible,denominator: eligible records
+n_empty_sets,eligible records with 0 distinct items after normalisation
+mean_items,"mean distinct normalised items (term for concepts, spo for triples) per eligible record"
+median_items,median of the same
+ci_low,lecture-cluster bootstrap 95% CI (spec §8)
+ci_high,same
+n_clusters,number of lectures

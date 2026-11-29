@@ -1,0 +1,47 @@
+suite,test,result,run
+Hardhat (chain/test),B1 unsigned manifest,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),B2 signed hash-chained log,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),B3 SSH-signed git,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),B4 versioned registry on a PRIVATE single-operator Hardhat chain,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"sequential version history: 5 versions, ordered, numbered, parent-linked, head = last; events emitted",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),parent-hash binding: the key commits to parent and every metadata digest; on-chain key == off-chain key,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),authorization: unauthorized rejected; revoked registrar rejected; owner-only admin; ownership transfer,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),in-place mutation is impossible: no mutating function exists for versions; re-registration reverts; storage unchanged,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),kind rules: Initial/Migrated only first; later versions cannot claim Initial/Migrated,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),rejects malformed metadata,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),replay: a re-broadcast signed raw tx is rejected,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),rollback: on-chain impossible,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"independent verification passes on honest data, then flags contradiction, missing content and tampering",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),key compromise: stolen registrar key CAN append,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),batch registration is all-or-nothing; gas per item recorded,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"lost URI: commitment persists, content does not; any surviving copy still verifies",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"chain reset/replacement: same chainId, address and code; only pinned deployment block hash or receipts detect it",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"every commitment field changes the version key, and the on-chain key equals the off-chain key",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),historical retrieval: every prior version stays retrievable and unchanged after later appends,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),verify(): true only for an existing key with exactly the committed record hash,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),separate subjects,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"batch with one stale item reverts entirely; no partial state, totalVersions unchanged",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),honest RPC: full history ok and complete; counts agree; range mode is never 'complete',pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),empty event list: full mode fails,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),omitted event in the middle of a history,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),truncated history: the latest event of a subject is withheld,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"omitted subject: caught by the global count without an inventory, and per version with one",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"inventory: unregistered expected subject, wrong expected count, and",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"inconsistent RPC responses: lying totals, heads, counts, event fields; duplicated and out-of-range logs",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),deployment boundary: a full audit starting after deployment,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),snapshot: a registration after the pinned snapshot block is neither required nor counted,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),identity commitment: a record that names a different subject than its slideKey is flagged,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),backward compatible: no policy behaves as 2.1.0 and says registrar trust rests on the contract allowlist,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),policy input: invalid addresses are rejected; an explicit empty policy trusts no registrar,pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"operator allowlists a substitute registrar on-chain: accepted without a policy, flagged with one",pass,"2026-11-13 audit run, commit 177a3cf"
+Hardhat (chain/test),"A6-style reset: same address and chainId, substituted registrar",pass,"2026-11-13 audit run, commit 177a3cf"
+Go transparency log (tlog),TestVersionKeyMatchesRegistry,pass,2026-11-13 audit run
+Go transparency log (tlog),TestHonestLogVerifies,pass,2026-11-13 audit run
+Go transparency log (tlog),TestWrongKeyIsBadSignature,pass,2026-11-13 audit run
+Go transparency log (tlog),TestTamperedEntryBundleBreaksRootAndInclusion,pass,2026-11-13 audit run
+Go transparency log (tlog),TestConsistencyAppendRollbackFork,pass,2026-11-13 audit run
+Go transparency log (tlog),TestMissingWitnessCosignature,pass,2026-11-13 audit run
+Go transparency log (tlog),TestIncompleteOrUnavailableLogData,pass,2026-11-13 audit run
+Go transparency log (tlog),TestBrokenParentLinkRecorded,pass,2026-11-13 audit run
+Go transparency log (tlog),TestWitnessCosignaturePresentAndFreshness,pass,2026-11-13 audit run
+Go transparency log (tlog),TestLeafWithWrongVersionKey,pass,2026-11-13 audit run

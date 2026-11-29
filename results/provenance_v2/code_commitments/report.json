@@ -1,0 +1,533 @@
+{
+ "generated_utc": "2026-11-01T00:45:50Z",
+ "subjects": 4468,
+ "by_evidence_class": {
+  "pre_dispatch_check_logged": 4248,
+  "clean_tracked_tree": 110,
+  "not_established": 110
+ },
+ "covered": 4358,
+ "checkedCodeFilesDigest": "0x72fd5105494b739f1d467e8b3b9039dbac3bdfcfd44f8bc1cbc2978ee13ed646",
+ "registered_codeDigest_dirty_subjects": 4258,
+ "scheduler": {
+  "dispatch_events": 88,
+  "halt_events": 0
+ },
+ "nine_files_last_changed_in_commit": [
+  "dec5ccd085dfcff65bda544c55777239de330365",
+  "2026-10-28T20:49:46-04:00"
+ ],
+ "session_commits": {
+  "879ae5e2a6be6c3641dafb449fa83aa58ae4ac44": {
+   "files_match_frozen": true,
+   "files_untracked": [],
+   "gate_sha256": {
+    "scripts/run_production.py": "80ea34e52fe7eaf05e2cd908ad29af9cb1218dfadeb1815e83dead6b2af60a3e",
+    "src/slidechain_rev/production_checks.py": "ac2e6c00b99643cdd12616708cf38338bb1703bed2ca1faf6dc718f4a20f28da"
+   },
+   "commit_time": "2026-10-29T07:08:23-04:00"
+  },
+  "2e57c80b622dab3ca636ad5fedd72239cc6394c8": {
+   "files_match_frozen": true,
+   "files_untracked": [],
+   "gate_sha256": {
+    "scripts/run_production.py": "80ea34e52fe7eaf05e2cd908ad29af9cb1218dfadeb1815e83dead6b2af60a3e",
+    "src/slidechain_rev/production_checks.py": "ac2e6c00b99643cdd12616708cf38338bb1703bed2ca1faf6dc718f4a20f28da"
+   },
+   "commit_time": "2026-10-29T07:31:37-04:00"
+  },
+  "aa822792b48565422ea64e6859f91c627d4fedb3": {
+   "files_match_frozen": true,
+   "files_untracked": [],
+   "gate_sha256": {
+    "scripts/run_production.py": "80ea34e52fe7eaf05e2cd908ad29af9cb1218dfadeb1815e83dead6b2af60a3e",
+    "src/slidechain_rev/production_checks.py": "ac2e6c00b99643cdd12616708cf38338bb1703bed2ca1faf6dc718f4a20f28da"
+   },
+   "commit_time": "2026-10-29T16:00:30-04:00"
+  },
+  "bbf08b4479b859dcdec803c212fd95ee9b8c4c68": {
+   "files_match_frozen": true,
+   "files_untracked": [],
+   "gate_sha256": {
+    "scripts/run_production.py": null,
+    "src/slidechain_rev/production_checks.py": null
+   },
+   "commit_time": "2026-10-28T20:59:33-04:00"
+  },
+  "a59af2300cf6975a705bae8c3f3e1714e311f76d": {
+   "files_match_frozen": true,
+   "files_untracked": [],
+   "gate_sha256": {
+    "scripts/run_production.py": null,
+    "src/slidechain_rev/production_checks.py": null
+   },
+   "commit_time": "2026-10-28T21:08:40-04:00"
+  }
+ },
+ "units": [
+  {
+   "run": "results/runs/prod_v2/L1",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 64
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 64
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 64
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 64
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 60
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 60
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 60
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 60
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 30
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 30
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 30
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 30
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 55
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 45
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 45
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 45
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 45
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 40
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 40
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 40
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 40
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 49
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 49
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 49
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 49
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 50
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 42
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 42
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 42
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 42
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 47
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 47
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 47
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 47
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 43
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "model": "OpenGVLab/InternVL3-14B",
+   "pre_dispatch_check_logged": 29
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "pre_dispatch_check_logged": 29
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "pre_dispatch_check_logged": 29
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "pre_dispatch_check_logged": 29
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "model": "OpenGVLab/InternVL3-14B",
+   "clean_tracked_tree": 55
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "clean_tracked_tree": 55
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "not_established": 55
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "not_established": 55
+  }
+ ],
+ "statement": "A pre-unit check attests the on-disk files at dispatch time; it is not remote attestation of runtime execution. not_established subjects keep only the registered codeDigest; their commit-level file hashes match but uncommitted changes at run time cannot be excluded.",
+ "outputs_sha256": {
+  "subject_code_commitments.tsv": "40fbf6f1e92ec95832630759a8bfb5ad9d2c6ef854aa81e7180211b837335de3"
+ }
+}

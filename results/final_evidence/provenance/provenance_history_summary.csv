@@ -1,0 +1,17 @@
+metric,value,previous
+"subjects (lecture, slide, model streams)",4468,4468
+versions registered,9102,9102
+Initial versions,4468,4468
+Correction versions (code-evidence metadata corrections; no new inference),4358,4358
+"Revision versions (real alternative generations, image budget B2_low)",276,276
+subjects with 1 / 2 / 3 versions,104 / 4094 / 270,104 / 4094 / 270
+sum check 1*n1 + 2*n2 + 3*n3,9102,9102
+unique version keys (own keccak),9102,
+independent check failures (all record/ledger checks),0,0
+on-chain read-back vs own computation: extra_onchain,0,0
+on-chain read-back vs own computation: head_flag_mismatch,0,0
+on-chain read-back vs own computation: kind_mismatch,0,0
+on-chain read-back vs own computation: parentKey_mismatch,0,0
+on-chain read-back vs own computation: recordHash_mismatch,0,0
+on-chain read-back vs own computation: untrusted_registrar,0,0
+on-chain read-back vs own computation: versionKey_mismatch,0,0

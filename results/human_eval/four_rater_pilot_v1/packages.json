@@ -1,0 +1,105 @@
+{
+ "generated_utc": "2026-11-13T01:41:35Z",
+ "config": "configs/human_eval_four_rater_pilot_v1.json",
+ "content_status": "template-only (content withheld pending permission)",
+ "slides": 48,
+ "rows_per_participant": 3958,
+ "rows_by_type": {
+  "A_concept": 720,
+  "A_relation": 480,
+  "B_concept": 1055,
+  "B_triple": 1056,
+  "C_concept_pair": 216,
+  "C_triple_pair": 431
+ },
+ "row_manifest_sha256": "d2dd14143683f63a652f0e291086933e55f846a519aea0caaa9d4126da9929d1",
+ "files_sha256": {
+  "P01/instruction.md": "d1ba2c594e737b6d7a393c7ab4bd406d796681614ce8bab5e493222ab1f3fc9d",
+  "P01/output1.csv": "d42022494846e7cfe53f7eba830e52a90dc10fbd7a3309b49da4b8bf9dcc613e",
+  "P02/instruction.md": "5e96363a2846460437b057219b45e1d31963f875780c58f3d30f1a877709d539",
+  "P02/output2.csv": "78764590e88a85fb378eff6cc2c7886832dfef010e462bad088049e49f24f80a",
+  "P03/instruction.md": "79edf4e297e5bb434cec968de4615b2b9e65558285c310475e7b34c94709255e",
+  "P03/output3.csv": "40a94eb4ab9d5379a6ca16d6eb5c74a4473e47d52596bf6be660358579d4e1a6",
+  "P04/instruction.md": "566149010989a762b0c5352620bc88f1b59169fb4d0b2c80f7d10cbf756bdef7",
+  "P04/output4.csv": "5a22c78f3737bf46a6e49c7a165a14312c83cc4daa28f8b9ffb44a4bc37f4792"
+ },
+ "screen": {
+  "transcripts_screened": 1117,
+  "transcript_window_hits": [],
+  "item_string_hits_3plus_words": [],
+  "secret_hits": [],
+  "short_item_strings_in_instruction": [
+   "a tool",
+   "artifacts",
+   "attenuation",
+   "detector",
+   "direction",
+   "energy",
+   "equations",
+   "evaluation",
+   "frequency",
+   "frequency domain",
+   "image",
+   "images",
+   "independent",
+   "iterative",
+   "iterative methods",
+   "knowledge",
+   "machine learning",
+   "medical imaging",
+   "optical",
+   "pet spect",
+   "processing",
+   "quality metric",
+   "radiation",
+   "reconstruction",
+   "resolution",
+   "sensitivity",
+   "signal",
+   "signal processing",
+   "spect",
+   "structures",
+   "support",
+   "tomography",
+   "tools",
+   "ultrasound",
+   "uncertainty",
+   "value"
+  ],
+  "ok": true
+ },
+ "zips": {
+  "SlideChain_Evaluation_P01.zip": {
+   "sha256": "cec4629b7bac7e85b8471b5229ecf3b4f60e20aef8d2ea9489065a6ec305578d",
+   "bytes": 31081,
+   "members": [
+    "instruction.md",
+    "output1.csv"
+   ]
+  },
+  "SlideChain_Evaluation_P02.zip": {
+   "sha256": "1860df2142216d1830f98c776d5565a8228a4e0c25590ae8ded6ff1e6b63c4ac",
+   "bytes": 31078,
+   "members": [
+    "instruction.md",
+    "output2.csv"
+   ]
+  },
+  "SlideChain_Evaluation_P03.zip": {
+   "sha256": "cde2fdd15e06c4e39d5e4fdd4c2a0369c500dcd4178e849c706729e094a78822",
+   "bytes": 31079,
+   "members": [
+    "instruction.md",
+    "output3.csv"
+   ]
+  },
+  "SlideChain_Evaluation_P04.zip": {
+   "sha256": "4b5206aa106f6a0ff55a43beb1a8814bd572f2e6a01842dd4c5357a632631688",
+   "bytes": 31079,
+   "members": [
+    "instruction.md",
+    "output4.csv"
+   ]
+  }
+ }
+}

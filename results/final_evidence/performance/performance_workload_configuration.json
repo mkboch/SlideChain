@@ -1,0 +1,62 @@
+{
+ "config": {
+  "schema": "slidechain-matched-perf-trials-v1",
+  "declared_before_outcomes": true,
+  "purpose": "Five controlled trials per substrate on the same 9,102 Registrations (results/provenance_v2/histories/manifest.tsv), each in a FRESH OS process, interleaved B4, B5, B4, B5, ... so slow drift of host load affects both equally. Earlier runs (results/provenance_v2/history_registration_report.json, results/tlog/perf_report.json, results/bench/throughput_reconcile_v1.json, results/bench/local_full_v1_1_2026-10-29.json) are kept unchanged.",
+  "trials_per_backend": 5,
+  "order": "B4_1, B5_1, B4_2, B5_2, ..., B4_5, B5_5",
+  "cooldown_seconds_between_trials": 10,
+  "host_preconditions": "no other job of this project running; 1-minute load average recorded at each trial start; GPUs not used",
+  "backends": {
+   "B4": {
+    "command": "npx hardhat run bench/registry_trial.js (cwd chain/)",
+    "confirmation": "registerBatch receipt returned with status success (automine, single node)",
+    "batch": 50,
+    "verification": "verifier-2.2.0 full mode (JavaScript, viem, in-process EDR JSON-RPC), trustedRegistrars + pinned chainId, codeHash, deployment tx and block, strict inventory, receipts for every head, whole store"
+   },
+   "B5": {
+    "command": "node bench/tlog_perf.js with TLOG_CONFIGS=lowlat_batch50 TLOG_TRIALS=1 (cwd chain/)",
+    "confirmation": "entry covered by a log-signed checkpoint cosigned by the witness and published (fail-closed)",
+    "batch": 50,
+    "checkpoint_interval": "100ms",
+    "batch_max_age": "50ms",
+    "verification": "sctlog verify (Go): signatures, witness cosignature, entries -> root, 9,102 inclusion proofs, consistency vs an earlier checkpoint, version chains, content hashes from the store, inventory; 3 repeats per trial"
+   }
+  },
+  "measures": [
+   "start/end UTC",
+   "subjects and versions",
+   "registration wall time to confirmation of the last version",
+   "throughput = versions / registration wall time",
+   "verification wall time",
+   "process-tree peak RSS (sum over live descendants, sampled every 250 ms)",
+   "process-tree CPU seconds (user + system, os.wait4 of the root, which includes waited descendants)",
+   "gas (B4)",
+   "errors and retries",
+   "log storage bytes (B5)"
+  ],
+  "statistics": "per backend: n, mean, sample SD (n-1), median, min, max of each trial-level measure; recomputed independently by scripts/check_matched_perf.py from the raw per-trial files",
+  "interpretation_rule": "Differences are between two IMPLEMENTATIONS (JavaScript + in-process EVM + JSON-RPC vs Go + local files + loopback witness) on one host; they are not attributed to the substrate unless a component-level measurement isolates the cause"
+ },
+ "run_environment": {
+  "generated_utc": "2026-11-01T03:28:52Z",
+  "config_sha256": "01031d070a701b19d2f9c875237d69fb64329159c12b5de54ddd1a3332665531",
+  "node": "v22.10.0",
+  "tlog_bin_sha256": {
+   "sctlog": "1ad24e71aebcc26a1091fabf9ec8f5adfd981ec70ae062ddf8532b6e90446d03",
+   "litewitness": "c9c56d12882452ea10264f2c3547caaf47c8a38c9feeb0e5ee96a5134a754719",
+   "witnessctl": "48f4548118340e0f8cf92f8727ab7246813f1bc55738c133db30c5f0fb0326f8"
+  },
+  "cpu": "AMD EPYC 7282 16-Core Processor",
+  "logical_cpus": 64,
+  "scripts_sha256": {
+   "chain/bench/registry_trial.js": "9640b4f2348ad6f9ef9b00cfbdb1d3aa01c60212c25c1e25868206ca054b2117",
+   "chain/bench/tlog_perf.js": "175c4ae2766c42d4405b4651d4bd09371cb17850e329b25a1a8df859e143c207",
+   "chain/lib/verifier.js": "6c6fb8795fdc1d77f307be2335ec77e578ac05a11cc8d1cd691eeacbf116160f",
+   "scripts/run_matched_perf_trials.py": "93dd87d358e48efdc6bdece8a726ccf78898c3e75f2649a810cd1ce60af72ed7"
+  }
+ },
+ "workload_equivalence": "both backends register the same 9,102 versions of results/provenance_v2/histories/manifest.tsv in the same order, batch size 50, fresh OS process per trial, interleaved order",
+ "not_equivalent": "implementations differ (JavaScript + in-process EVM + JSON-RPC vs Go + local files + loopback witness); confirmation semantics differ (receipt vs witness-cosigned checkpoint); differences are NOT attributable to the substrate",
+ "time_semantics": "all times are wall-clock measurements inside the process (performance.now / process timers); block timestamps are never used"
+}

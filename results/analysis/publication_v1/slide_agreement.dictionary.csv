@@ -1,0 +1,24 @@
+column,definition
+task,task
+identity,item identity (spec §4-5): term | term+cat | spo | so
+itemset,primary | S1 | S2 (spec §2b)
+lecture,lecture
+slide,slide
+n_models_eligible,models with an eligible record (0-4)
+n_pairs,eligible model pairs (0-6)
+n_pairs_both_empty,pairs where both sets are empty (distance 0 by convention)
+dispersion,mean pairwise Jaccard distance over eligible pairs (spec §6)
+dispersion_excl_both_empty,same excluding both-empty pairs
+union_breadth,"|union| over eligible models; descriptive breadth, NOT disagreement"
+mean_set_size,mean |set| over eligible models
+n_blank,eligible models with an empty set
+support_k2,share of union items in >=2 eligible models
+support_k3,share in >=3
+support_k4,share in all 4
+ineligible,model:reason for ineligible models (failures are not empty sets)
+d[InternVL3-14B|Qwen2-VL-7B],Jaccard distance for pair InternVL3-14B|Qwen2-VL-7B (blank if either is ineligible)
+d[InternVL3-14B|Qwen3-VL-4B],Jaccard distance for pair InternVL3-14B|Qwen3-VL-4B (blank if either is ineligible)
+d[InternVL3-14B|LLaVA-OV-7B],Jaccard distance for pair InternVL3-14B|LLaVA-OV-7B (blank if either is ineligible)
+d[Qwen2-VL-7B|Qwen3-VL-4B],Jaccard distance for pair Qwen2-VL-7B|Qwen3-VL-4B (blank if either is ineligible)
+d[Qwen2-VL-7B|LLaVA-OV-7B],Jaccard distance for pair Qwen2-VL-7B|LLaVA-OV-7B (blank if either is ineligible)
+d[Qwen3-VL-4B|LLaVA-OV-7B],Jaccard distance for pair Qwen3-VL-4B|LLaVA-OV-7B (blank if either is ineligible)

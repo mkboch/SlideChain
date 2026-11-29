@@ -1,0 +1,248 @@
+No contracts to compile
+
+Running node:test tests
+
+  attack harness: same attacks, same verifier knowledge levels
+    ✔ B1 unsigned manifest (attacker controls storage incl. manifest)
+    ✔ B2 signed hash-chained log (Ed25519)
+    ✔ B3 SSH-signed git (content-addressed history) (8734ms)
+{
+ "B1_unsigned_hash_manifest": {
+  "A1_edit_record": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A2_serve_old_version_as_latest": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A3_forge_index_entry": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A4_drop_latest_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A5_insider_rewrite_with_valid_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A5b_insider_appends_malicious_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A6a_unauthorized_rekey_and_republish": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A6b_reset_and_republish_with_legitimate_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A6c_substituted_key_accepted_by_verifier": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+  },
+  "A7_incorrect_record_at_publication": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A8_delete_offchain_content": {
+   "K0_publisher_only": "DETECTED(missing)",
+   "K1_with_prior_checkpoint": "DETECTED(missing)"
+  }
+ },
+ "B2_signed_hash_chained_log": {
+  "A1_edit_record": {
+   "K0_publisher_only": "DETECTED(hash_mismatch)",
+   "K1_with_prior_checkpoint": "DETECTED(hash_mismatch)"
+  },
+  "A2_serve_old_version_as_latest": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(truncated_vs_checkpoint)"
+  },
+  "A3_forge_index_entry": {
+   "K0_publisher_only": "DETECTED(bad_signature)",
+   "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+  },
+  "A4_drop_latest_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(truncated_vs_checkpoint)"
+  },
+  "A5_insider_rewrite_with_valid_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+  },
+  "A5b_insider_appends_malicious_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A6a_unauthorized_rekey_and_republish": {
+   "K0_publisher_only": "DETECTED(bad_signature)",
+   "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+  },
+  "A6b_reset_and_republish_with_legitimate_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+  },
+  "A6c_substituted_key_accepted_by_verifier": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+  },
+  "A7_incorrect_record_at_publication": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A8_delete_offchain_content": {
+   "K0_publisher_only": "DETECTED(hash_mismatch)",
+   "K1_with_prior_checkpoint": "DETECTED(hash_mismatch)"
+  }
+ },
+ "B3_ssh_signed_git": {
+  "A1_edit_record": {
+   "K0_publisher_only": "DETECTED(worktree_differs_from_signed_commit)",
+   "K1_with_prior_checkpoint": "DETECTED(worktree_differs_from_signed_commit)"
+  },
+  "A2_serve_old_version_as_latest": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+  },
+  "A3_forge_index_entry": {
+   "K0_publisher_only": "DETECTED(bad_signature)",
+   "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+  },
+  "A4_drop_latest_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+  },
+  "A5_insider_rewrite_with_valid_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+  },
+  "A5b_insider_appends_malicious_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A6a_unauthorized_rekey_and_republish": {
+   "K0_publisher_only": "DETECTED(bad_signature)",
+   "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+  },
+  "A6b_reset_and_republish_with_legitimate_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+  },
+  "A6c_substituted_key_accepted_by_verifier": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+  },
+  "A7_incorrect_record_at_publication": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A8_delete_offchain_content": {
+   "K0_publisher_only": "DETECTED(worktree_differs_from_signed_commit)",
+   "K1_with_prior_checkpoint": "DETECTED(worktree_differs_from_signed_commit)"
+  }
+ },
+ "B4_versioned_registry_private_local_chain": {
+  "A1_edit_record": {
+   "K0_publisher_only": "DETECTED(hash_not_committed)",
+   "K1_with_prior_checkpoint": "DETECTED(hash_not_committed)"
+  },
+  "A2_serve_old_version_as_latest": {
+   "K0_publisher_only": "DETECTED(not_current_head)",
+   "K1_with_prior_checkpoint": "DETECTED(not_current_head)"
+  },
+  "A3_forge_index_entry": {
+   "K0_publisher_only": "DETECTED(hash_not_committed)",
+   "K1_with_prior_checkpoint": "DETECTED(hash_not_committed)"
+  },
+  "A4_drop_latest_version": {
+   "K0_publisher_only": "DETECTED(content_unavailable)",
+   "K1_with_prior_checkpoint": "DETECTED(content_unavailable)"
+  },
+  "A5_insider_rewrite_with_valid_key": {
+   "K0_publisher_only": "PREVENTED(StaleParent_revert)",
+   "K1_with_prior_checkpoint": "PREVENTED(StaleParent_revert)"
+  },
+  "A5b_insider_appends_malicious_version": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A6a_unauthorized_rekey_and_republish": {
+   "K0_publisher_only": "DETECTED(registrar_not_pinned)",
+   "K1_with_prior_checkpoint": "DETECTED(registrar_not_pinned)"
+  },
+  "A6b_reset_and_republish_with_legitimate_key": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(receipt_missing)"
+  },
+  "A6c_substituted_key_accepted_by_verifier": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "DETECTED(receipt_missing)"
+  },
+  "A7_incorrect_record_at_publication": {
+   "K0_publisher_only": "NOT_DETECTED",
+   "K1_with_prior_checkpoint": "NOT_DETECTED"
+  },
+  "A8_delete_offchain_content": {
+   "K0_publisher_only": "DETECTED(content_unavailable)",
+   "K1_with_prior_checkpoint": "DETECTED(content_unavailable)"
+  }
+ }
+}
+    ✔ B4 versioned registry on a PRIVATE single-operator Hardhat chain (off-chain records) (2010ms)
+
+# gas v1.1: first version 283153
+# gas v1.1: revision 291758
+  VersionedProvenanceRegistry v1.1 (local Hardhat EDR only)
+    ✔ sequential version history: 5 versions, ordered, numbered, parent-linked, head = last; events emitted (103ms)
+    ✔ parent-hash binding: the key commits to parent and every metadata digest; on-chain key == off-chain key
+    ✔ authorization: unauthorized rejected; revoked registrar rejected; owner-only admin; ownership transfer (122ms)
+    ✔ in-place mutation is impossible: no mutating function exists for versions; re-registration reverts; storage unchanged
+    ✔ kind rules: Initial/Migrated only first; later versions cannot claim Initial/Migrated
+    ✔ rejects malformed metadata (zero subject, record or digests)
+    ✔ replay: a re-broadcast signed raw tx is rejected (nonce); re-submitting the same registration reverts (StaleParent) (144ms)
+    ✔ rollback: on-chain impossible (StaleParent); serving an older version as latest is caught by head()
+    ✔ independent verification passes on honest data, then flags contradiction, missing content and tampering (311ms)
+    ✔ key compromise: stolen registrar key CAN append (limitation); revocation stops it; history intact; recovery is append-only
+# gas v1.1: batch of 10 = 2408227 (240822 per item)
+    ✔ batch registration is all-or-nothing; gas per item recorded
+    ✔ lost URI: commitment persists, content does not; any surviving copy still verifies
+# reset detected by: deploy_block_hash_mismatch, content_missing, receipt_missing
+    ✔ chain reset/replacement: same chainId, address and code; only pinned deployment block hash or receipts detect it (149ms)
+
+  registry integrity (G1 gaps, local only)
+    ✔ every commitment field changes the version key, and the on-chain key equals the off-chain key
+    ✔ historical retrieval: every prior version stays retrievable and unchanged after later appends (98ms)
+    ✔ verify(): true only for an existing key with exactly the committed record hash
+    ✔ separate subjects (slide or model stream) have independent histories; heads do not interfere
+    ✔ batch with one stale item reverts entirely; no partial state, totalVersions unchanged
+
+  independent verifier completeness (verifier-2.2.0, local only)
+    ✔ honest RPC: full history ok and complete; counts agree; range mode is never 'complete' (165ms)
+    ✔ empty event list: full mode fails (with and without inventory); range mode verifies nothing and is not complete
+    ✔ omitted event in the middle of a history
+    ✔ truncated history: the latest event of a subject is withheld
+    ✔ omitted subject: caught by the global count without an inventory, and per version with one (108ms)
+    ✔ inventory: unregistered expected subject, wrong expected count, and (strict) unexpected subject (196ms)
+    ✔ inconsistent RPC responses: lying totals, heads, counts, event fields; duplicated and out-of-range logs (307ms)
+    ✔ deployment boundary: a full audit starting after deployment (or with an unknown deployment block) is not complete (156ms)
+    ✔ snapshot: a registration after the pinned snapshot block is neither required nor counted
+    ✔ identity commitment: a record that names a different subject than its slideKey is flagged
+
+  verifier-held registrar policy (verifier-2.2.0, local only)
+    ✔ backward compatible: no policy behaves as 2.1.0 and says registrar trust rests on the contract allowlist (88ms)
+    ✔ policy input: invalid addresses are rejected; an explicit empty policy trusts no registrar
+    ✔ operator allowlists a substitute registrar on-chain: accepted without a policy, flagged with one (full and range mode) (130ms)
+    ✔ A6-style reset: same address and chainId, substituted registrar (A6a) flagged at K0; A6c and A6b distinguished (428ms)
+
+
+  36 passing (11742ms)
+
+
+
+real	0m12.897s
+user	0m23.904s
+sys	0m11.617s

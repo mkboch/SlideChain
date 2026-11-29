@@ -1,0 +1,722 @@
+{
+ "version": "claims-v2-submission-evidence",
+ "note": "New-submission evidence (2026-11-01); claims_v1.json is unchanged",
+ "claims": [
+  {
+   "id": "NS_A2_units",
+   "claim": "92 model-lecture units",
+   "file": "results/submission_evidence/v1/unit_ledger.json",
+   "path": [
+    "n_units_total"
+   ],
+   "value": 92
+  },
+  {
+   "id": "NS_A2_prod",
+   "claim": "88 production units",
+   "file": "results/submission_evidence/v1/unit_ledger.json",
+   "path": [
+    "n_production_units"
+   ],
+   "value": 88
+  },
+  {
+   "id": "NS_A2_qual",
+   "claim": "4 qualification units (L18)",
+   "file": "results/submission_evidence/v1/unit_ledger.json",
+   "path": [
+    "n_qualification_units"
+   ],
+   "value": 4
+  },
+  {
+   "id": "NS_A2_records",
+   "claim": "8,936 records",
+   "file": "results/submission_evidence/v1/unit_ledger.json",
+   "path": [
+    "records_total"
+   ],
+   "value": 8936
+  },
+  {
+   "id": "NS_A1_records",
+   "claim": "2,247 Qwen3-VL records checked",
+   "file": "results/submission_evidence/v1/qwen3_preprocessing.json",
+   "path": [
+    "qwen3_generation_records"
+   ],
+   "value": 2247
+  },
+  {
+   "id": "NS_A1_proc",
+   "claim": "processor class",
+   "file": "results/submission_evidence/v1/qwen3_preprocessing.json",
+   "path": [
+    "processor_class_in_config"
+   ],
+   "value": "Qwen3VLProcessor"
+  },
+  {
+   "id": "NS_A1_imgproc",
+   "claim": "image processor component",
+   "file": "results/submission_evidence/v1/qwen3_preprocessing.json",
+   "path": [
+    "image_processor_type_in_config"
+   ],
+   "value": "Qwen2VLImageProcessorFast"
+  },
+  {
+   "id": "NS_A1_upstream",
+   "claim": "preprocessor identical to upstream",
+   "file": "results/submission_evidence/v1/qwen3_preprocessing.json",
+   "path": [
+    "files",
+    "preprocessor_config.json",
+    "identical"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_A4_paraphrase",
+   "claim": "InternVL paraphrase 69/138",
+   "file": "results/submission_evidence/v1/sensitivity_grid.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "model": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "records_ended",
+   "value": 69,
+   "tol": 0
+  },
+  {
+   "id": "NS_A4_seed1",
+   "claim": "InternVL seed 1 0/46",
+   "file": "results/submission_evidence/v1/sensitivity_grid.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "model": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "records_ended",
+   "value": 0,
+   "tol": 0
+  },
+  {
+   "id": "NS_A4_seed2",
+   "claim": "InternVL seed 2 0/46",
+   "file": "results/submission_evidence/v1/sensitivity_grid.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "model": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "records_ended",
+   "value": 0,
+   "tol": 0
+  },
+  {
+   "id": "NS_A4_seed3",
+   "claim": "InternVL seed 3 0/46",
+   "file": "results/submission_evidence/v1/sensitivity_grid.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "model": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "records_ended",
+   "value": 0,
+   "tol": 0
+  },
+  {
+   "id": "NS_B1_covered",
+   "claim": "checkedCodeFilesDigest established for 4,358",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "covered"
+   ],
+   "value": 4358
+  },
+  {
+   "id": "NS_B1_predispatch",
+   "claim": "pre-dispatch evidence 4,248",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "by_evidence_class",
+    "pre_dispatch_check_logged"
+   ],
+   "value": 4248
+  },
+  {
+   "id": "NS_B1_clean",
+   "claim": "clean-tree evidence 110",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "by_evidence_class",
+    "clean_tracked_tree"
+   ],
+   "value": 110
+  },
+  {
+   "id": "NS_B1_notest",
+   "claim": "not established 110",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "by_evidence_class",
+    "not_established"
+   ],
+   "value": 110
+  },
+  {
+   "id": "NS_B1_dirty",
+   "claim": "registered codeDigest dirty 4,258",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "registered_codeDigest_dirty_subjects"
+   ],
+   "value": 4258
+  },
+  {
+   "id": "NS_B1_halts",
+   "claim": "0 scheduler HALT events",
+   "file": "results/provenance_v2/code_commitments/report.json",
+   "path": [
+    "scheduler",
+    "halt_events"
+   ],
+   "value": 0
+  },
+  {
+   "id": "NS_B2_versions",
+   "claim": "9,102 versions",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "source",
+    "versions"
+   ],
+   "value": 9102
+  },
+  {
+   "id": "NS_B2_init",
+   "claim": "4,468 Initial",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "source",
+    "by_kind",
+    "Initial"
+   ],
+   "value": 4468
+  },
+  {
+   "id": "NS_B2_corr",
+   "claim": "4,358 metadata Corrections",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "source",
+    "by_kind",
+    "Correction"
+   ],
+   "value": 4358
+  },
+  {
+   "id": "NS_B2_rev",
+   "claim": "276 real Revisions",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "source",
+    "by_kind",
+    "Revision"
+   ],
+   "value": 276
+  },
+  {
+   "id": "NS_B2_len3",
+   "claim": "270 subjects with 3 versions",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "source",
+    "by_history_length",
+    "3"
+   ],
+   "value": 270
+  },
+  {
+   "id": "NS_B3_ok",
+   "claim": "verifier-2.2.0 ok",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "verifier_full",
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_B3_complete",
+   "claim": "verifier-2.2.0 complete",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "verifier_full",
+    "complete"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_B3_findings",
+   "claim": "0 findings",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "verifier_full",
+    "findings"
+   ],
+   "value": 0
+  },
+  {
+   "id": "NS_B3_policy",
+   "claim": "verifier-held policy",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "verifier_full",
+    "trust",
+    "registrarPolicy"
+   ],
+   "value": "verifier_held"
+  },
+  {
+   "id": "NS_B3_ver",
+   "claim": "verifier version",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "verifier"
+   ],
+   "value": "verifier-2.2.0"
+  },
+  {
+   "id": "NS_B3_untrusted",
+   "claim": "untrusted writer flagged",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "negative_controls",
+    "untrusted_writer",
+    "policy",
+    "finding_types",
+    "registrar_not_trusted"
+   ],
+   "value": 1
+  },
+  {
+   "id": "NS_B3_subreg",
+   "claim": "substituted registrar flagged on all versions",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "negative_controls",
+    "substituted_registrar",
+    "pinned_chainId_address_policy",
+    "finding_types",
+    "registrar_not_trusted"
+   ],
+   "value": 9102
+  },
+  {
+   "id": "NS_B3_lying",
+   "claim": "coherent lying RPC undetected without inventory",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "negative_controls",
+    "coherent_lying_rpc",
+    "verifier_without_inventory_or_receipt_for_subject",
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_B3_endpointK0",
+   "claim": "substituted endpoint undetected with chainId+address only",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "negative_controls",
+    "substituted_endpoint",
+    "K0_chainId_address_policy",
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_B3_endpointK1",
+   "claim": "substituted endpoint detected with receipts",
+   "file": "results/provenance_v2/history_registration_report.json",
+   "path": [
+    "negative_controls",
+    "substituted_endpoint",
+    "K1_receipts",
+    "finding_types",
+    "receipt_missing"
+   ],
+   "value": 1
+  },
+  {
+   "id": "NS_C_A5_K0",
+   "claim": "B5 A5_insider_rewrite_with_valid_key K0_publisher_only",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A5_insider_rewrite_with_valid_key",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "NS_C_A5_K1",
+   "claim": "B5 A5_insider_rewrite_with_valid_key K1_with_prior_checkpoint",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A5_insider_rewrite_with_valid_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED(fork_vs_checkpoint)"
+  },
+  {
+   "id": "NS_C_A6b_K",
+   "claim": "B5 A6b_reset_and_republish_with_legitimate_key K_witness_hypothetical",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A6b_reset_and_republish_with_legitimate_key",
+    "K_witness_hypothetical"
+   ],
+   "value": "DETECTED(witness_cosignature_missing)"
+  },
+  {
+   "id": "NS_C_A6a_K0",
+   "claim": "B5 A6a_unauthorized_rekey_and_republish K0_publisher_only",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A6a_unauthorized_rekey_and_republish",
+    "K0_publisher_only"
+   ],
+   "value": "DETECTED(bad_signature)"
+  },
+  {
+   "id": "NS_C_A6c_K",
+   "claim": "B5 A6c_substituted_key_accepted_by_verifier K_witness_hypothetical",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A6c_substituted_key_accepted_by_verifier",
+    "K_witness_hypothetical"
+   ],
+   "value": "DETECTED(witness_cosignature_missing)"
+  },
+  {
+   "id": "NS_C_A5b_K",
+   "claim": "B5 A5b_insider_appends_malicious_version K_witness_hypothetical",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A5b_insider_appends_malicious_version",
+    "K_witness_hypothetical"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "NS_C_A7_K",
+   "claim": "B5 A7_incorrect_record_at_publication K_witness_hypothetical",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5_witnessed_transparency_log",
+    "A7_incorrect_record_at_publication",
+    "K_witness_hypothetical"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "NS_C_B5s_A2_K0",
+   "claim": "B5s rollback undetected at K0",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5s_transparency_log_files_in_attacker_storage",
+    "A2_serve_old_version_as_latest",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "NS_C_B5s_A2_Kw",
+   "claim": "B5s rollback stale at K_witness",
+   "file": "results/tlog/detection_matrix_tlog.json",
+   "path": [
+    "matrix",
+    "B5s_transparency_log_files_in_attacker_storage",
+    "A2_serve_old_version_as_latest",
+    "K_witness_hypothetical"
+   ],
+   "value": "DETECTED(stale_checkpoint)"
+  },
+  {
+   "id": "NS_C_perf_b50",
+   "claim": "tlog b50 throughput median ~387/s",
+   "file": "results/tlog/perf_report.json",
+   "path": [
+    "configs",
+    "lowlat_batch50",
+    "throughput_median"
+   ],
+   "value": 387.0,
+   "tol": 1.0
+  },
+  {
+   "id": "NS_C_perf_pub",
+   "claim": "tlog published p50 ~126 ms",
+   "file": "results/tlog/perf_report.json",
+   "path": [
+    "configs",
+    "lowlat_batch50",
+    "published_p50_median_ms"
+   ],
+   "value": 126.4,
+   "tol": 1.0
+  },
+  {
+   "id": "NS_C_perf_def",
+   "claim": "tlog defaults throughput ~876/s",
+   "file": "results/tlog/perf_report.json",
+   "path": [
+    "configs",
+    "defaults_all",
+    "throughput_median"
+   ],
+   "value": 876.0,
+   "tol": 1.0
+  },
+  {
+   "id": "NS_C_perf_ver",
+   "claim": "tlog full verification ~3.39 s",
+   "file": "results/tlog/perf_report.json",
+   "path": [
+    "verification",
+    "process_ms_median"
+   ],
+   "value": 3390,
+   "tol": 60
+  },
+  {
+   "id": "NS_C_leaves",
+   "claim": "9,102 leaves",
+   "file": "results/tlog/perf_report.json",
+   "path": [
+    "leaves",
+    "n"
+   ],
+   "value": 9102
+  },
+  {
+   "id": "NS_E_concepts_M0",
+   "claim": "concepts M0_exact",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "concepts",
+    "method": "M0_exact"
+   },
+   "col": "point",
+   "value": 0.701,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_triples_M0",
+   "claim": "triples M0_exact",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "triples",
+    "method": "M0_exact"
+   },
+   "col": "point",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_concepts_M1",
+   "claim": "concepts M1_token_normalized",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "concepts",
+    "method": "M1_token_normalized"
+   },
+   "col": "point",
+   "value": 0.692,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_concepts_M2",
+   "claim": "concepts M2_char_trigram_dice_0_8",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "concepts",
+    "method": "M2_char_trigram_dice_0_8"
+   },
+   "col": "point",
+   "value": 0.673,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_triples_M1",
+   "claim": "triples M1_token_normalized",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "triples",
+    "method": "M1_token_normalized"
+   },
+   "col": "point",
+   "value": 0.953,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_triples_M2",
+   "claim": "triples M2_char_trigram_dice_0_8",
+   "file": "results/analysis/matching_sensitivity_v1/summary.csv",
+   "where": {
+    "task": "triples",
+    "method": "M2_char_trigram_dice_0_8"
+   },
+   "col": "point",
+   "value": 0.949,
+   "tol": 0.0005
+  },
+  {
+   "id": "NS_E_pilot_n",
+   "claim": "pilot 48 slides",
+   "file": "annotations/expert_pilot_audit_v1.json",
+   "path": [
+    "n_pilot"
+   ],
+   "value": 48
+  },
+  {
+   "id": "NS_E_pilot_lec",
+   "claim": "pilot covers 21 lectures",
+   "file": "annotations/expert_pilot_audit_v1.json",
+   "path": [
+    "lectures_covered"
+   ],
+   "value": 21
+  },
+  {
+   "id": "NS_B4_C1",
+   "claim": "paired benchmark C1_synthetic_1117 median",
+   "file": "results/bench/throughput_reconcile_v1.json",
+   "path": [
+    "summary",
+    "C1_synthetic_1117",
+    "median_per_s"
+   ],
+   "value": 785.8,
+   "tol": 0.1
+  },
+  {
+   "id": "NS_B4_C4",
+   "claim": "paired benchmark C4_real_4468 median",
+   "file": "results/bench/throughput_reconcile_v1.json",
+   "path": [
+    "summary",
+    "C4_real_4468",
+    "median_per_s"
+   ],
+   "value": 764.4,
+   "tol": 0.1
+  },
+  {
+   "id": "NS_B4_C5",
+   "claim": "paired benchmark C5_synthetic_1117_after_bench_sequence median",
+   "file": "results/bench/throughput_reconcile_v1.json",
+   "path": [
+    "summary",
+    "C5_synthetic_1117_after_bench_sequence",
+    "median_per_s"
+   ],
+   "value": 513.9,
+   "tol": 0.1
+  },
+  {
+   "id": "NS_B4_orig_bench",
+   "claim": "original B50 mean 541/s kept",
+   "file": "results/bench/throughput_reconcile_v1.json",
+   "path": [
+    "originals_kept",
+    "bench_b50",
+    "per_s_mean"
+   ],
+   "value": 541.0,
+   "tol": 0.1
+  },
+  {
+   "id": "NS_B4_orig_e2e",
+   "claim": "original e2e 755/s kept",
+   "file": "results/bench/throughput_reconcile_v1.json",
+   "path": [
+    "originals_kept",
+    "e2e",
+    "per_s"
+   ],
+   "value": 755.0,
+   "tol": 0.1
+  },
+  {
+   "id": "NS_v2_rerun",
+   "claim": "v2 harness rerun gives identical cells",
+   "file": "results/baselines/detection_matrix_v3_with_tlog.json",
+   "path": [
+    "v2_rerun_check",
+    "identical_cells"
+   ],
+   "value": true
+  },
+  {
+   "id": "NS_E_trunc_q2",
+   "claim": "Qwen2 concepts 12/12 still hit cap",
+   "file": "results/truncation_rescue_v1/summary.json",
+   "path": [
+    "cells",
+    "Qwen/Qwen2-VL-7B-Instruct|concepts",
+    "still_hit_cap"
+   ],
+   "value": 12
+  },
+  {
+   "id": "NS_E_trunc_lv_c",
+   "claim": "LLaVA concepts 5/5 still hit cap",
+   "file": "results/truncation_rescue_v1/summary.json",
+   "path": [
+    "cells",
+    "llava-hf/llava-onevision-qwen2-7b-ov-hf|concepts",
+    "still_hit_cap"
+   ],
+   "value": 5
+  },
+  {
+   "id": "NS_E_trunc_lv_t",
+   "claim": "LLaVA triples 5/5 still hit cap",
+   "file": "results/truncation_rescue_v1/summary.json",
+   "path": [
+    "cells",
+    "llava-hf/llava-onevision-qwen2-7b-ov-hf|triples",
+    "still_hit_cap"
+   ],
+   "value": 5
+  },
+  {
+   "id": "NS_E_trunc_q3",
+   "claim": "Qwen3 single truncation completed",
+   "file": "results/truncation_rescue_v1/summary.json",
+   "path": [
+    "cells",
+    "Qwen/Qwen3-VL-4B-Instruct|concepts",
+    "eligible_after_rescue"
+   ],
+   "value": 1
+  }
+ ]
+}

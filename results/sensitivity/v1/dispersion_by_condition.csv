@@ -1,0 +1,13 @@
+condition,task,records,n_slides_all4_eligible,slide_macro_dispersion
+B1_matched_medium,concepts,condition,41,0.672238664767272
+B1_matched_medium,concepts,primary,42,0.6824314587179351
+B1_matched_medium,triples,condition,63,0.9542459932691026
+B1_matched_medium,triples,primary,65,0.9562875653031045
+B2_low,concepts,condition,42,0.6712506017780487
+B2_low,concepts,primary,42,0.6824314587179351
+B2_low,triples,condition,62,0.9470652688126222
+B2_low,triples,primary,65,0.9562875653031045
+replay,concepts,condition,42,0.6824314587179351
+replay,concepts,primary,42,0.6824314587179351
+replay,triples,condition,65,0.9562875653031045
+replay,triples,primary,65,0.9562875653031045

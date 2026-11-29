@@ -1,0 +1,115 @@
+{
+ "git_commit": "c64b20333d40e672848ab9ac0d081dae6ec46fd1",
+ "n_checks": 18,
+ "n_pass": 18,
+ "checks": [
+  {
+   "id": 1,
+   "check": "primary attempt counts (8,936 = 4 x 2 x 1,117; 2,234 per model)",
+   "pass": true,
+   "detail": "attempts 8936, slides 1117"
+  },
+  {
+   "id": 2,
+   "check": "parser categories partition the attempts and match the stored statuses",
+   "pass": true,
+   "detail": "{\"ok_nonempty\": 8346, \"ok_empty\": 120, \"truncated\": 418, \"invalid_json\": 52, \"schema_invalid\": 0, \"empty_answer\": 0, \"harness_error\": 0, \"eligible\": 8466}"
+  },
+  {
+   "id": 3,
+   "check": "unique slide and lecture inventory (23 lectures; per-lecture counts = frozen config)",
+   "pass": true,
+   "detail": "course hashes {'image:match': 8936, 'transcript:match': 8936}"
+  },
+  {
+   "id": 4,
+   "check": "complete-case denominators (784 concepts, 1,023 triples) and numpy re-mean",
+   "pass": true,
+   "detail": "numpy means 0.701272520 / 0.957008687"
+  },
+  {
+   "id": 5,
+   "check": "pairwise Jaccard + empty-set conventions; slide dispersion = mean of its 6 pair distances",
+   "pass": true,
+   "detail": "unit cases + all complete-case slides"
+  },
+  {
+   "id": 6,
+   "check": "bootstrap: 23 lecture clusters; protocol replica equals pipeline CIs; numpy CI within 0.002",
+   "pass": true,
+   "detail": "52 intervals"
+  },
+  {
+   "id": 7,
+   "check": "matching configurations: 86 settings (2 tasks x 3 lexical + 2 models x 5 methods x 8 tau) reproduce the preserved values; tau grid 0.60-0.95; reference 0.85",
+   "pass": true,
+   "detail": "86 settings"
+  },
+  {
+   "id": 8,
+   "check": "modality workload 3,864 = 161 x 3 x 4 x 2; paired observations consistent",
+   "pass": true,
+   "detail": "paired rows 2516"
+  },
+  {
+   "id": 9,
+   "check": "evaluator row alignment and agreement (4 files hash-verified; 3,958 aligned rows; 16 alphas + CIs reproduced)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": 10,
+   "check": "provenance totals 4,468 + 4,358 + 276 = 9,102; 104 + 4,094 + 270 = 4,468; weighted = 9,102",
+   "pass": true,
+   "detail": "{\"Initial versions\": \"4468\", \"versions registered\": \"9102\"}"
+  },
+  {
+   "id": 11,
+   "check": "parent links and heads: own keccak keys == on-chain read-back; 0 independent ledger failures",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": 12,
+   "check": "code-commitment coverage 4,358 covered + 110 not established = 4,468",
+   "pass": true,
+   "detail": "{\"clean_tracked_tree\": 110, \"not_established\": 110, \"pre_dispatch_check_logged\": 4248}"
+  },
+  {
+   "id": 13,
+   "check": "five-backend outcomes and K0/K1 totals (recounted from the 55 cells)",
+   "pass": true,
+   "detail": "{\"B1\": [1, 9], \"B2\": [4, 9], \"B3\": [4, 9], \"B4\": [7, 9], \"B5\": [6, 9]}"
+  },
+  {
+   "id": 14,
+   "check": "performance trial counts and workloads (5 + 5 trials, 9,102 versions each, all verified)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": 15,
+   "check": "throughput = versions / elapsed registration time (recomputed from raw ms)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": 16,
+   "check": "gas summation (184 receipts) and fee conversion gas x gwei x 1e-9 x USD",
+   "pass": true,
+   "detail": "sum 2301655416"
+  },
+  {
+   "id": 17,
+   "check": "plot-data consistency with master results (histogram observations, heatmap cells, cumulative gas)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": 18,
+   "check": "repeated numerical claims in source reports agree with recomputed values (presence of the recomputed rounding)",
+   "pass": true,
+   "detail": "{\"0.701\": 3, \"0.957\": 3, \"784\": 3, \"1,023\": 3, \"714.6\": 2, \"386.1\": 2, \"9,102\": 3, \"4,358\": 2}"
+  }
+ ]
+}

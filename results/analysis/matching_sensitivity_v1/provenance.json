@@ -1,0 +1,21 @@
+{
+ "generated_utc": "2026-11-01T01:14:37Z",
+ "config": "configs/lexical_matching_sensitivity_v1.json",
+ "config_sha256": "ec7333182c74fb607a422254dfa14db801a75188895b40db9efb046d2d23e599",
+ "script_sha256": "e82ca4e775a27d1c4e6bf721df92fdff3184e3db24bfcc8a4e009e51b62293bb",
+ "analyze_corpus_sha256": "1c24a05b8a77cde9192028d7bf3cc6dc458f7ef6fb691e4999e2cdca64f9a8f9",
+ "metrics_sha256": "40ba01b052ab8640397453c814048108c5c07767a55b8704e2a8c128bc8aa4cb",
+ "n_records": 8936,
+ "published_primary": {
+  "concepts": 0.701273,
+  "triples": 0.957009
+ },
+ "M0_reproduces_published": {
+  "concepts": true,
+  "triples": true
+ },
+ "summary_sha256": "4e0ed6e09c1930d7ea7cd21ef378a6fdf39518b064a88c46d76ec2976d56cda0",
+ "status": "SENSITIVITY of a lexical statistic; not semantic correctness, not expert-validated equivalence",
+ "validation": "Not validated against expert equivalence judgements: none exist. A matched pair is a lexical CANDIDATE only. Validation plan: compare M1/M2 decisions with adjudicated equivalence on the expert sample when available (precision/recall of the matcher).",
+ "seconds": 9.1
+}

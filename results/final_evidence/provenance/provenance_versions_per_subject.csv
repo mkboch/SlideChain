@@ -1,0 +1,8 @@
+figure_id,versions_per_subject,n_subjects,n_versions
+P-history-length,1,104,104
+P-history-length,2,4094,8188
+P-history-length,3,270,810
+P-history-pattern,Initial,104,104
+P-history-pattern,Initial-Correction,4088,8176
+P-history-pattern,Initial-Correction-Revision,270,810
+P-history-pattern,Initial-Revision,6,12

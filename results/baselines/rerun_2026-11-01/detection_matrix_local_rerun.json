@@ -1,0 +1,221 @@
+{
+ "schema": "detection-matrix-v2",
+ "supersedes": "results/baselines/superseded/detection_matrix_local_v1_90d4976.json",
+ "generated_utc": "2026-11-01T03:06:47.081Z",
+ "trust_anchors": {
+  "B1_unsigned_hash_manifest": {
+   "K0": "nothing beyond the storage location (unsigned)",
+   "K1": "K0 + checkpoint: manifest hash and version of each head"
+  },
+  "B2_signed_hash_chained_log": {
+   "K0": "pinned Ed25519 publisher public key",
+   "K1": "K0 + checkpoint: log length and hash of the last entry"
+  },
+  "B3_ssh_signed_git": {
+   "K0": "verifier-held allowed_signers file with the publisher's SSH key (the repository's own config is ignored)",
+   "K1": "K0 + checkpoint: commit id of HEAD"
+  },
+  "B4_versioned_registry_private_local_chain": {
+   "K0": "pinned chainId + contract address + registrar address; state read from the operator's RPC node",
+   "K1": "K0 + receipts: (versionKey, recordHash) of the latest version"
+  }
+ },
+ "attack_notes": {
+  "A6a": "operator without the legitimate key re-keys and republishes altered history; verifier keeps pinned identity",
+  "A6b": "operator/insider with the legitimate key (misuse or compromise) wipes and republishes altered history",
+  "A6c": "as A6a, but the verifier accepts the substituted key/registrar out-of-band (no pinning); v1's A6 measured this for B2/B3 only"
+ },
+ "scope": "LOCAL ONLY: private Hardhat EDR chain, local git, in-memory logs; synthetic records",
+ "attacker_model": "competent: storage attacker updates any unsigned metadata; insider holds valid signing/registrar key; operator controls infrastructure",
+ "knowledge_levels": {
+  "K0_publisher_only": "verifier holds only the pinned publisher identity (see trust_anchors)",
+  "K1_with_prior_checkpoint": "verifier additionally holds a receipt/checkpoint obtained before the attack"
+ },
+ "not_tested": "independently operated public chain or external transparency log/timestamp (requires approval; see docs/07)",
+ "matrix": {
+  "B1_unsigned_hash_manifest": {
+   "A1_edit_record": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A2_serve_old_version_as_latest": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A3_forge_index_entry": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A4_drop_latest_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A5_insider_rewrite_with_valid_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A5b_insider_appends_malicious_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A6a_unauthorized_rekey_and_republish": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A6b_reset_and_republish_with_legitimate_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A6c_substituted_key_accepted_by_verifier": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(checkpoint_missing)"
+   },
+   "A7_incorrect_record_at_publication": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A8_delete_offchain_content": {
+    "K0_publisher_only": "DETECTED(missing)",
+    "K1_with_prior_checkpoint": "DETECTED(missing)"
+   }
+  },
+  "B2_signed_hash_chained_log": {
+   "A1_edit_record": {
+    "K0_publisher_only": "DETECTED(hash_mismatch)",
+    "K1_with_prior_checkpoint": "DETECTED(hash_mismatch)"
+   },
+   "A2_serve_old_version_as_latest": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(truncated_vs_checkpoint)"
+   },
+   "A3_forge_index_entry": {
+    "K0_publisher_only": "DETECTED(bad_signature)",
+    "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+   },
+   "A4_drop_latest_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(truncated_vs_checkpoint)"
+   },
+   "A5_insider_rewrite_with_valid_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+   },
+   "A5b_insider_appends_malicious_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A6a_unauthorized_rekey_and_republish": {
+    "K0_publisher_only": "DETECTED(bad_signature)",
+    "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+   },
+   "A6b_reset_and_republish_with_legitimate_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+   },
+   "A6c_substituted_key_accepted_by_verifier": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_vs_checkpoint)"
+   },
+   "A7_incorrect_record_at_publication": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A8_delete_offchain_content": {
+    "K0_publisher_only": "DETECTED(hash_mismatch)",
+    "K1_with_prior_checkpoint": "DETECTED(hash_mismatch)"
+   }
+  },
+  "B3_ssh_signed_git": {
+   "A1_edit_record": {
+    "K0_publisher_only": "DETECTED(worktree_differs_from_signed_commit)",
+    "K1_with_prior_checkpoint": "DETECTED(worktree_differs_from_signed_commit)"
+   },
+   "A2_serve_old_version_as_latest": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+   },
+   "A3_forge_index_entry": {
+    "K0_publisher_only": "DETECTED(bad_signature)",
+    "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+   },
+   "A4_drop_latest_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+   },
+   "A5_insider_rewrite_with_valid_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+   },
+   "A5b_insider_appends_malicious_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A6a_unauthorized_rekey_and_republish": {
+    "K0_publisher_only": "DETECTED(bad_signature)",
+    "K1_with_prior_checkpoint": "DETECTED(bad_signature)"
+   },
+   "A6b_reset_and_republish_with_legitimate_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+   },
+   "A6c_substituted_key_accepted_by_verifier": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(fork_or_rollback_vs_checkpoint)"
+   },
+   "A7_incorrect_record_at_publication": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A8_delete_offchain_content": {
+    "K0_publisher_only": "DETECTED(worktree_differs_from_signed_commit)",
+    "K1_with_prior_checkpoint": "DETECTED(worktree_differs_from_signed_commit)"
+   }
+  },
+  "B4_versioned_registry_private_local_chain": {
+   "A1_edit_record": {
+    "K0_publisher_only": "DETECTED(hash_not_committed)",
+    "K1_with_prior_checkpoint": "DETECTED(hash_not_committed)"
+   },
+   "A2_serve_old_version_as_latest": {
+    "K0_publisher_only": "DETECTED(not_current_head)",
+    "K1_with_prior_checkpoint": "DETECTED(not_current_head)"
+   },
+   "A3_forge_index_entry": {
+    "K0_publisher_only": "DETECTED(hash_not_committed)",
+    "K1_with_prior_checkpoint": "DETECTED(hash_not_committed)"
+   },
+   "A4_drop_latest_version": {
+    "K0_publisher_only": "DETECTED(content_unavailable)",
+    "K1_with_prior_checkpoint": "DETECTED(content_unavailable)"
+   },
+   "A5_insider_rewrite_with_valid_key": {
+    "K0_publisher_only": "PREVENTED(StaleParent_revert)",
+    "K1_with_prior_checkpoint": "PREVENTED(StaleParent_revert)"
+   },
+   "A5b_insider_appends_malicious_version": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A6a_unauthorized_rekey_and_republish": {
+    "K0_publisher_only": "DETECTED(registrar_not_pinned)",
+    "K1_with_prior_checkpoint": "DETECTED(registrar_not_pinned)"
+   },
+   "A6b_reset_and_republish_with_legitimate_key": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(receipt_missing)"
+   },
+   "A6c_substituted_key_accepted_by_verifier": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "DETECTED(receipt_missing)"
+   },
+   "A7_incorrect_record_at_publication": {
+    "K0_publisher_only": "NOT_DETECTED",
+    "K1_with_prior_checkpoint": "NOT_DETECTED"
+   },
+   "A8_delete_offchain_content": {
+    "K0_publisher_only": "DETECTED(content_unavailable)",
+    "K1_with_prior_checkpoint": "DETECTED(content_unavailable)"
+   }
+  }
+ }
+}

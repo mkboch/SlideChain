@@ -1,0 +1,37 @@
+{
+ "row_composition": {
+  "A_concept": 720,
+  "A_relation": 480,
+  "B_concept": 1055,
+  "B_triple": 1056,
+  "C_concept_pair": 216,
+  "C_triple_pair": 431
+ },
+ "n_rows_per_file": 3958,
+ "n_slides": 48,
+ "n_lectures": 21,
+ "unsure_total_all_fields_all_outputs": 0,
+ "field_judgements_total": 44812,
+ "notes": {
+  "P01": {
+   "rows_with_notes": 5,
+   "distinct_notes": 1,
+   "max_repeats_of_one_note": 5
+  },
+  "P02": {
+   "rows_with_notes": 16,
+   "distinct_notes": 4,
+   "max_repeats_of_one_note": 6
+  },
+  "P03": {
+   "rows_with_notes": 25,
+   "distinct_notes": 11,
+   "max_repeats_of_one_note": 15
+  },
+  "P04": {
+   "rows_with_notes": 29,
+   "distinct_notes": 1,
+   "max_repeats_of_one_note": 29
+  }
+ }
+}

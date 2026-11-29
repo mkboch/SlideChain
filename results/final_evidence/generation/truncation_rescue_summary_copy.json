@@ -1,0 +1,79 @@
+{
+ "generated_utc": "2026-11-01T01:49:24Z",
+ "config": "configs/truncation_rescue_v1.json",
+ "config_sha256": "ec90b01ccc31839b44b8a7e772e11246f18d6a1aa1b2241427659f4e953fafbd",
+ "max_new_tokens": 4096,
+ "cells": {
+  "Qwen/Qwen2-VL-7B-Instruct|concepts": {
+   "n_selected": 12,
+   "n_run": 12,
+   "completed_within_cap": 0,
+   "eligible_after_rescue": 0,
+   "still_hit_cap": 12,
+   "parse_status": {
+    "truncated": 12
+   },
+   "extra_tokens_mean": 2560.0,
+   "generate_seconds_total": 1341.499,
+   "full_rescue_justified": false
+  },
+  "Qwen/Qwen2-VL-7B-Instruct|triples": {
+   "n_selected": 1,
+   "n_run": 1,
+   "completed_within_cap": 0,
+   "eligible_after_rescue": 0,
+   "still_hit_cap": 1,
+   "parse_status": {
+    "truncated": 1
+   },
+   "extra_tokens_mean": 2560.0,
+   "generate_seconds_total": 112.144,
+   "full_rescue_justified": false
+  },
+  "Qwen/Qwen3-VL-4B-Instruct|concepts": {
+   "n_selected": 1,
+   "n_run": 1,
+   "completed_within_cap": 1,
+   "eligible_after_rescue": 1,
+   "still_hit_cap": 0,
+   "parse_status": {
+    "ok_nonempty": 1
+   },
+   "extra_tokens_mean": 1089.0,
+   "generate_seconds_total": 98.409,
+   "full_rescue_justified": true
+  },
+  "llava-hf/llava-onevision-qwen2-7b-ov-hf|concepts": {
+   "n_selected": 5,
+   "n_run": 5,
+   "completed_within_cap": 0,
+   "eligible_after_rescue": 0,
+   "still_hit_cap": 5,
+   "parse_status": {
+    "truncated": 5
+   },
+   "extra_tokens_mean": 2560.0,
+   "generate_seconds_total": 593.384,
+   "full_rescue_justified": false
+  },
+  "llava-hf/llava-onevision-qwen2-7b-ov-hf|triples": {
+   "n_selected": 5,
+   "n_run": 5,
+   "completed_within_cap": 0,
+   "eligible_after_rescue": 0,
+   "still_hit_cap": 5,
+   "parse_status": {
+    "truncated": 5
+   },
+   "extra_tokens_mean": 2560.0,
+   "generate_seconds_total": 592.6,
+   "full_rescue_justified": false
+  }
+ },
+ "decision_rule": {
+  "min_eligible_share": 0.5,
+  "meaning": "a full rescue of a cell is recommended (not run here) only if >= 50% of its pilot records complete within the cap with an eligible parse"
+ },
+ "selection_effects": "InternVL3-14B has no truncations; cells with 1 record are anecdotal; a rescued output answers a different question (behaviour with a larger cap) and never replaces a primary record",
+ "statement": "Separately versioned pilot. The primary corpus and its 1,536-token missingness are unchanged; rescued outputs are never substituted into primary analyses."
+}

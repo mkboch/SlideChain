@@ -1,0 +1,6 @@
+transform,n_version_steps,record_hash_changed,commitment_changed,exact_set_changed,normalized_set_changed,order_only,same_record_hash_as_v1,same_items_and_commitments_as_v1
+T_drop,10,10,0,10,9,0,0,0
+T_revert,10,10,0,10,9,0,0,10
+T_case,10,10,0,10,0,0,0,0
+T_reorder,10,10,0,0,0,10,0,0
+T_prompt,10,10,10,0,0,0,0,0

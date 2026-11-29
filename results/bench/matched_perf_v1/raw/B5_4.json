@@ -1,0 +1,137 @@
+{
+ "kind": "LOCAL transparency log (Tessera POSIX + litewitness), real history leaves",
+ "generated_utc": "2026-11-01T03:25:08.895Z",
+ "host": {
+  "cpu": "AMD EPYC 7282 16-Core Processor",
+  "logical_cpus": 64,
+  "loadavg_start": [
+   1.77,
+   3.65,
+   6.57
+  ]
+ },
+ "leaves": {
+  "n": 9102,
+  "bytes_total": 7154356,
+  "bytes_mean": 786.0202153372885,
+  "max": 804
+ },
+ "identities": {
+  "operator_and_signer": "this process",
+  "witness": "litewitness, separate process and key, same person and host: NOT independent"
+ },
+ "configs": {
+  "lowlat_batch50": {
+   "mode": "batch",
+   "batch": 50,
+   "checkpoint_interval": "100ms",
+   "batch_max_age": "50ms",
+   "n_leaves": 9102,
+   "trials": [
+    {
+     "trial": 1,
+     "n": 9102,
+     "wall_ms": 23519.372,
+     "process_ms": 23579.732009,
+     "throughput_per_s": 387.0001290850793,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.434,
+      "min": 9.549,
+      "max": 62.329,
+      "p95": 28.566
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 126.633,
+      "min": 119.28,
+      "max": 181.172,
+      "p95": 140.186
+     },
+     "log_bytes": 26485905,
+     "error": null
+    }
+   ],
+   "throughput_median": 387.0001290850793,
+   "throughput_range": [
+    387.0001290850793,
+    387.0001290850793
+   ],
+   "published_p50_median_ms": 126.633
+  }
+ },
+ "verification": {
+  "prior_checkpoint": "cp_00004600.txt",
+  "repeats": [
+   {
+    "process_ms": 3436.274976,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.903,
+     "consistency": 0.736,
+     "entries_and_root": 33.195,
+     "histories_and_content": 751.466,
+     "inclusion_proofs": 2626.73
+    },
+    "findings": []
+   },
+   {
+    "process_ms": 3340.585012,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.937,
+     "consistency": 0.813,
+     "entries_and_root": 44.794,
+     "histories_and_content": 684.77,
+     "inclusion_proofs": 2586.663
+    },
+    "findings": []
+   },
+   {
+    "process_ms": 3354.427838,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.988,
+     "consistency": 0.731,
+     "entries_and_root": 41.952,
+     "histories_and_content": 693.88,
+     "inclusion_proofs": 2594.922
+    },
+    "findings": []
+   }
+  ],
+  "process_ms_median": 3354.427838
+ },
+ "notes": [
+  "published_ms is the analogue of a confirmed transaction (entry covered by a signed, witness-cosigned checkpoint); sequenced_ms is NOT publication.",
+  "Latency is set by the configured checkpoint interval and batch age; the low-latency setting (100 ms) is chosen to be comparable with automine, the defaults (10 s) show a production-like setting.",
+  "Witness on the same host: the witness round trip is a loopback HTTP call; an independent remote witness adds network latency.",
+  "No fees: operator cost is compute, storage and witness coordination; contrast with gas in the registry reports."
+ ],
+ "storage": {
+  "log_dir_bytes": 26485905,
+  "checkpoints_published": 183,
+  "per_entry_bytes": 2909.8994726433752,
+  "note": "tiles + entry bundles + checkpoint on local disk; off-chain record store excluded (same for every backend)"
+ },
+ "loadavg_end": [
+  1.43,
+  3.36,
+  6.36
+ ]
+}

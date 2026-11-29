@@ -1,0 +1,35 @@
+{
+ "identical_outcome_class_K0_K1": [
+  "A1_edit_record",
+  "A2_serve_old_version_as_latest",
+  "A3_forge_index_entry",
+  "A4_drop_latest_version",
+  "A5b_insider_appends_malicious_version",
+  "A6a_unauthorized_rekey_and_republish",
+  "A6b_reset_and_republish_with_legitimate_key",
+  "A6c_substituted_key_accepted_by_verifier",
+  "A7_incorrect_record_at_publication",
+  "A8_delete_offchain_content"
+ ],
+ "differ": {
+  "A5_insider_rewrite_with_valid_key": {
+   "B4": [
+    "prevented",
+    "prevented"
+   ],
+   "B5": [
+    "not_detected",
+    "detected"
+   ]
+  }
+ },
+ "same_detect_or_prevent_status": 10,
+ "rerun_disagreements": 0,
+ "runs_compared": [
+  "B1-B4 original (2026-10-31)",
+  "B1-B4 rerun 2026-11-01",
+  "B5 original (2026-11-01)",
+  "B5 rerun 2026-11-01",
+  "B1-B4 audit rerun 2026-11-13"
+ ]
+}

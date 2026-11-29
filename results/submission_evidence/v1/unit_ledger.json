@@ -1,0 +1,844 @@
+{
+ "units": [
+  {
+   "run": "results/runs/prod_v2/L1",
+   "lecture": 1,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "lecture": 1,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "lecture": 1,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L1",
+   "lecture": 1,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "lecture": 10,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "lecture": 10,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "lecture": 10,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L10",
+   "lecture": 10,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "lecture": 11,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 128,
+   "record_files": 128,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "lecture": 11,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 128,
+   "record_files": 128,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "lecture": 11,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 128,
+   "record_files": 128,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L11",
+   "lecture": 11,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 128,
+   "record_files": 128,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "lecture": 12,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "lecture": 12,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "lecture": 12,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L12",
+   "lecture": 12,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "lecture": 13,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "lecture": 13,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "lecture": 13,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L13",
+   "lecture": 13,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "lecture": 14,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 120,
+   "record_files": 120,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "lecture": 14,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 120,
+   "record_files": 120,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "lecture": 14,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 120,
+   "record_files": 120,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L14",
+   "lecture": 14,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 120,
+   "record_files": 120,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "lecture": 15,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 60,
+   "record_files": 60,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "lecture": 15,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 60,
+   "record_files": 60,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "lecture": 15,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 60,
+   "record_files": 60,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L15",
+   "lecture": 15,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 60,
+   "record_files": 60,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "lecture": 16,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "lecture": 16,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "lecture": 16,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L16",
+   "lecture": 16,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "lecture": 17,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "lecture": 17,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "lecture": 17,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L17",
+   "lecture": 17,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "lecture": 19,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "lecture": 19,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "lecture": 19,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L19",
+   "lecture": 19,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "lecture": 2,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "lecture": 2,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "lecture": 2,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L2",
+   "lecture": 2,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "lecture": 20,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "lecture": 20,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "lecture": 20,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L20",
+   "lecture": 20,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "lecture": 21,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "lecture": 21,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "lecture": 21,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L21",
+   "lecture": 21,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "lecture": 22,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 90,
+   "record_files": 90,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "lecture": 22,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 90,
+   "record_files": 90,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "lecture": 22,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 90,
+   "record_files": 90,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L22",
+   "lecture": 22,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 90,
+   "record_files": 90,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "lecture": 23,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "lecture": 23,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "lecture": 23,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L23",
+   "lecture": 23,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "lecture": 3,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 80,
+   "record_files": 80,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "lecture": 3,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 80,
+   "record_files": 80,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "lecture": 3,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 80,
+   "record_files": 80,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L3",
+   "lecture": 3,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 80,
+   "record_files": 80,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "lecture": 4,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 98,
+   "record_files": 98,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "lecture": 4,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 98,
+   "record_files": 98,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "lecture": 4,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 98,
+   "record_files": 98,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L4",
+   "lecture": 4,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 98,
+   "record_files": 98,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "lecture": 5,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "lecture": 5,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "lecture": 5,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L5",
+   "lecture": 5,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 100,
+   "record_files": 100,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "lecture": 6,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 84,
+   "record_files": 84,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "lecture": 6,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 84,
+   "record_files": 84,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "lecture": 6,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 84,
+   "record_files": 84,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L6",
+   "lecture": 6,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 84,
+   "record_files": 84,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "lecture": 7,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 94,
+   "record_files": 94,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "lecture": 7,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 94,
+   "record_files": 94,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "lecture": 7,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 94,
+   "record_files": 94,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L7",
+   "lecture": 7,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 94,
+   "record_files": 94,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "lecture": 8,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "lecture": 8,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "lecture": 8,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L8",
+   "lecture": 8,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 86,
+   "record_files": 86,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "lecture": 9,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "production",
+   "ended_jobs": 58,
+   "record_files": 58,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "lecture": 9,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "production",
+   "ended_jobs": 58,
+   "record_files": 58,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "lecture": 9,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "production",
+   "ended_jobs": 58,
+   "record_files": 58,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/prod_v2/L9",
+   "lecture": 9,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "production",
+   "ended_jobs": 58,
+   "record_files": 58,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "lecture": 18,
+   "model": "OpenGVLab/InternVL3-14B",
+   "phase": "qualification",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "lecture": 18,
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "phase": "qualification",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "lecture": 18,
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "phase": "qualification",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  },
+  {
+   "run": "results/runs/qual_L18_v1_1",
+   "lecture": 18,
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "phase": "qualification",
+   "ended_jobs": 110,
+   "record_files": 110,
+   "open_jobs": []
+  }
+ ],
+ "n_units_total": 92,
+ "n_production_units": 88,
+ "n_production_lectures": 22,
+ "n_qualification_units": 4,
+ "qualification_lectures": [
+  18
+ ],
+ "n_models": 4,
+ "records_production": 8496,
+ "records_qualification": 440,
+ "records_total": 8936,
+ "units_with_open_jobs": []
+}

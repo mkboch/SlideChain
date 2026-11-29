@@ -1,0 +1,532 @@
+{
+ "generated_utc": "2026-10-30T21:48:11Z",
+ "sens_root": "results/runs/sens_v1",
+ "script_sha256": "9e26b7ece718dbc4f1bbbd02f805965833f9df11982a2087c0b76bea5fb7ea90",
+ "deferred_declaration_sha256": "f3141931622ed5b6fc880827c6b09af5360a1bef712f1fb974dae9b8c46ae5ec",
+ "n_units": 23,
+ "n_records": 2277,
+ "n_problems": 0,
+ "coverage": [
+  {
+   "condition": "replay",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "complete"
+  },
+  {
+   "condition": "replay",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "replay",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "replay",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "B1_matched_medium",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "complete"
+  },
+  {
+   "condition": "B1_matched_medium",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "B2_low",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "complete"
+  },
+  {
+   "condition": "B2_low",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "B2_low",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "B2_low",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed1",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "deferred_not_started"
+  },
+  {
+   "condition": "sample_T07_seed1",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed1",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed1",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed2",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "deferred_not_started"
+  },
+  {
+   "condition": "sample_T07_seed2",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed2",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed2",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed3",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "deferred_not_started"
+  },
+  {
+   "condition": "sample_T07_seed3",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed3",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "sample_T07_seed3",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  },
+  {
+   "condition": "prompt_v1_1p",
+   "model": "OpenGVLab/InternVL3-14B",
+   "status": "deferred_partial"
+  },
+  {
+   "condition": "prompt_v1_1p",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "prompt_v1_1p",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "status": "complete"
+  },
+  {
+   "condition": "prompt_v1_1p",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "status": "complete"
+  }
+ ],
+ "coverage_counts": {
+  "complete": 22,
+  "deferred_not_started": 3,
+  "deferred_partial": 1
+ },
+ "frozen_primary": {
+  "manifest_sha256": "574ec5035c9f3420f50b78d9704aad5b030a38f0127369e86213acd8cff0bf62",
+  "manifest_sha256_expected": "574ec5035c9f3420f50b78d9704aad5b030a38f0127369e86213acd8cff0bf62",
+  "files_checked": 9028,
+  "files_changed": [],
+  "ok": true
+ },
+ "units": [
+  {
+   "run": "B1_matched_medium/core",
+   "model": "OpenGVLab/InternVL3-14B",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "B1_matched_medium/core",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "B2_low/core",
+   "model": "OpenGVLab/InternVL3-14B",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "B2_low/core",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "B2_low/core",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "B2_low/core",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "input_tokens_reduced": 138,
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "prompt_v1_1p/core",
+   "model": "OpenGVLab/InternVL3-14B",
+   "records": 69,
+   "expected": 138,
+   "status": "deferred_partial",
+   "final_records_by_attempt_number": {
+    "1": 69
+   },
+   "declared_open_starts": [
+    "L12_S20_triples"
+   ],
+   "applied": {
+    "records_checked": 69
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "prompt_v1_1p/core",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "prompt_v1_1p/core",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "prompt_v1_1p/core",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "replay/core",
+   "model": "OpenGVLab/InternVL3-14B",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "replay/core",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "replay/core",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "replay/core",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 138,
+   "expected": 138,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 138
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 138
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed1/sampling_subset",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed1/sampling_subset",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed1/sampling_subset",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed2/sampling_subset",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed2/sampling_subset",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed2/sampling_subset",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed3/sampling_subset",
+   "model": "Qwen/Qwen2-VL-7B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed3/sampling_subset",
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  },
+  {
+   "run": "sample_T07_seed3/sampling_subset",
+   "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+   "records": 46,
+   "expected": 46,
+   "status": "complete",
+   "final_records_by_attempt_number": {
+    "1": 46
+   },
+   "declared_open_starts": [],
+   "applied": {
+    "records_checked": 46
+   },
+   "problems": {},
+   "n_problems": 0
+  }
+ ],
+ "ok": true
+}

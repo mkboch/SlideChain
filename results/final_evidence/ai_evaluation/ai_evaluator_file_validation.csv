@@ -1,0 +1,5 @@
+file,participant_id,sha256,sha256_matches_receipt,n_rows,n_unique_row_ids,participant_id_column_values,bytes,read_only_mode,row_ids_identical_across_files,fixed_and_content_cells_identical_across_files,header_identical_to_P01
+output1.csv,P01,63a3fa6d35bf662030dc0778caa6b23ccb3ed94ff3d2e488e5949ee8ce62bed9,True,3958,3958,P01,594429,0o444,True,True,True
+output2.csv,P02,d6ba94947d06887ac985ae8d478d723424f0ec9dc58399f3cf548a480fb678c8,True,3958,3958,P02,589262,0o444,True,True,True
+output3.csv,P03,d2894a93f7677f05f1429346781cb9cf37d576747d206e67a11222ef07900f86,True,3958,3958,P03,593008,0o444,True,True,True
+output4.csv,P04,9a583f37d011f7cdcfb862d5c1bf49149263ad17ab329e41e3acf623b367777c,True,3958,3958,P04,590710,0o444,True,True,True

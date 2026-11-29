@@ -1,0 +1,11 @@
+task,view,n_slides,slide_macro_dispersion,eligibility_rule,n_model_pairs,estimate,ci_low,ci_high
+concepts,n_pairs=6 (frozen headline),784,0.701273,complete case: all 4 models eligible (6 pairs),4704,0.701273,0.691355,0.710961
+concepts,n_pairs>=1 (all slides with any pair),1114,0.697445,pairwise-available: >= 2 models eligible; slide mean over its available pairs,5622,0.697445,0.688065,0.706818
+concepts,"excluded slides only, available pairs",330,0.688351,slides with 1-5 available pairs (not in the headline),918,0.688351,0.670341,0.705938
+concepts,"pair-weighted, all available pairs",1114,0.697445,"pairwise-available: every eligible model pair on every slide, pooled",5622,0.699472,0.690086,0.708741
+concepts,slides with no pair (n_pairs=0),3,,fewer than 2 models eligible,0,,,
+triples,n_pairs=6 (frozen headline),1023,0.957009,complete case: all 4 models eligible (6 pairs),6138,0.957009,0.949784,0.963747
+triples,n_pairs>=1 (all slides with any pair),1117,0.957166,pairwise-available: >= 2 models eligible; slide mean over its available pairs,6418,0.957166,0.949602,0.964115
+triples,"excluded slides only, available pairs",94,0.95888,slides with 1-5 available pairs (not in the headline),280,0.95888,0.940842,0.974607
+triples,"pair-weighted, all available pairs",1117,0.957166,"pairwise-available: every eligible model pair on every slide, pooled",6418,0.957077,0.949681,0.963902
+triples,slides with no pair (n_pairs=0),0,,fewer than 2 models eligible,0,,,

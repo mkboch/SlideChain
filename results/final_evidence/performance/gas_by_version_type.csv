@@ -1,0 +1,4 @@
+version_level,kinds_in_level,n_batches,n_versions,gas_total,gas_per_version_mean,pure_batches_gas_per_version_by_kind,note
+1,"{""Initial"": 4468}",90,4468,1070553676,239604.6723366159,"{""Initial"": 239604.67233661594}","batches of 50 in a single transaction; per-version gas is the batch gas / 50 (amortised, includes per-transaction overhead)"
+2,"{""Correction"": 4358, ""Revision"": 6}",88,4364,1159357477,265663.949816682,"{""Correction"": 265664.6268761726}","batches of 50 in a single transaction; per-version gas is the batch gas / 50 (amortised, includes per-transaction overhead)"
+3,"{""Revision"": 270}",6,270,71744263,265719.4925925926,"{""Revision"": 265719.4925925926}","batches of 50 in a single transaction; per-version gas is the batch gas / 50 (amortised, includes per-transaction overhead)"

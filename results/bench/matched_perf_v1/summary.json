@@ -1,0 +1,179 @@
+{
+ "B4": {
+  "throughput_per_s": {
+   "n": 5,
+   "mean": 714.6284294842019,
+   "sd": 4.786702139060492,
+   "median": 713.8214064216083,
+   "min": 707.690261583123,
+   "max": 720.1818243669143
+  },
+  "registration_s": {
+   "n": 5,
+   "mean": 12.737147003999999,
+   "sd": 0.0854881177410336,
+   "median": 12.751088602999998,
+   "min": 12.638475024,
+   "max": 12.861558925
+  },
+  "verification_s": {
+   "n": 5,
+   "mean": 54.87017466900001,
+   "sd": 0.7196969563480995,
+   "median": 54.808422146,
+   "min": 53.886772107,
+   "max": 55.896908976000006
+  },
+  "tree_peak_rss_mb": {
+   "n": 5,
+   "mean": 1187.12265625,
+   "sd": 40.52066695753654,
+   "median": 1172.65625,
+   "min": 1137.77734375,
+   "max": 1233.359375
+  },
+  "cpu_s": {
+   "n": 5,
+   "mean": 148.634996,
+   "sd": 1.118916806737891,
+   "median": 148.453932,
+   "min": 147.525603,
+   "max": 150.38606900000002
+  },
+  "load1_at_start": {
+   "n": 5,
+   "mean": 3.7583984375,
+   "sd": 4.868800701420922,
+   "median": 1.69287109375,
+   "min": 1.29248046875,
+   "max": 12.4619140625
+  },
+  "verification_rpc_s": {
+   "n": 5,
+   "mean": 49.41706015239954,
+   "sd": 0.6804322504614643,
+   "median": 49.38821120900058,
+   "min": 48.50273870600007,
+   "max": 50.411453911998805
+  },
+  "all_exit_zero": true,
+  "all_verification_ok": true,
+  "versions": [
+   9102
+  ],
+  "subjects": [
+   4468
+  ],
+  "audit_mismatches_total": 0,
+  "gas_total_values": [
+   2301655416
+  ],
+  "errors_total": 0,
+  "retries_total": 0,
+  "verification_rpc_share_mean": 0.9006119733789206
+ },
+ "B5": {
+  "throughput_per_s": {
+   "n": 5,
+   "mean": 386.08281459813446,
+   "sd": 0.8660776290693198,
+   "median": 385.7378044958584,
+   "min": 385.0545204118874,
+   "max": 387.0001290850793
+  },
+  "registration_s": {
+   "n": 5,
+   "mean": 23.5753478,
+   "sd": 0.05287312114581358,
+   "median": 23.596339,
+   "min": 23.519372,
+   "max": 23.638211
+  },
+  "verification_s": {
+   "n": 5,
+   "mean": 3.3826329526000003,
+   "sd": 0.025871639930604914,
+   "median": 3.3935812299999997,
+   "min": 3.354427838,
+   "max": 3.4092888720000003
+  },
+  "tree_peak_rss_mb": {
+   "n": 5,
+   "mean": 186.4609375,
+   "sd": 1.8765191599647588,
+   "median": 185.96484375,
+   "min": 184.3359375,
+   "max": 189.3203125
+  },
+  "cpu_s": {
+   "n": 5,
+   "mean": 19.120769799999998,
+   "sd": 0.068599479456479,
+   "median": 19.13813,
+   "min": 19.040928,
+   "max": 19.197183
+  },
+  "load1_at_start": {
+   "n": 5,
+   "mean": 1.894921875,
+   "sd": 0.5426720995775554,
+   "median": 1.76611328125,
+   "min": 1.27685546875,
+   "max": 2.76220703125
+  },
+  "published_p50_ms": {
+   "n": 5,
+   "mean": 127.4404,
+   "sd": 0.5556935306443677,
+   "median": 127.73,
+   "min": 126.633,
+   "max": 127.971
+  },
+  "storage_bytes": {
+   "n": 5,
+   "mean": 26485905.0,
+   "sd": 0.0,
+   "median": 26485905.0,
+   "min": 26485905,
+   "max": 26485905
+  },
+  "all_exit_zero": true,
+  "all_verification_ok": true,
+  "versions": [
+   9102
+  ],
+  "subjects": [
+   4468
+  ]
+ },
+ "earlier_runs_unchanged": {
+  "B5_existing_5_trials_throughput": {
+   "n": 5,
+   "mean": 386.8185087481764,
+   "sd": 1.2804702657545448,
+   "median": 387.00880081483587,
+   "min": 385.22165798944513,
+   "max": 388.6832783858789
+  },
+  "bench_b50_541": {
+   "per_trial": [
+    479.88873750836086,
+    521.9042476854567,
+    580.1459047837407,
+    556.5887990183555,
+    566.462030846521
+   ],
+   "mean": 540.9979439684869,
+   "conditions": "1,117 synthetic records, batch 50, receipt per batch, 5 trials in ONE process after sequential, k4, k16 and b10 workloads"
+  },
+  "e2e_755": {
+   "per_s": 754.9763308879442,
+   "conditions": "4,468 real Initial records, batch 50, receipt per batch, 1 run"
+  },
+  "history_single_run": {
+   "per_s": 703.8852818897348,
+   "verifier_s": 54.816890623999996,
+   "conditions": "9,102 real versions, batch 50, receipt per batch, 1 run followed by negative controls"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+evidence_class,n_subjects,has_v2_correction,meaning,caveat
+clean_tracked_tree,110,True,the session ran from a clean tracked git tree whose files match the frozen set,"a file-state commitment, not proof that a particular executable ran (no remote attestation)"
+not_established,110,False,evidence insufficient for the stronger file-state claim; no v2 registered,"a file-state commitment, not proof that a particular executable ran (no remote attestation)"
+pre_dispatch_check_logged,4248,True,the frozen code files were checked and logged before the unit was dispatched,"a file-state commitment, not proof that a particular executable ran (no remote attestation)"

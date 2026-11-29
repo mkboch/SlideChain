@@ -1,0 +1,32 @@
+{
+ "analysis_dir": "results/analysis/publication_v1",
+ "runs": [
+  "results/runs/qual_L18_v1_1",
+  "results/runs/prod_v2/L1",
+  "results/runs/prod_v2/L2",
+  "results/runs/prod_v2/L3",
+  "results/runs/prod_v2/L4",
+  "results/runs/prod_v2/L5",
+  "results/runs/prod_v2/L6",
+  "results/runs/prod_v2/L7",
+  "results/runs/prod_v2/L8",
+  "results/runs/prod_v2/L9",
+  "results/runs/prod_v2/L10",
+  "results/runs/prod_v2/L11",
+  "results/runs/prod_v2/L12",
+  "results/runs/prod_v2/L13",
+  "results/runs/prod_v2/L14",
+  "results/runs/prod_v2/L15",
+  "results/runs/prod_v2/L16",
+  "results/runs/prod_v2/L17",
+  "results/runs/prod_v2/L19",
+  "results/runs/prod_v2/L20",
+  "results/runs/prod_v2/L21",
+  "results/runs/prod_v2/L22",
+  "results/runs/prod_v2/L23"
+ ],
+ "values_checked": 184,
+ "mismatches": [],
+ "ok": true,
+ "method": "independent re-implementation from docs/04 v1.0 text; point estimates only"
+}

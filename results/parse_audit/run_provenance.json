@@ -1,0 +1,18 @@
+{
+  "experiment_id": "parse_audit_v1",
+  "loader_version": "0.1.0",
+  "code_sha256": {
+    "src/slidechain_rev/loader.py": "c923c5ba44890af860aa34e953f0536714802288e8c1e98272ed9272ddf79b9a",
+    "scripts/parse_audit.py": "a149ceb20faebdd9c7d24cd07e06484439ec6c8aab431b8b18d12a39b46bc87c"
+  },
+  "input_manifest_sha256": "620597529add6871052e08d18d522275d340b60e32a388088024f5a9d67923da",
+  "source_root": "/scratch/manikm",
+  "n_slides": 1117,
+  "stray_output_files": [],
+  "command": "python3 -I scripts/parse_audit.py /scratch/manikm results/parse_audit",
+  "python": "3.13.9",
+  "host": "axis1",
+  "timestamp_utc": "2026-10-28T22:54:52Z",
+  "random_seed": null,
+  "notes": "No reparsing of raw text; completion_closed and raw_item_markers are diagnostics only."
+}

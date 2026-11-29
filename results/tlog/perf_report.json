@@ -1,0 +1,397 @@
+{
+ "kind": "LOCAL transparency log (Tessera POSIX + litewitness), real history leaves",
+ "generated_utc": "2026-11-01T01:07:45.529Z",
+ "host": {
+  "cpu": "AMD EPYC 7282 16-Core Processor",
+  "logical_cpus": 64,
+  "loadavg_start": [
+   0.63,
+   1.05,
+   1.19
+  ]
+ },
+ "leaves": {
+  "n": 9102,
+  "bytes_total": 7154356,
+  "bytes_mean": 786.0202153372885,
+  "max": 804
+ },
+ "identities": {
+  "operator_and_signer": "this process",
+  "witness": "litewitness, separate process and key, same person and host: NOT independent"
+ },
+ "configs": {
+  "lowlat_batch50": {
+   "mode": "batch",
+   "batch": 50,
+   "checkpoint_interval": "100ms",
+   "batch_max_age": "50ms",
+   "n_leaves": 9102,
+   "trials": [
+    {
+     "trial": 1,
+     "n": 9102,
+     "wall_ms": 23417.524,
+     "process_ms": 23486.333911,
+     "throughput_per_s": 388.6832783858789,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.402,
+      "min": 9.27,
+      "max": 61.853,
+      "p95": 28.263
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 124.809,
+      "min": 116.678,
+      "max": 171.615,
+      "p95": 139.947
+     },
+     "log_bytes": 26485905,
+     "error": null
+    },
+    {
+     "trial": 2,
+     "n": 9102,
+     "wall_ms": 23517.499,
+     "process_ms": 23586.06539,
+     "throughput_per_s": 387.0309508676922,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.818,
+      "min": 8.842,
+      "max": 62.86,
+      "p95": 29.215
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 125.285,
+      "min": 118.934,
+      "max": 174.173,
+      "p95": 140.492
+     },
+     "log_bytes": 26485905,
+     "error": null
+    },
+    {
+     "trial": 3,
+     "n": 9102,
+     "wall_ms": 23627.955,
+     "process_ms": 23689.368701,
+     "throughput_per_s": 385.22165798944513,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.899,
+      "min": 9.886,
+      "max": 64.141,
+      "p95": 29.181
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 126.442,
+      "min": 119.59,
+      "max": 175.129,
+      "p95": 140.53
+     },
+     "log_bytes": 26485905,
+     "error": null
+    },
+    {
+     "trial": 4,
+     "n": 9102,
+     "wall_ms": 23518.845,
+     "process_ms": 23592.87908,
+     "throughput_per_s": 387.00880081483587,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.673,
+      "min": 8.87,
+      "max": 64.779,
+      "p95": 28.359
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 127.062,
+      "min": 119.178,
+      "max": 175.287,
+      "p95": 139.869
+     },
+     "log_bytes": 26485905,
+     "error": null
+    },
+    {
+     "trial": 5,
+     "n": 9102,
+     "wall_ms": 23571.282,
+     "process_ms": 23639.763518,
+     "throughput_per_s": 386.1478556830299,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 13.733,
+      "min": 9.317,
+      "max": 65.625,
+      "p95": 28.512
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 127.318,
+      "min": 120.834,
+      "max": 179.896,
+      "p95": 141.269
+     },
+     "log_bytes": 26485905,
+     "error": null
+    }
+   ],
+   "throughput_median": 387.00880081483587,
+   "throughput_range": [
+    385.22165798944513,
+    388.6832783858789
+   ],
+   "published_p50_median_ms": 126.442
+  },
+  "lowlat_each_1117": {
+   "mode": "each",
+   "batch": 1,
+   "checkpoint_interval": "100ms",
+   "batch_max_age": "50ms",
+   "n_leaves": 1117,
+   "trials": [
+    {
+     "trial": 1,
+     "n": 1117,
+     "wall_ms": 140229.22,
+     "process_ms": 140279.502118,
+     "throughput_per_s": 7.965529580782094,
+     "sequenced_ms": {
+      "n": 1117,
+      "median": 13.283,
+      "min": 8.2,
+      "max": 27.843,
+      "p95": 16.618
+     },
+     "published_ms": {
+      "n": 1117,
+      "median": 124.612,
+      "min": 117.226,
+      "max": 142.474,
+      "p95": 129.478
+     },
+     "log_bytes": 30913311,
+     "error": null
+    },
+    {
+     "trial": 2,
+     "n": 1117,
+     "wall_ms": 139778.09,
+     "process_ms": 139825.080176,
+     "throughput_per_s": 7.991238111781325,
+     "sequenced_ms": {
+      "n": 1117,
+      "median": 13.22,
+      "min": 7.885,
+      "max": 25.199,
+      "p95": 16.032
+     },
+     "published_ms": {
+      "n": 1117,
+      "median": 124.262,
+      "min": 117.44,
+      "max": 142.938,
+      "p95": 129.524
+     },
+     "log_bytes": 30913311,
+     "error": null
+    },
+    {
+     "trial": 3,
+     "n": 1117,
+     "wall_ms": 139999.193,
+     "process_ms": 140046.981226,
+     "throughput_per_s": 7.97861741960184,
+     "sequenced_ms": {
+      "n": 1117,
+      "median": 13.308,
+      "min": 8.841,
+      "max": 39.297,
+      "p95": 16.251
+     },
+     "published_ms": {
+      "n": 1117,
+      "median": 124.239,
+      "min": 117.303,
+      "max": 151.202,
+      "p95": 129.736
+     },
+     "log_bytes": 30913311,
+     "error": null
+    }
+   ],
+   "throughput_median": 7.97861741960184,
+   "throughput_range": [
+    7.965529580782094,
+    7.991238111781325
+   ],
+   "published_p50_median_ms": 124.262
+  },
+  "defaults_all": {
+   "mode": "batch",
+   "batch": 9102,
+   "checkpoint_interval": "10s",
+   "batch_max_age": "250ms",
+   "n_leaves": 9102,
+   "trials": [
+    {
+     "trial": 1,
+     "n": 9102,
+     "wall_ms": 10395.114,
+     "process_ms": 10459.26718,
+     "throughput_per_s": 875.6036730333117,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 356.005,
+      "min": 348.903,
+      "max": 375.268,
+      "p95": 372.377
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 10365.871,
+      "min": 10348.908,
+      "max": 10390.511,
+      "p95": 10387.14
+     },
+     "log_bytes": 7465391,
+     "error": null
+    },
+    {
+     "trial": 2,
+     "n": 9102,
+     "wall_ms": 10379.591,
+     "process_ms": 10455.470554,
+     "throughput_per_s": 876.9131654609513,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 346.492,
+      "min": 344.344,
+      "max": 355.724,
+      "p95": 353.646
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 10360.299,
+      "min": 10350.444,
+      "max": 10374.902,
+      "p95": 10372.304
+     },
+     "log_bytes": 7465393,
+     "error": null
+    },
+    {
+     "trial": 3,
+     "n": 9102,
+     "wall_ms": 10390.26,
+     "process_ms": 10450.244283,
+     "throughput_per_s": 876.0127273042253,
+     "sequenced_ms": {
+      "n": 9102,
+      "median": 355.794,
+      "min": 338.943,
+      "max": 370.892,
+      "p95": 368.331
+     },
+     "published_ms": {
+      "n": 9102,
+      "median": 10360.759,
+      "min": 10338.329,
+      "max": 10384.906,
+      "p95": 10381.81
+     },
+     "log_bytes": 7465393,
+     "error": null
+    }
+   ],
+   "throughput_median": 876.0127273042253,
+   "throughput_range": [
+    875.6036730333117,
+    876.9131654609513
+   ],
+   "published_p50_median_ms": 10360.759
+  }
+ },
+ "verification": {
+  "prior_checkpoint": "cp_00004600.txt",
+  "repeats": [
+   {
+    "process_ms": 3390.140829,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.922,
+     "consistency": 0.782,
+     "entries_and_root": 40.282,
+     "histories_and_content": 725.417,
+     "inclusion_proofs": 2601.075
+    },
+    "findings": []
+   },
+   {
+    "process_ms": 3382.679928,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.953,
+     "consistency": 0.593,
+     "entries_and_root": 33.626,
+     "histories_and_content": 723.849,
+     "inclusion_proofs": 2601.906
+    },
+    "findings": []
+   },
+   {
+    "process_ms": 3444.764317,
+    "ok": true,
+    "complete": true,
+    "size": 9102,
+    "subjects": 4468,
+    "inclusion_proofs_verified": 9102,
+    "consistency": "consistent",
+    "timings_ms": {
+     "checkpoint": 0.908,
+     "consistency": 0.738,
+     "entries_and_root": 28.471,
+     "histories_and_content": 772.935,
+     "inclusion_proofs": 2620.174
+    },
+    "findings": []
+   }
+  ],
+  "process_ms_median": 3390.140829
+ },
+ "notes": [
+  "published_ms is the analogue of a confirmed transaction (entry covered by a signed, witness-cosigned checkpoint); sequenced_ms is NOT publication.",
+  "Latency is set by the configured checkpoint interval and batch age; the low-latency setting (100 ms) is chosen to be comparable with automine, the defaults (10 s) show a production-like setting.",
+  "Witness on the same host: the witness round trip is a loopback HTTP call; an independent remote witness adds network latency.",
+  "No fees: operator cost is compute, storage and witness coordination; contrast with gas in the registry reports."
+ ],
+ "storage": {
+  "log_dir_bytes": 26485905,
+  "checkpoints_published": 183,
+  "per_entry_bytes": 2909.8994726433752,
+  "note": "tiles + entry bundles + checkpoint on local disk; off-chain record store excluded (same for every backend)"
+ },
+ "loadavg_end": [
+  1.62,
+  1.39,
+  1.32
+ ]
+}

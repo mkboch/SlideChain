@@ -1,0 +1,94 @@
+{
+ "generated_utc": "2026-10-31T06:19:32Z",
+ "frozen_files_rehashed": 9028,
+ "frozen_generation_files": 8936,
+ "run_roots": [
+  "results/runs/prod_v2/L1",
+  "results/runs/prod_v2/L10",
+  "results/runs/prod_v2/L11",
+  "results/runs/prod_v2/L12",
+  "results/runs/prod_v2/L13",
+  "results/runs/prod_v2/L14",
+  "results/runs/prod_v2/L15",
+  "results/runs/prod_v2/L16",
+  "results/runs/prod_v2/L17",
+  "results/runs/prod_v2/L19",
+  "results/runs/prod_v2/L2",
+  "results/runs/prod_v2/L20",
+  "results/runs/prod_v2/L21",
+  "results/runs/prod_v2/L22",
+  "results/runs/prod_v2/L23",
+  "results/runs/prod_v2/L3",
+  "results/runs/prod_v2/L4",
+  "results/runs/prod_v2/L5",
+  "results/runs/prod_v2/L6",
+  "results/runs/prod_v2/L7",
+  "results/runs/prod_v2/L8",
+  "results/runs/prod_v2/L9",
+  "results/runs/qual_L18_v1_1"
+ ],
+ "subjects_built": 4468,
+ "subjects_by_model": {
+  "OpenGVLab/InternVL3-14B": 1117,
+  "Qwen/Qwen2-VL-7B-Instruct": 1117,
+  "Qwen/Qwen3-VL-4B-Instruct": 1117,
+  "llava-hf/llava-onevision-qwen2-7b-ov-hf": 1117
+ },
+ "lectures": 23,
+ "slides": 1117,
+ "split_session_subjects": 0,
+ "problems": 0,
+ "problem_types": {},
+ "problem_examples": [],
+ "code_provenance": [
+  {
+   "runner_version": "run-inference-1.0.0",
+   "parser_version": "parser-v2.1.0",
+   "git_commit": "aa822792b48565422ea64e6859f91c627d4fedb3",
+   "dirty_tracked_files": true,
+   "subjects": 2861
+  },
+  {
+   "runner_version": "run-inference-1.0.0",
+   "parser_version": "parser-v2.1.0",
+   "git_commit": "2e57c80b622dab3ca636ad5fedd72239cc6394c8",
+   "dirty_tracked_files": true,
+   "subjects": 1287
+  },
+  {
+   "runner_version": "run-inference-1.0.0",
+   "parser_version": "parser-v2.1.0",
+   "git_commit": "bbf08b4479b859dcdec803c212fd95ee9b8c4c68",
+   "dirty_tracked_files": false,
+   "subjects": 110
+  },
+  {
+   "runner_version": "run-inference-1.0.0",
+   "parser_version": "parser-v2.1.0",
+   "git_commit": "a59af2300cf6975a705bae8c3f3e1714e311f76d",
+   "dirty_tracked_files": true,
+   "subjects": 110
+  },
+  {
+   "runner_version": "run-inference-1.0.0",
+   "parser_version": "parser-v2.1.0",
+   "git_commit": "879ae5e2a6be6c3641dafb449fa83aa58ae4ac44",
+   "dirty_tracked_files": false,
+   "subjects": 100
+  }
+ ],
+ "record_bytes": {
+  "total": 32790361,
+  "max": 17457
+ },
+ "manifest_sha256": "d07ef5c0a821c035ecbf393c9988232e905a1ffe4aa2467df659ae2a2c9fd199",
+ "seconds": 7.9,
+ "independent_checks": [
+  "frozen generation hashes",
+  "path/record identity",
+  "inputsDigest from source checksum manifest",
+  "modelDigest from frozen config",
+  "prompt/decoding vs frozen config",
+  "split-session commitments"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "modality_ablation_v1",
+ "declared_utc": "2026-10-31T00:00:00Z",
+ "status": "PRE-REGISTERED: committed before any generation under this design; the analysis plan below is fixed",
+ "request": "Reviewer 1: image-only, transcript-only and combined image+transcript extraction. The image-budget sensitivity (docs/16, docs/25) varies image resolution, not modality, and does not answer this request.",
+ "frozen_primary": "Unchanged. The 8,936 primary records, frozen config production_v2 and metric spec v1.0 are only read, never modified. Outputs go to results/runs/modality_v1/<condition>/annotation161/ (raw generations gitignored).",
+ "sample": {
+  "file": "annotations/sampling_manifest_FINAL.csv",
+  "rows": "role == analysis (161 slides); the 10 calibration slides are not run",
+  "why": "Input-stratified sample (lecture x content type x primary dispersion/failure stratum, seed 20261029) fixed in the annotation phase from the frozen primary analysis, i.e. selected independently of any modality-ablation outcome. Future expert labels for the same slides can score these outputs without a new sample.",
+  "weights": "inclusion_prob is available; primary estimates are sample-level (unweighted); design-weighted (Hajek) estimates are secondary"
+ },
+ "models": {
+  "run": ["Qwen/Qwen2-VL-7B-Instruct", "Qwen/Qwen3-VL-4B-Instruct", "llava-hf/llava-onevision-qwen2-7b-ov-hf"],
+  "excluded": {"OpenGVLab/InternVL3-14B": "the frozen protocol runs it as a 3-GPU layer split (docs/12 item 5; a 2-GPU split ran out of memory in the pilot, docs/10). Under the 2-GPU cap it is not run and not forced onto 2 GPUs. Results are for three of the four models only."},
+  "placement": "one model process per GPU, GPUs 0 and 1 only (scripts/run_modality_queue_2gpu.sh); GPUs 2 and 3 untouched",
+  "weights_and_decoding": "frozen: same revisions, weight hashes, bf16, greedy decoding, max_new_tokens 1536, seed, native image preprocessing (production_v2)"
+ },
+ "conditions": {
+  "M_combined": {"image": "original slide image", "transcript": "in prompt", "prompt_spec": "configs/prompt_spec_modality_v1_combined.json"},
+  "M_image_only": {"image": "original slide image", "transcript": "omitted: the preamble says 'No transcript is provided for this slide.'; no transcript text anywhere in the prompt (runtime guard)", "prompt_spec": "configs/prompt_spec_modality_v1_image_only.json"},
+  "M_transcript_only": {"image": "MISSING: a text-only chat message with no image placeholder, no image tokens and no pixel inputs (runtime guard); the preamble says 'No slide image is provided.'", "transcript": "in prompt", "prompt_spec": "configs/prompt_spec_modality_v1_transcript_only.json"},
+  "M_blank_image": {"image": "PRESENT BUT UNINFORMATIVE: uniform white RGB (255,255,255) image of the slide's own pixel size, so image-token count equals M_combined", "transcript": "in prompt", "prompt_spec": "configs/prompt_spec_modality_v1_combined.json (identical text to M_combined)"}
+ },
+ "common_task_specification": "Task, rules and output schema (everything from '\\n\\nTask:' on) are byte-identical to prompt-spec-v1.1 in all four conditions; the system text is modality-neutral and identical in all conditions; only the input-description preamble differs (M_image_only, M_transcript_only) or only the pixels differ (M_blank_image vs M_combined).",
+ "jobs": "161 slides x 2 tasks x 4 conditions x 3 models = 3,864 generations",
+ "failure_policy": "frozen runner policy: no automatic retry; generation errors and parse failures are final records, counted by state, never treated as empty sets; an interrupted attempt re-runs as attempt n+1 and is reported",
+ "outcomes": {
+  "failures": "per model x condition x task: counts by status (frozen taxonomy: ok_nonempty, ok_empty, harness_error, token_limit, malformed, ...) and eligibility rate (ok_nonempty or ok_empty)",
+  "output_density": "schema-valid items per eligible record (mean, cluster CI); descriptive only",
+  "agreement_within_model": "per slide, exact-match Jaccard distance (metric spec v1.0 keys: concepts by normalized term, triples by normalized s-p-o; empty-empty = 0) between each condition and M_combined, among slides eligible in both; share of identical sets",
+  "agreement_across_models": "per condition, slide-macro mean pairwise Jaccard distance over the 3 model pairs, among slides eligible for all 3 (complete case) ",
+  "transcript_overlap": "share of schema-valid items whose term (or s and o) occurs verbatim in the normalized transcript; for M_image_only the model never saw the transcript, so this measures redundancy between what is on the slide and what is said, not grounding",
+  "declared_modality": "share of items the model labels image-only / text-only / both (self-report; descriptive only)",
+  "frame_check": "M_combined vs the frozen primary record of the same slide and model (differs only in the system text): exact-match Jaccard distance and share identical"
+ },
+ "strata": "every outcome also by content_type (image_rich, mathematical, text_heavy, other) from the sample manifest",
+ "inference": "lecture-cluster bootstrap 95% CI, B = 2000, seed 20261028 (as the sensitivity analysis); no hypothesis tests, no multiplicity-adjusted claims",
+ "interpretation_rules": [
+  "No correctness, precision, recall or groundedness claim: no expert labels exist (SEM-5 blocked).",
+  "More extracted items is NOT more correct; density is a behavioural description.",
+  "Lexical transcript overlap is not grounding and not correctness.",
+  "A difference between conditions shows that the modality changes the output, not which output is better.",
+  "Results cover three 2-GPU-compatible models on 161 slides of one course; they do not generalize to InternVL3-14B or to other courses."
+ ],
+ "analysis_script": "scripts/analyze_modality_ablation.py (written after this pre-registration, implementing exactly the outcomes above)"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "slidechain-revision-chain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Versioned provenance registry, legacy-compatible contract stub, baselines and benchmarks (local Hardhat only)",
+  "dependencies": {
+    "@nomicfoundation/hardhat-network-helpers": "3.0.3",
+    "@nomicfoundation/hardhat-node-test-runner": "3.0.7",
+    "@nomicfoundation/hardhat-viem": "3.0.1",
+    "hardhat": "3.0.17",
+    "viem": "2.41.2"
+  }
+}

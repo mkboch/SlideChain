@@ -1,0 +1,13 @@
+contract,gas_per_registration,gas_price_gwei,eth_usd,eth_per_registration,usd_per_registration,eth_per_1117,usd_per_1117,note
+"legacy (as reported, unverified)",231430,30,2000,0.00694290,13.8858,7.755219,15510.44,
+"legacy (as reported, unverified)",231430,30,3000,0.00694290,20.8287,7.755219,23265.66,
+"legacy (as reported, unverified)",231430,30,4000,0.00694290,27.7716,7.755219,31020.88,
+"legacy (as reported, unverified)",231430,5,2000,0.00115715,2.3143,1.292537,2585.07,
+"legacy (as reported, unverified)",231430,5,3000,0.00115715,3.4714,1.292537,3877.61,
+"legacy (as reported, unverified)",231430,5,4000,0.00115715,4.6286,1.292537,5170.15,
+"legacy (as reported, unverified)",231430,1,2000,0.00023143,0.4629,0.258507,517.01,
+"legacy (as reported, unverified)",231430,1,3000,0.00023143,0.6943,0.258507,775.52,
+"legacy (as reported, unverified)",231430,1,4000,0.00023143,0.9257,0.258507,1034.03,
+"legacy (as reported, unverified)",231430,1.5087,2000,,,,780,gas price implied by the reported $780 total at ETH/USD 2000
+"legacy (as reported, unverified)",231430,1.0058,3000,,,,780,gas price implied by the reported $780 total at ETH/USD 3000
+"legacy (as reported, unverified)",231430,0.7543,4000,,,,780,gas price implied by the reported $780 total at ETH/USD 4000

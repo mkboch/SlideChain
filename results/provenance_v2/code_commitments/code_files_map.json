@@ -1,0 +1,17 @@
+{
+ "schema": "slidechain-checked-code-files-v1",
+ "files": {
+  "configs/prompt_spec_v1_1.json": "0965a7c43dee72894cd027e59a4915b9ee722841a96d25dbf34e68dcf22c7045",
+  "data_manifests/myenv_pip_freeze_2026-10-28.txt": "1ec914a049028182860a13536b40b2ca45a1a9afe83fa48aec5305fb5f2212e2",
+  "data_manifests/original_sha256.tsv": "620597529add6871052e08d18d522275d340b60e32a388088024f5a9d67923da",
+  "data_manifests/pilot_checkpoints.json": "fd8b5e7249d30e947d2dfcfe484df36bc918236ba08a1a9ebcda06775bcb30e1",
+  "scripts/pilot_infer.py": "da973ce65afa516fd0eadda0a8b191554cbc9f02dda5f9e9b8ec290736b84e39",
+  "scripts/run_inference.py": "2b6d59aaf4fb61909d2c2a4986246cc49cef19b8ce3ec1c775911e2e709276a9",
+  "src/slidechain_rev/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/slidechain_rev/metrics.py": "40ba01b052ab8640397453c814048108c5c07767a55b8704e2a8c128bc8aa4cb",
+  "src/slidechain_rev/parser_v2.py": "0a7764bdd9fdf31dedcbe43611b2a14573e11579a9f986f4a59bc70695ecae2b"
+ },
+ "checkedCodeFilesDigest": "0x72fd5105494b739f1d467e8b3b9039dbac3bdfcfd44f8bc1cbc2978ee13ed646",
+ "digest_rule": "0x + SHA-256(canonical JSON of {schema, files}) (sorted keys, no spaces)",
+ "source": "configs/production_v2.json code_sha256 (config digest 97ecbc21...)"
+}

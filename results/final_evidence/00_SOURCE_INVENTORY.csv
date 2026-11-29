@@ -1,0 +1,54 @@
+relative_path,file_type,bytes,sha256,git_tracked,experiment_stage,classification,analysis_script,successfully_read,independent_recalculation_possible,privacy_or_release_restriction
+configs/production_v2.json,json,5448,ec9732e307339a2c530391d173cd5f03e5c4083c236b6b60a8b739511c278d80,True,generation protocol,config,s01,True,n/a,none
+configs/prompt_spec_v1_1.json,json,4920,0965a7c43dee72894cd027e59a4915b9ee722841a96d25dbf34e68dcf22c7045,True,generation protocol,config,s01,True,n/a,none
+configs/lexical_matching_sensitivity_v1.json,json,2069,ec7333182c74fb607a422254dfa14db801a75188895b40db9efb046d2d23e599,True,matching,config,s03,True,n/a,none
+configs/embedding_matching_sensitivity_v1.json,json,7586,2e5ded82c40a8b4ac4b1df432fbcbda4183139ad0e4c7254d353cf875666d079,True,matching,config,"s03,s03b",True,n/a,none
+configs/modality_ablation_v1.json,json,5894,c7db31c18aa9076e78a5da52a508284155dd70b825c086db8203be59284c3dd4,True,modality,config,s04,True,n/a,none
+configs/human_eval_four_rater_pilot_v1.json,json,4746,a3cf70408e19dd0c3f6b8178c3bdea94dd26b286ebfbbdaa006f207c3b305651,True,AI assessment,config,s05,True,n/a,none
+configs/provenance_histories_v1.json,json,1863,f8d15eaa6f4e9c4849a1fcb365e267ff4383514c66b530ae5ee8b2f6324f0030,True,provenance,config,s06,True,n/a,none
+configs/matched_perf_trials_v1.json,json,2633,01031d070a701b19d2f9c875237d69fb64329159c12b5de54ddd1a3332665531,True,performance,config,s08,True,n/a,none
+docs/04_metrics_spec.md,md,8437,5bc0b2d8b63314f7ddd7f85087b5b5397b07371911cdd17682ae1898c8121e2f,True,semantic,specification,s02,True,n/a,none
+data_manifests/hf_model_snapshots.tsv,tsv,2031,bd4b20026a7b7523e65ba0e94cb689ce61e112580109336189a7b2746e50dcdb,True,generation,manifest,-,True,n/a,contains server paths
+results/production/freeze_v1/analysis_input_manifest.tsv,tsv,1429893,574ec5035c9f3420f50b78d9704aad5b030a38f0127369e86213acd8cff0bf62,True,generation,manifest (frozen),s01,True,yes,none
+results/production/freeze_v1/failure_audit.csv,csv,938,fb5e2dc950bba58ce8ed3b93520d668c8c7eb3f3120511feef0ed885ef546ad5,True,generation,aggregate,compare,True,yes (recomputed),none
+results/analysis/publication_v1/agreement_summary.csv,csv,15014,e1a20f968b4220f1af95f3ef176dcfd7a4eb1291bbfadcb7c0e208c09f15659d,True,semantic,aggregate,compare,True,yes (recomputed),none
+results/analysis/publication_v1/slide_agreement.csv,csv,1517175,d336373ea681fb48b8f057bdca13cfe0eac0893609688c95931743bd17044ee8,True,semantic,intermediate,compare,True,yes (recomputed),none
+results/analysis/publication_v1/omission.csv,csv,8419,e6aea84da5541173e10291b5092f77a7032e499bf7ae069311b346ce077d16cc,True,semantic,aggregate,compare,True,yes,none
+results/analysis/publication_v1/density.csv,csv,2126,6638727fe4cc4887f4952f9c6c1f4d90c7ca0e04062e93ace5739ba037a5027b,True,semantic,aggregate,compare,True,yes,none
+results/analysis/publication_v1/category_disagreement.csv,csv,200,0432eb7fd3845dcd46f4efc9940f5ffb7688f4d73c5ce49e505e976eadf7ca6c,True,semantic,aggregate,compare,True,yes,none
+results/analysis/matching_sensitivity_v1/summary.csv,csv,750,4e0ed6e09c1930d7ea7cd21ef378a6fdf39518b064a88c46d76ec2976d56cda0,True,matching,aggregate,compare,True,yes,none
+results/analysis/embedding_sensitivity_v1/summary.csv,csv,15775,3d858d2942e1cfd5b13678535b1d252e7a936668015e0ccebcf439eed7654006,True,matching,aggregate,compare,True,yes,none
+results/analysis/embedding_sensitivity_v1/probes.csv,csv,8591,ab26e4c0e8a834d8fffd1d612f02cbd360a16f4fbb890b0a52a53a11c974e7af,True,matching,aggregate,compare,True,yes,none
+results/analysis/embedding_sensitivity_v1/stsb_calibration.csv,csv,2076,6438e1c429a57cd392d12ed352ae621738518693347ae4dcf2e9f8e206cb14f0,True,matching,aggregate,copied,True,no (dataset offline),none
+results/analysis/embedding_sensitivity_v1/cache/primary.npz,npz,131433767,848ce2674e0ed02a493bf12f9448a2487921cb9ddba7f2cc7751b39bd34f1b12,False,matching,intermediate (embeddings),s03,True,spot-checked,embeds model-output strings; not packaged
+results/analysis/embedding_sensitivity_v1/cache/secondary.npz,npz,131307193,3330560c49b50dd966fc71e8a9c6934fb2c30ec7773b1c3aa0e863dd480d2be8,False,matching,intermediate (embeddings),s03,True,spot-checked,embeds model-output strings; not packaged
+annotations/sampling_manifest_FINAL.csv,csv,12538,1b37e9ec2dba825634fd93f38a62d43499b04157e5ed6286633a4936dd22cf2e,True,modality,sample definition,s04,True,n/a,none
+results/modality_ablation/v1/failures.csv,csv,3460,6623b805ba700b919a9a1911909e27389b806860c7cafd2f6c4be8f3a8b86d42,True,modality,aggregate,compare,True,yes,none
+results/modality_ablation/v1/density.csv,csv,11984,8ba2c150b0e4c37868c427071b88203ad9f3960c58746d40574182ee8769f05b,True,modality,aggregate,compare,True,yes,none
+results/modality_ablation/v1/within_model.csv,csv,12570,9be27fc794477cbbd287b6ef1ed4425906dae470fb048b3d63657c6938418a0c,True,modality,aggregate,compare,True,yes,none
+results/modality_ablation/v1/cross_model.csv,csv,2796,50197bc62e34b346cd2534f87b0166aa0f95b416fd27043f204a580cb9635a88,True,modality,aggregate,compare,True,yes,none
+results/modality_ablation/v1_posthoc/transcript_vs_blank.csv,csv,7637,911b43fb6c11b593227ffd45e7bb257369e80e2031d09e2e381201c2d477288f,True,modality,aggregate,compare,True,yes,none
+results/submission_evidence/v1/sensitivity_grid.csv,csv,2284,92b189ee56b2c2c711e7756d76a5fc9e39f563903febfdb1471afad70882eef5,True,sensitivity,aggregate (unit ledger),s04,True,no (aggregate),none
+results/truncation_rescue_v1/summary.json,json,2410,6486726963196c587d4e4bda7f8d423c5b4dece508328c81c518bb033f077bb0,True,generation,aggregate,s01,True,no (aggregate),none
+annotations/received/four_rater_pilot_v1/output1.csv,csv,594429,63a3fa6d35bf662030dc0778caa6b23ccb3ed94ff3d2e488e5949ee8ce62bed9,False,AI assessment,raw (protected),s05,True,yes,item-level lecture content: NOT packaged
+annotations/received/four_rater_pilot_v1/output2.csv,csv,589262,d6ba94947d06887ac985ae8d478d723424f0ec9dc58399f3cf548a480fb678c8,False,AI assessment,raw (protected),s05,True,yes,item-level lecture content: NOT packaged
+annotations/received/four_rater_pilot_v1/output3.csv,csv,593008,d2894a93f7677f05f1429346781cb9cf37d576747d206e67a11222ef07900f86,False,AI assessment,raw (protected),s05,True,yes,item-level lecture content: NOT packaged
+annotations/received/four_rater_pilot_v1/output4.csv,csv,590710,9a583f37d011f7cdcfb862d5c1bf49149263ad17ab329e41e3acf623b367777c,False,AI assessment,raw (protected),s05,True,yes,item-level lecture content: NOT packaged
+results/human_eval/four_rater_pilot_v1/agreement.json,json,20785,67c52564ce1983c3ed6bf819d993e1fa5ceb0475da2bebeda3bf97a89f57f6ed,True,AI assessment,aggregate,compare,True,yes,none
+results/human_eval/four_rater_pilot_v1/supplied_analysis/inter_rater_agreement.csv,csv,3487,005805c5ae7fa18c48a098c1b11c4484ea59bd03efaeb17cbd5a85ebdab2827a,True,AI assessment,aggregate (supplied),compare,True,yes (alpha),none
+results/provenance_v2/histories/manifest.tsv,tsv,4545499,454a8a8f44cc5b6461b5cb82327ce25d3d4bac03c1e572575f07bb3af132fd92,True,provenance,ledger,"s06,s06a",True,yes,none
+results/provenance_v2/code_commitments/subject_code_commitments.tsv,tsv,1181839,40fbf6f1e92ec95832630759a8bfb5ad9d2c6ef854aa81e7180211b837335de3,True,provenance,ledger,s06,True,yes,none
+results/provenance_v2/history_registration_report.json,json,11161,9f69c9bf77cbdc6658aeed03b339b1d241150baa673a4c7c160c2c15d06cc45c,True,provenance,aggregate,s06,True,no (aggregate),none
+results/baselines/detection_matrix_v3_with_tlog.json,json,24037,7a4fe9f8ddd6c2bfe81c771986028d3d140cafd12e68fe6ed83d74dbc99c6fd8,True,security,result matrix,s07,True,cells compared across runs,none
+results/baselines/detection_matrix_local.json,json,8873,41c3d6a26bef2845d1bd0524c3561f904875ee957f40031eff3b9724e0269f62,True,security,result matrix,s07,True,compared,none
+results/tlog/detection_matrix_tlog.json,json,8681,b692705afe0265fe0b9c63e0e2b71a2845f904a9532f4eaa947863086725ae8c,True,security,result matrix,s07,True,compared,none
+results/baselines/rerun_2026-11-01/detection_matrix_local_rerun.json,json,8873,36e0053c264be76c026bfaa4d4ef7c88f64a15357ec5a90a40a2197865c5db68,True,security,rerun,s07,True,compared,none
+results/baselines/rerun_2026-11-01/detection_matrix_tlog_rerun.json,json,8681,3bd5aec16ca2b0f3bde20815005b30d542bb39d4d3a0728041806414cd08842b,True,security,rerun,s07,True,compared,none
+results/bench/matched_perf_v1/trials.csv,csv,2936,c653640abdc7a4e81d1973e97f1b95b9dafa52d684378012d6da1e9042abf66e,True,performance,trial table,s08,True,yes,none
+results/bench/matched_perf_v1/summary.json,json,3856,3437cafb0eb1056a1ef2c96e1858d7242e80f62e623c42b41930660277392a80,True,performance,aggregate,compare,True,yes,none
+results/chain_analysis/cost_scenarios_l1.csv,csv,6759,6c677d13d6c824ea041fe9d00d4041a97b620501fd8aa3838abd6903bfa9d2cf,True,gas,"aggregate (legacy 1,117-registration projection)",context only,True,n/a,none
+results/chain_analysis/gas_measured_local.csv,csv,587,b974286f429a65e5e4cfd2985e28e36e7eddf5c2ae34aef7395468664cab4daa,True,gas,"aggregate (earlier v1.1 1,117-registration benchmark)",context only,True,n/a,none
+[collection] generation records (primary): 8936 files,json,150343605,collection digest f70910c1a9bcdc7fcf45a50a4bec4b7eb4630e7a02742dfcbf55b61c679798a6,,generation records (primary),raw,s01,True,yes,model text; not packaged (gitignored)
+[collection] generation records (modality ablation): 3864 files,json,60807520,collection digest a29eb19be58d2de10e2544203cf94c3815379e14f5117c27b559f4c1ae90a2f9,,generation records (modality ablation),raw,s04,True,yes,model text; not packaged
+[collection] canonical provenance records (store): 9102 files,json,69123781,collection digest 7701f3f6607aad895ee67736435e71f8dfb1b5a1ab733f429b6eea99200cef4e,,canonical provenance records (store),raw,s06,True,yes,model-derived items; not packaged
+[collection] matched-performance raw trials: 10 files,json,42515,collection digest 4eae4a5e360cc1c8c8c5f1ac9d9c2e5ec0ad206698aac3b4d12b575520edf3c0,,matched-performance raw trials,raw,s08,True,yes,none

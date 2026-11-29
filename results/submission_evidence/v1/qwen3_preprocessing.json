@@ -1,0 +1,66 @@
+{
+ "snapshot": "/scratch/manikm/huggingface_cache/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "files": {
+  "preprocessor_config.json": {
+   "cached_sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "upstream_sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "identical": true
+  },
+  "video_preprocessor_config.json": {
+   "cached_sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "upstream_sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "identical": true
+  },
+  "chat_template.json": {
+   "cached_sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+   "upstream_sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+   "identical": true
+  },
+  "config.json": {
+   "cached_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+   "upstream_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+   "identical": true
+  }
+ },
+ "preprocessor_config": {
+  "size": {
+   "longest_edge": 16777216,
+   "shortest_edge": 65536
+  },
+  "patch_size": 16,
+  "temporal_patch_size": 2,
+  "merge_size": 2,
+  "image_mean": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "image_std": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "processor_class": "Qwen3VLProcessor",
+  "image_processor_type": "Qwen2VLImageProcessorFast"
+ },
+ "processor_class_in_config": "Qwen3VLProcessor",
+ "image_processor_type_in_config": "Qwen2VLImageProcessorFast",
+ "transformers_version": "5.0.0.dev0",
+ "transformers_git_commit": "f065e402fc939758eabcfe182f34543258ac94ca",
+ "transformers_auto_mapping_qwen3_vl": "\"Qwen2VLImageProcessor\", \"Qwen2VLImageProcessorFast\"",
+ "transformers_mapping_source": "transformers/models/auto/image_processing_auto.py",
+ "runner_code": "scripts/pilot_infer.py HFRunner: AutoProcessor.from_pretrained(snapshot); proc.apply_chat_template(...); proc(text, images); no override of size/min_pixels/max_pixels in the primary runs (scripts/run_inference.py imports it unchanged)",
+ "qwen3_generation_records": 2247,
+ "record_preprocessing_combinations": {
+  "diag_aspect43_L3|ebb281ec70b05090aa6165b016eac8ec08e71b17|Qwen2VLImageProcessorFast|patch=16|merge=2|size={'longest_edge': 16777216, 'shortest_edge': 65536}": 4,
+  "predcheck_v1_1|ebb281ec70b05090aa6165b016eac8ec08e71b17|Qwen2VLImageProcessorFast|patch=16|merge=2|size={'longest_edge': 16777216, 'shortest_edge': 65536}": 5,
+  "prod_v2|ebb281ec70b05090aa6165b016eac8ec08e71b17|Qwen2VLImageProcessorFast|patch=16|merge=2|size={'longest_edge': 16777216, 'shortest_edge': 65536}": 2124,
+  "qual_L18_v1_1|ebb281ec70b05090aa6165b016eac8ec08e71b17|Qwen2VLImageProcessorFast|patch=16|merge=2|size={'longest_edge': 16777216, 'shortest_edge': 65536}": 110,
+  "test_resume|ebb281ec70b05090aa6165b016eac8ec08e71b17|Qwen2VLImageProcessorFast|patch=16|merge=2|size={'longest_edge': 16777216, 'shortest_edge': 65536}": 4
+ },
+ "records_with_inconsistent_token_or_patch_shape": [],
+ "consistency_rule": "image_tokens == T*H*W/4 (merge 2x2) and pixel_values_shape == [T*H*W, 3*2*16*16] (patch 16, temporal 2)",
+ "conclusion": "consistent: the cached revision equals the upstream files, Qwen3VLProcessor officially uses a Qwen2VL image processor class (transformers auto mapping), and every Qwen3-VL record used it at patch 16 / merge 2 with consistent shapes; no rerun needed",
+ "generated_utc": "2026-11-01T01:02:47Z"
+}

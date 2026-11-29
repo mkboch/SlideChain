@@ -1,0 +1,24 @@
+check,scope,failures,status,detail
+own canonical re-hash of all records,9102,0,RAW-RECOMPUTED,
+own keccak version keys == keys read from contract storage (fresh replay),9102,0,RAW-RECOMPUTED,
+parent links on chain == previous version key,9102,0,RAW-RECOMPUTED,
+head pointers == last version,4468,0,RAW-RECOMPUTED,
+registrar of every version is the trusted registrar,9102,0,RAW-RECOMPUTED,
+verifier-2.2.0 full mode (history registration run 2026-11-01),9102,0,AGGREGATE-VERIFIED,ok=True complete=True
+negative control untrusted_writer policy,9103,2,AGGREGATE-VERIFIED,"ok=False complete=False findings={""expected_version_count_mismatch"": 1, ""registrar_not_trusted"": 1}"
+negative control untrusted_writer no_policy,9103,1,AGGREGATE-VERIFIED,"ok=False complete=False findings={""expected_version_count_mismatch"": 1}"
+negative control omitted_event,9102,2,AGGREGATE-VERIFIED,"ok=False complete=False findings={""event_missing"": 1, ""total_events_mismatch"": 1}"
+negative control altered_payload,9102,1,AGGREGATE-VERIFIED,"ok=False complete=True findings={""record_hash_mismatch"": 1}"
+negative control coherent_lying_rpc verifier_without_inventory_or_receipt_for_subject,9100,0,AGGREGATE-VERIFIED,ok=True complete=True findings={}
+negative control coherent_lying_rpc verifier_with_inventory,9100,1,AGGREGATE-VERIFIED,"ok=False complete=False findings={""expected_subject_missing"": 1}"
+negative control substituted_registrar pinned_chainId_address_policy,9102,9102,AGGREGATE-VERIFIED,"ok=False complete=True findings={""registrar_not_trusted"": 9102}"
+negative control substituted_registrar pinned_full_identity_policy,9102,9104,AGGREGATE-VERIFIED,"ok=False complete=False findings={""deploy_tx_not_found"": 1, ""deploy_block_unknown"": 1, ""registrar_not_trusted"": 9102}"
+negative control substituted_registrar pinned_chainId_no_policy,9102,0,AGGREGATE-VERIFIED,ok=True complete=True findings={}
+negative control substituted_endpoint K0_chainId_address_policy,9102,0,AGGREGATE-VERIFIED,ok=True complete=True findings={}
+negative control substituted_endpoint K0_full_identity_pin,9102,1,AGGREGATE-VERIFIED,"ok=False complete=False findings={""deploy_block_hash_mismatch"": 1}"
+negative control substituted_endpoint K1_receipts,9102,1,AGGREGATE-VERIFIED,"ok=False complete=True findings={""receipt_missing"": 1}"
+matched trial B4_1: direct audit mismatches + verifier,9102,0,AGGREGATE-VERIFIED,verification_ok=True
+matched trial B4_2: direct audit mismatches + verifier,9102,0,AGGREGATE-VERIFIED,verification_ok=True
+matched trial B4_3: direct audit mismatches + verifier,9102,0,AGGREGATE-VERIFIED,verification_ok=True
+matched trial B4_4: direct audit mismatches + verifier,9102,0,AGGREGATE-VERIFIED,verification_ok=True
+matched trial B4_5: direct audit mismatches + verifier,9102,0,AGGREGATE-VERIFIED,verification_ok=True

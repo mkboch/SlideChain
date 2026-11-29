@@ -1,0 +1,10 @@
+column,definition
+task,task
+lecture,lecture
+slide,slide
+model_a,model
+item_a,normalised item
+model_b,model
+item_b,normalised item
+char3_dice,"char-trigram Dice similarity (>=0.8, non-identical)"
+status,always candidate_for_expert_audit; NOT an equivalence judgement and NOT used in any agreement figure

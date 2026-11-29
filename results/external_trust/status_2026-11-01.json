@@ -1,0 +1,43 @@
+{
+ "checked_utc": "2026-11-01T03:12:31Z",
+ "network": "Ethereum Sepolia",
+ "expected_chainId": 11155111,
+ "address": "0xc8120ebdF56710411cD3143dfa4956f8782B0159",
+ "key_material_read": false,
+ "endpoints": [
+  {
+   "url": "https://ethereum-sepolia-rpc.publicnode.com",
+   "chainId": "0xaa36a7",
+   "block": 12038223,
+   "balance_wei": 0
+  },
+  {
+   "url": "https://sepolia.gateway.tenderly.co",
+   "chainId": "0xaa36a7",
+   "balance_wei": 0
+  },
+  {
+   "url": "https://1rpc.io/sepolia",
+   "chainId": "0xaa36a7",
+   "balance_wei": 0
+  },
+  {
+   "url": "https://sepolia.drpc.org",
+   "error": "chain not available on free plan"
+  },
+  {
+   "url": "https://ethereum-sepolia.blockpi.network/v1/rpc/public",
+   "error": "API key required"
+  },
+  {
+   "url": "https://rpc.sepolia.org",
+   "error": "no response within 15 s"
+  }
+ ],
+ "status": "NOT RUN",
+ "blocker": "test account holds 0 Sepolia ETH on three independent endpoints; faucets require a human action (captcha, login or mainnet-balance proof). No transaction was attempted.",
+ "independent_witness": {
+  "status": "NOT RUN",
+  "blocker": "no separately administered witness has agreed to witness this log; public witness networks only cosign logs on their configured log lists, which requires the operators' admission. A second process or VM under the same operator is not independent and was not presented as such."
+ }
+}

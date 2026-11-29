@@ -1,0 +1,8 @@
+model_short,task,n_pairs,n_both_eligible,status_equal,mean_jaccard_distance_combined_vs_primary,ci_low,ci_high,note
+Qwen2-VL-7B,concepts,161,97,128,0.2428697019,0.1725762885,0.3008988668,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+Qwen2-VL-7B,triples,161,159,160,0.4167624997,0.3597304605,0.4765798354,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+Qwen3-VL-4B,concepts,161,157,160,0.2705911391,0.2270065591,0.3123443936,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+Qwen3-VL-4B,triples,161,159,155,0.3876563123,0.3317835945,0.4499837026,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+LLaVA-OV-7B,concepts,161,140,149,0.2014428483,0.1622579417,0.2440672269,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+LLaVA-OV-7B,triples,161,147,150,0.3324679478,0.269955195,0.3907754,"M_combined uses a modality-neutral system text and preamble; differences vs the primary prompt are a PROMPT-FRAMING effect, not a modality effect"
+ALL,both,,,,,,,M_image_only and M_transcript_only change the input-description preamble as well as the input; M_blank_image keeps the M_combined prompt text byte-identical and only replaces pixels (cleanest image-content contrast). InternVL3-14B was not run (2-GPU cap).

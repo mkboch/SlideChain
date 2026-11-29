@@ -1,0 +1,59 @@
+{
+ "generated_utc": "2026-10-31T16:06:23Z",
+ "preregistration": "configs/modality_ablation_v1.json",
+ "preregistration_sha256": "c7db31c18aa9076e78a5da52a508284155dd70b825c086db8203be59284c3dd4",
+ "sample_sha256": "1b37e9ec2dba825634fd93f38a62d43499b04157e5ed6286633a4936dd22cf2e",
+ "script_sha256": "b060681a025398dbdb5256fcc566c24683086b44e92929b38fc22903e88c688d",
+ "records": {
+  "M_combined": 966,
+  "M_image_only": 966,
+  "M_transcript_only": 966,
+  "M_blank_image": 966
+ },
+ "records_expected_per_condition": 966,
+ "complete": true,
+ "frozen_primary_records_rehashed": 1288,
+ "condition_files_sha256": {
+  "results/runs/modality_v1/M_blank_image/annotation161/modality_condition_Qwen__Qwen2-VL-7B-Instruct.json": "a14c4805d7ae4cb1608b165ee2a999c36866b16068ae99eca6bdfb16feeebfca",
+  "results/runs/modality_v1/M_blank_image/annotation161/modality_condition_Qwen__Qwen3-VL-4B-Instruct.json": "49ee64a0b6a80925436bbb610051a0d40645120244865f619461d37d804ede7e",
+  "results/runs/modality_v1/M_blank_image/annotation161/modality_condition_llava-hf__llava-onevision-qwen2-7b-ov-hf.json": "35622bf08dd7403121944cdcd1fde97ea22accb4a58e6d274d6573c1d7b7ce71",
+  "results/runs/modality_v1/M_combined/annotation161/modality_condition_Qwen__Qwen2-VL-7B-Instruct.json": "a8c6c581150e992c6986de4d6b2f1849ada30f316ec3485db29ad6ab20e8c0a4",
+  "results/runs/modality_v1/M_combined/annotation161/modality_condition_Qwen__Qwen3-VL-4B-Instruct.json": "a3cf679bd9b86350dda79358d84a51937b436c42a1f0a0c6bf5cfed46743b4d0",
+  "results/runs/modality_v1/M_combined/annotation161/modality_condition_llava-hf__llava-onevision-qwen2-7b-ov-hf.json": "6ced37fd0b877cb77d3854d41e70db23120a1aa256a8d3bd0ca3f646931103a5",
+  "results/runs/modality_v1/M_image_only/annotation161/modality_condition_Qwen__Qwen2-VL-7B-Instruct.json": "ef01dd268cbdd9b9fd0b5b0511578b77eb7f189dbf81e7953cb5100964b74629",
+  "results/runs/modality_v1/M_image_only/annotation161/modality_condition_Qwen__Qwen3-VL-4B-Instruct.json": "cfd3ff2624e999b50ce41aa7b7062a6465817b575f6efbdec617250047ed4646",
+  "results/runs/modality_v1/M_image_only/annotation161/modality_condition_llava-hf__llava-onevision-qwen2-7b-ov-hf.json": "3da50f14dce46d609eee56fda7d5d52228052b8504f24b394800e75f5717eb53",
+  "results/runs/modality_v1/M_transcript_only/annotation161/modality_condition_Qwen__Qwen2-VL-7B-Instruct.json": "bd44cb7da5ee30ad50d7128184be50ac43592c919f7b10b6b1189c25f20ffa7a",
+  "results/runs/modality_v1/M_transcript_only/annotation161/modality_condition_Qwen__Qwen3-VL-4B-Instruct.json": "ec4a8212ed4c7eb3f2c0fbf9d155b06a09604e601d0c711d0654ec334a0503e0",
+  "results/runs/modality_v1/M_transcript_only/annotation161/modality_condition_llava-hf__llava-onevision-qwen2-7b-ov-hf.json": "b7afe098e81257915f47d5c1646d046e26e56c61d64a136bcd88d993bcaab41d"
+ },
+ "ledgers_sha256": {
+  "results/runs/modality_v1/M_blank_image/annotation161/ledger/Qwen__Qwen2-VL-7B-Instruct.jsonl": "5e18d3954148b22592cd6e7d8aab0d3a7ea547926a2a654cdf22831e94574496",
+  "results/runs/modality_v1/M_blank_image/annotation161/ledger/Qwen__Qwen3-VL-4B-Instruct.jsonl": "39d04478fa82dbaab310091508794b7a4763452321fd80b2392d4199651fb8bc",
+  "results/runs/modality_v1/M_blank_image/annotation161/ledger/llava-hf__llava-onevision-qwen2-7b-ov-hf.jsonl": "fe1b6c46bbc815c51f7f747e902a92b26aeaf2283ca346870c30985a8616f041",
+  "results/runs/modality_v1/M_combined/annotation161/ledger/Qwen__Qwen2-VL-7B-Instruct.jsonl": "aea806b6d8bef860ecb92109d59f8ac61ea2b22eae2b8ddf1903d501dfcb671e",
+  "results/runs/modality_v1/M_combined/annotation161/ledger/Qwen__Qwen3-VL-4B-Instruct.jsonl": "06ddabb92051c116ea39c959d31c2dbcaa29a3516dad442c98c0ccbc3f7739ee",
+  "results/runs/modality_v1/M_combined/annotation161/ledger/llava-hf__llava-onevision-qwen2-7b-ov-hf.jsonl": "b2ee5f4f90312da052ca41e232945d8a6c554c113c970cf5517c10c71ffe4a41",
+  "results/runs/modality_v1/M_image_only/annotation161/ledger/Qwen__Qwen2-VL-7B-Instruct.jsonl": "65588c001d993111ad230f5acd30761a8cc96b4e3b3f977b745e1530db7ce0ba",
+  "results/runs/modality_v1/M_image_only/annotation161/ledger/Qwen__Qwen3-VL-4B-Instruct.jsonl": "9b080639bafa57f3ef70008f9cb2283a005e5f648894e036e48321a097c27b32",
+  "results/runs/modality_v1/M_image_only/annotation161/ledger/llava-hf__llava-onevision-qwen2-7b-ov-hf.jsonl": "b15be2d5d86851cb07ad7080d1e58aad0e43f8009c23f34ce36bb4285051f1c1",
+  "results/runs/modality_v1/M_transcript_only/annotation161/ledger/Qwen__Qwen2-VL-7B-Instruct.jsonl": "0b9c3bec13e57609f9854da582741b27993b185c86c133484332992733c6639e",
+  "results/runs/modality_v1/M_transcript_only/annotation161/ledger/Qwen__Qwen3-VL-4B-Instruct.jsonl": "f2ab856e1d19ade2ac0e35acc1d0019855c61493e3b3bab4fd78ff602333c0ee",
+  "results/runs/modality_v1/M_transcript_only/annotation161/ledger/llava-hf__llava-onevision-qwen2-7b-ov-hf.jsonl": "a784402bde5dfc5e68fc157231b043fbc5c70296913db8da471199fa13ab9bb3"
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261028,
+  "cluster": "lecture"
+ },
+ "excluded_model": "OpenGVLab/InternVL3-14B (3-GPU protocol; 2-GPU cap)",
+ "outputs_sha256": {
+  "cross_model.csv": "50197bc62e34b346cd2534f87b0166aa0f95b416fd27043f204a580cb9635a88",
+  "declared_modality.csv": "57ec2c871029dc2907671fe0a1c9d78625f2bf9b97be7571cb8df4a8a3617271",
+  "density.csv": "8ba2c150b0e4c37868c427071b88203ad9f3960c58746d40574182ee8769f05b",
+  "failures.csv": "6623b805ba700b919a9a1911909e27389b806860c7cafd2f6c4be8f3a8b86d42",
+  "frame_check.csv": "9c4825e565bd2c0d9f8d50e9d575442b69dc98a62b33c99241b1c16d815fe5d0",
+  "transcript_overlap.csv": "fde1d47c9c2f40fcbfecd0b4ae496075bb3ec8e60f00974eff2ac55a4618a9b7",
+  "within_model.csv": "9be27fc794477cbbd287b6ef1ed4425906dae470fb048b3d63657c6938418a0c"
+ }
+}

@@ -1,0 +1,44 @@
+# Dependencies and build output
+node_modules/
+chain/artifacts/
+chain/cache/
+chain/types/
+tlog/bin/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Local configuration and secrets (never commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Restricted research data (never distributed): course material, raw generations, canonical records, evaluator outputs
+data/
+Lecture */
+results/runs/**/generations/
+results/e2e/store/
+results/provenance_v2/store/
+results/analysis/embedding_sensitivity_v1/cache/
+annotations/received/
+annotations/incoming/
+annotations/sealed/
+annotations/four_rater_pilot_v1/released/
+annotations/four_rater_pilot_v1/work/
+
+# Scratch outputs of local runs
+work/
+logs/
+*.log
+/claim_check_v*.json
+
+# Model caches and large binaries
+*.safetensors
+*.bin
+*.npz
+huggingface_cache/

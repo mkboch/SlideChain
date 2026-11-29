@@ -1,0 +1,17 @@
+task,model,slides,n_slides,n_eligible,mean_schema_valid_items,mean_generated_tokens_all
+concepts,InternVL3-14B,included,784,784,11.422194,583.104592
+concepts,InternVL3-14B,excluded,333,332,11.10241,573.825826
+concepts,Qwen2-VL-7B,included,784,784,8.235969,410.584184
+concepts,Qwen2-VL-7B,excluded,333,77,8.688312,1252.414414
+concepts,Qwen3-VL-4B,included,784,784,12.576531,629.866071
+concepts,Qwen3-VL-4B,excluded,333,318,12.603774,636.069069
+concepts,LLaVA-OV-7B,included,784,784,9.008929,521.993622
+concepts,LLaVA-OV-7B,excluded,333,230,9.23913,816.33033
+triples,InternVL3-14B,included,1023,1023,5.929619,438.359726
+triples,InternVL3-14B,excluded,94,94,5.893617,437.829787
+triples,Qwen2-VL-7B,included,1023,1023,7.632454,511.140762
+triples,Qwen2-VL-7B,excluded,94,83,6.987952,513.585106
+triples,Qwen3-VL-4B,included,1023,1023,6.999022,504.821114
+triples,Qwen3-VL-4B,excluded,94,93,6.591398,477.840426
+triples,LLaVA-OV-7B,included,1023,1023,8.078201,582.837732
+triples,LLaVA-OV-7B,excluded,94,11,8.818182,1376.106383

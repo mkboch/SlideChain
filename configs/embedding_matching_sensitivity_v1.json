@@ -1,0 +1,51 @@
+{
+ "schema": "slidechain-embedding-matching-sensitivity-v1",
+ "declared_utc": "2026-11-01T03:01:58Z",
+ "declared_before_outcomes": true,
+ "status": "SENSITIVITY of a model-output agreement statistic to the matching rule. An embedding match is an automatic proximity CANDIDATE, never human-verified semantic equivalence and never factual correctness.",
+ "primary_unchanged": "M0 (exact) must reproduce 0.701 (concepts) and 0.957 (triples) from results/analysis/publication_v1 before anything else is reported; M0, M1 and M2 from configs/lexical_matching_sensitivity_v1.json are retained as baselines",
+ "estimand_family": "identical to the lexical sensitivity: slide-macro mean pairwise distance over the 6 model pairs; complete case (all 4 models eligible for the slide and task: generation_status ok_nonempty or ok_empty after parsing, as in scripts/analyze_corpus.py); itemset primary (schema-valid items); items keyed by metric spec v1.0 (concepts norm(term); triples norm(s), norm_predicate(p), norm(o)); within-model duplicate keys collapsed; distance = 1 - m / (|A| + |B| - m); both empty -> 0; lecture-cluster bootstrap B = 10000, seed 20261028, percentile 95% CI (AC.boot)",
+ "models": {
+  "primary": {"id": "sentence-transformers/all-mpnet-base-v2", "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130", "license": "apache-2.0",
+              "why": "widely used general-purpose sentence-similarity model trained with a contrastive objective on >1B sentence pairs; standard sentence-transformers mean pooling + L2 normalisation"},
+  "secondary": {"id": "BAAI/bge-base-en-v1.5", "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a", "license": "mit",
+                "why": "robustness check with a different training recipe (CLS pooling + L2 normalisation); its cosine scale differs, so equal thresholds are NOT equally strict across models"}
+ },
+ "implementation": "sentence-transformers SentenceTransformer(local snapshot path, device='cpu'), encode(batch_size=256, normalize_embeddings=True, convert_to_numpy=True); fp32; no query/instruction prefix; default max_seq_length of each model; cosine = dot product of normalised vectors; identical strings are assigned similarity 1.0 exactly",
+ "text_inputs": {
+  "concept": "the M0 key norm(term)",
+  "entity": "norm(s) or norm(o) as in the M0 key",
+  "predicate": "norm_predicate(p) with '_' replaced by ' '",
+  "full_triple": "'<s> <predicate text> <o>' (single spaces)"
+ },
+ "thresholds": [0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95],
+ "reference_threshold_for_prose": {"value": 0.85, "model": "primary",
+   "rule": "fixed here before outcomes as a conservative reference point; the full curve is the result and must be shown; no threshold is chosen from the primary data"},
+ "matching": "one-to-one bipartite matching between the two models' item sets on the admissible-pair graph; objective = maximum cardinality, ties broken by maximum total similarity (scipy.optimize.linear_sum_assignment on weight 1000*admissible + similarity, admissible pairs only counted); exact-identical keys are always admissible, so every method is a superset of M0 matches; no transitive merging",
+ "concept_methods": {
+  "E_concept": "pair admissible iff cosine(concept_a, concept_b) >= tau"
+ },
+ "triple_methods": {
+  "T_exact_spo": "M0 baseline (exact s, p, o identity)",
+  "T_exact_so": "predicate-agnostic exact (s, o) identity from the published so identity; a STRUCTURAL DIAGNOSTIC, not agreement on a relation",
+  "T_emb_so": "admissible iff cosine(s_a, s_b) >= tau and cosine(o_a, o_b) >= tau; predicate ignored; STRUCTURAL DIAGNOSTIC only",
+  "T_emb_full": "admissible iff cosine(full_triple_a, full_triple_b) >= tau; no direction, negation or predicate guard (reported to show what an unguarded whole-triple embedding would accept)",
+  "T_pred_strict": "admissible iff cosine(s) >= tau, cosine(o) >= tau (subject to subject and object to object only, so direction is preserved) AND canonical_predicate(p_a) == canonical_predicate(p_b) AND polarity(a) == polarity(b)",
+  "T_pred_emb": "admissible iff cosine(s) >= tau, cosine(o) >= tau, cosine(predicate) >= tau AND polarity(a) == polarity(b); reported only together with the predicate probe below"
+ },
+ "canonical_predicate": "lowercase predicate text, split on '_' and spaces; map is/are/be/was/were -> be and has/have/had -> have; strip one trailing 's' from tokens longer than 3 characters not ending in 'ss'; join with single spaces",
+ "polarity": "negative iff any token of the predicate or object text, after splitting on non-letters (apostrophes kept), is in the fixed negation list; otherwise positive",
+ "negation_tokens": ["not", "no", "never", "cannot", "can't", "don't", "doesn't", "isn't", "aren't", "won't", "without", "none", "neither", "nor", "non"],
+ "probe_sets_synthetic": {
+  "purpose": "fixed, synthetic, non-lecture probes written before outcomes, used only to document what each embedding model accepts; never used to choose a threshold",
+  "concept_paraphrase": [["neural network", "neural networks"], ["x-ray imaging", "x-ray radiography"], ["image reconstruction", "reconstruction of images"], ["signal-to-noise ratio", "snr"], ["fourier transform", "fourier transformation"], ["magnetic resonance imaging", "mri"], ["point spread function", "psf"], ["linear attenuation coefficient", "attenuation coefficient"]],
+  "concept_unrelated": [["gradient descent", "x-ray tube"], ["fourier transform", "ultrasound transducer"], ["convolution", "patient consent"], ["sampling theorem", "contrast agent"]],
+  "concept_contrast": [["high resolution", "low resolution"], ["linear system", "nonlinear system"], ["signal", "noise"], ["absorption", "emission"], ["spatial domain", "frequency domain"], ["true positive", "false positive"]],
+  "triple_negation": [[["ct", "uses", "x-rays"], ["ct", "does not use", "x-rays"]], [["mri", "uses", "ionizing radiation"], ["mri", "uses", "no ionizing radiation"]], [["filter", "reduces", "noise"], ["filter", "does not reduce", "noise"]], [["system", "is", "linear"], ["system", "is not", "linear"]]],
+  "triple_antonym_predicate": [[["contrast agent", "increases", "attenuation"], ["contrast agent", "decreases", "attenuation"]], [["filter", "removes", "noise"], ["filter", "adds", "noise"]], [["detector", "absorbs", "photons"], ["detector", "emits", "photons"]], [["smoothing", "increases", "blur"], ["smoothing", "reduces", "blur"]], [["model", "includes", "scatter"], ["model", "excludes", "scatter"]]],
+  "triple_direction_swap": [[["ct", "uses", "x-rays"], ["x-rays", "uses", "ct"]], [["image", "depends on", "sampling"], ["sampling", "depends on", "image"]], [["projection", "produces", "sinogram"], ["sinogram", "produces", "projection"]]]
+ },
+ "external_calibration": {"dataset": "sentence-transformers/stsb test split (1,379 pairs; scores 0-1 = gold 0-5 / 5)", "use": "descriptive only: precision and recall of cosine >= tau for gold score >= 0.8 (gold >= 4/5, 'mostly or fully equivalent'); sentence-level, so it is NOT a validation for short technical terms; never used to choose tau"},
+ "examples": "up to 15 concept pairs and 10 triple pairs admitted at the reference threshold but not identical, drawn deterministically (sorted by sha256 of the pair text) from items of at most 6 tokens; these are model-generated short technical terms, not transcript text",
+ "validation": "Not validated against expert equivalence judgements: none exist. Planned: precision/recall of each matcher against adjudicated equivalence on the expert sample (annotations/expert_protocol_v0.3_addendum.md) when labels exist."
+}

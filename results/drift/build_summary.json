@@ -1,0 +1,9 @@
+{
+ "n_subjects": 220,
+ "T_reserialize": {
+  "raw_bytes_differ": 220,
+  "canonical_hash_equal": 220
+ },
+ "per_transform": 10,
+ "seed": 20261028
+}

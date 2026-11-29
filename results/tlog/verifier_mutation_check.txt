@@ -1,0 +1,10 @@
+# Mutation check of tlog/cmd/sctlog/main.go against tlog/cmd/sctlog/main_test.go (2026-11-01). Each line: one check disabled -> failing tests.
+# Surviving mutant: removing the explicit rollback branch; a rollback is then still detected, but reported as fork_vs_checkpoint.
+mutant [if !bytes.Equal(root, cp.Hash) {] -> 1 failing: TestTamperedEntryBundleBreaksRootAndInclusion 
+mutant [err = proof.VerifyConsistency(rfc6962.DefaultHasher, psize, cp.Size, cproof, proot, cp.Hash)] -> 1 failing: TestConsistencyAppendRollbackFork 
+mutant [if witSig == nil {] -> 1 failing: TestMissingWitnessCosignature 
+mutant [if v.l.ParentKey != parent {] -> 1 failing: TestBrokenParentLinkRecorded 
+mutant [if err != nil || k != l.VersionKey {] -> 1 failing: TestLeafWithWrongVersionKey 
+mutant [err = proof.VerifyInclusion(rfc6962.DefaultHasher, uint64(i), cp.Size, rfc6962.DefaultHasher.HashLeaf(l), p, cp.Hash)] -> 1 failing: TestTamperedEntryBundleBreaksRootAndInclusion 
+mutant [if maxAge > 0 && time.Since(ts) > maxAge {] -> 1 failing: TestWitnessCosignaturePresentAndFreshness 
+mutant [case psize > cp.Size:] -> 0 failing: 

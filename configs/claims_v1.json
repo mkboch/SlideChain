@@ -1,0 +1,4918 @@
+{
+ "version": "claims-v1+eligibility_views",
+ "note": "headline numbers cited in docs/22-24 and the FINAL_* reports",
+ "claims": [
+  {
+   "id": "D1",
+   "claim": "dataset audit ok",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "D2",
+   "claim": "8,936 records",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "n_records"
+   ],
+   "value": 8936
+  },
+  {
+   "id": "D3",
+   "claim": "0 missing",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "n_missing"
+   ],
+   "value": 0
+  },
+  {
+   "id": "D4",
+   "claim": "0 per-record problems",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "problems"
+   ],
+   "value": {}
+  },
+  {
+   "id": "D5",
+   "claim": "analysis-input manifest hash",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "analysis_input_manifest_sha256"
+   ],
+   "value": "574ec5035c9f3420f50b78d9704aad5b030a38f0127369e86213acd8cff0bf62"
+  },
+  {
+   "id": "D6",
+   "claim": "config digest = frozen",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "config_digest"
+   ],
+   "value": "97ecbc21026bd634e7a39b180a0925151049dee69bd1177660214d43b4c468c0"
+  },
+  {
+   "id": "D7_ok_nonempty",
+   "claim": "total ok_nonempty = 8346",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "outcomes_total",
+    "ok_nonempty"
+   ],
+   "value": 8346
+  },
+  {
+   "id": "D7_ok_empty",
+   "claim": "total ok_empty = 120",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "outcomes_total",
+    "ok_empty"
+   ],
+   "value": 120
+  },
+  {
+   "id": "D7_truncated",
+   "claim": "total truncated = 418",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "outcomes_total",
+    "truncated"
+   ],
+   "value": 418
+  },
+  {
+   "id": "D7_invalid_json",
+   "claim": "total invalid_json = 52",
+   "file": "results/production/freeze_v1/dataset_audit.json",
+   "path": [
+    "outcomes_total",
+    "invalid_json"
+   ],
+   "value": 52
+  },
+  {
+   "id": "F_InternVL3-14B_concepts_elig",
+   "claim": "OpenGVLab/InternVL3-14B concepts eligible 1116",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 1116
+  },
+  {
+   "id": "F_InternVL3-14B_concepts_trunc",
+   "claim": "OpenGVLab/InternVL3-14B concepts truncated 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "col": "truncated",
+   "value": 0
+  },
+  {
+   "id": "F_InternVL3-14B_concepts_harness",
+   "claim": "OpenGVLab/InternVL3-14B concepts harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_InternVL3-14B_triples_elig",
+   "claim": "OpenGVLab/InternVL3-14B triples eligible 1117",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 1117
+  },
+  {
+   "id": "F_InternVL3-14B_triples_trunc",
+   "claim": "OpenGVLab/InternVL3-14B triples truncated 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "col": "truncated",
+   "value": 0
+  },
+  {
+   "id": "F_InternVL3-14B_triples_harness",
+   "claim": "OpenGVLab/InternVL3-14B triples harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_concepts_elig",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct concepts eligible 861",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 861
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_concepts_trunc",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct concepts truncated 246",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "col": "truncated",
+   "value": 246
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_concepts_harness",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct concepts harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_triples_elig",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct triples eligible 1106",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 1106
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_triples_trunc",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct triples truncated 1",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "col": "truncated",
+   "value": 1
+  },
+  {
+   "id": "F_Qwen2-VL-7B-Instruct_triples_harness",
+   "claim": "Qwen/Qwen2-VL-7B-Instruct triples harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_concepts_elig",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct concepts eligible 1102",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 1102
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_concepts_trunc",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct concepts truncated 1",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "col": "truncated",
+   "value": 1
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_concepts_harness",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct concepts harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_triples_elig",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct triples eligible 1116",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 1116
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_triples_trunc",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct triples truncated 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "col": "truncated",
+   "value": 0
+  },
+  {
+   "id": "F_Qwen3-VL-4B-Instruct_triples_harness",
+   "claim": "Qwen/Qwen3-VL-4B-Instruct triples harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_concepts_elig",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf concepts eligible 1014",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 1014
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_concepts_trunc",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf concepts truncated 93",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "col": "truncated",
+   "value": 93
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_concepts_harness",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf concepts harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_triples_elig",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf triples eligible 1034",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 1034
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_triples_trunc",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf triples truncated 77",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "col": "truncated",
+   "value": 77
+  },
+  {
+   "id": "F_llava-onevision-qwen2-7b-ov-hf_triples_harness",
+   "claim": "llava-hf/llava-onevision-qwen2-7b-ov-hf triples harness errors 0",
+   "file": "results/production/freeze_v1/failure_audit.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "col": "harness_error",
+   "value": 0
+  },
+  {
+   "id": "S1",
+   "claim": "concepts/primary slide_macro_dispersion_npairs6 = 0.701",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "point",
+   "value": 0.701,
+   "tol": 0.0005
+  },
+  {
+   "id": "S1_n",
+   "claim": "concepts/primary slide_macro_dispersion_npairs6 n = 784",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "n_units",
+   "value": 784
+  },
+  {
+   "id": "S2",
+   "claim": "triples/primary slide_macro_dispersion_npairs6 = 0.957",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "point",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "S2_n",
+   "claim": "triples/primary slide_macro_dispersion_npairs6 n = 1023",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "n_units",
+   "value": 1023
+  },
+  {
+   "id": "S3",
+   "claim": "concepts/S1 slide_macro_dispersion_npairs6 = 0.705",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "S1",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "point",
+   "value": 0.705,
+   "tol": 0.0005
+  },
+  {
+   "id": "S3_n",
+   "claim": "concepts/S1 slide_macro_dispersion_npairs6 n = 784",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "S1",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "n_units",
+   "value": 784
+  },
+  {
+   "id": "S4",
+   "claim": "triples/S1 slide_macro_dispersion_npairs6 = 0.934",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "S1",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "point",
+   "value": 0.934,
+   "tol": 0.0005
+  },
+  {
+   "id": "S4_n",
+   "claim": "triples/S1 slide_macro_dispersion_npairs6 n = 1023",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "S1",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "n_units",
+   "value": 1023
+  },
+  {
+   "id": "S1_lo",
+   "claim": "concepts dispersion CI low 0.691",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "ci_low",
+   "value": 0.691,
+   "tol": 0.0005
+  },
+  {
+   "id": "S1_hi",
+   "claim": "concepts dispersion CI high 0.711",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "ci_high",
+   "value": 0.711,
+   "tol": 0.0005
+  },
+  {
+   "id": "S2_lo",
+   "claim": "triples dispersion CI low 0.950",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "ci_low",
+   "value": 0.95,
+   "tol": 0.0005
+  },
+  {
+   "id": "S2_hi",
+   "claim": "triples dispersion CI high 0.964",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "slide_macro_dispersion_npairs6"
+   },
+   "col": "ci_high",
+   "value": 0.964,
+   "tol": 0.0005
+  },
+  {
+   "id": "S5",
+   "claim": "concepts/primary pair_distance[InternVL3-14B|Qwen3-VL-4B] = 0.624",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "pair_distance[InternVL3-14B|Qwen3-VL-4B]"
+   },
+   "col": "point",
+   "value": 0.624,
+   "tol": 0.0005
+  },
+  {
+   "id": "S5_n",
+   "claim": "concepts/primary pair_distance[InternVL3-14B|Qwen3-VL-4B] n = 1101",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "pair_distance[InternVL3-14B|Qwen3-VL-4B]"
+   },
+   "col": "n_units",
+   "value": 1101
+  },
+  {
+   "id": "S6",
+   "claim": "triples/primary pair_distance[InternVL3-14B|Qwen3-VL-4B] = 0.928",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "pair_distance[InternVL3-14B|Qwen3-VL-4B]"
+   },
+   "col": "point",
+   "value": 0.928,
+   "tol": 0.0005
+  },
+  {
+   "id": "S6_n",
+   "claim": "triples/primary pair_distance[InternVL3-14B|Qwen3-VL-4B] n = 1116",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "statistic": "pair_distance[InternVL3-14B|Qwen3-VL-4B]"
+   },
+   "col": "n_units",
+   "value": 1116
+  },
+  {
+   "id": "S7",
+   "claim": "concepts/primary union_breadth_mean_descriptive = 23.25",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "union_breadth_mean_descriptive"
+   },
+   "col": "point",
+   "value": 23.25,
+   "tol": 0.005
+  },
+  {
+   "id": "S7_n",
+   "claim": "concepts/primary union_breadth_mean_descriptive n = 784",
+   "file": "results/analysis/publication_v1/agreement_summary.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "statistic": "union_breadth_mean_descriptive"
+   },
+   "col": "n_units",
+   "value": 784
+  },
+  {
+   "id": "O1",
+   "claim": "omission macro concepts OpenGVLab/InternVL3-14B = 0.48",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "macro",
+   "value": 0.48,
+   "tol": 0.0005
+  },
+  {
+   "id": "O1_n",
+   "claim": "omission n_defined concepts OpenGVLab/InternVL3-14B = 1116",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "n_defined",
+   "value": 1116
+  },
+  {
+   "id": "O2",
+   "claim": "omission macro triples OpenGVLab/InternVL3-14B = 0.711",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "macro",
+   "value": 0.711,
+   "tol": 0.0005
+  },
+  {
+   "id": "O2_n",
+   "claim": "omission n_defined triples OpenGVLab/InternVL3-14B = 1117",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "OpenGVLab/InternVL3-14B"
+   },
+   "col": "n_defined",
+   "value": 1117
+  },
+  {
+   "id": "O3",
+   "claim": "omission macro concepts Qwen/Qwen2-VL-7B-Instruct = 0.654",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen2-VL-7B-Instruct"
+   },
+   "col": "macro",
+   "value": 0.654,
+   "tol": 0.0005
+  },
+  {
+   "id": "O3_n",
+   "claim": "omission n_defined concepts Qwen/Qwen2-VL-7B-Instruct = 861",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen2-VL-7B-Instruct"
+   },
+   "col": "n_defined",
+   "value": 861
+  },
+  {
+   "id": "O4",
+   "claim": "omission macro concepts Qwen/Qwen3-VL-4B-Instruct = 0.419",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen3-VL-4B-Instruct"
+   },
+   "col": "macro",
+   "value": 0.419,
+   "tol": 0.0005
+  },
+  {
+   "id": "O4_n",
+   "claim": "omission n_defined concepts Qwen/Qwen3-VL-4B-Instruct = 1102",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen3-VL-4B-Instruct"
+   },
+   "col": "n_defined",
+   "value": 1102
+  },
+  {
+   "id": "O5",
+   "claim": "omission macro concepts llava-hf/llava-onevision-qwen2-7b-ov-hf = 0.6",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "llava-hf/llava-onevision-qwen2-7b-ov-hf"
+   },
+   "col": "macro",
+   "value": 0.6,
+   "tol": 0.0005
+  },
+  {
+   "id": "O5_n",
+   "claim": "omission n_defined concepts llava-hf/llava-onevision-qwen2-7b-ov-hf = 1014",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "concepts",
+    "identity": "term",
+    "itemset": "primary",
+    "baseline": "llava-hf/llava-onevision-qwen2-7b-ov-hf"
+   },
+   "col": "n_defined",
+   "value": 1014
+  },
+  {
+   "id": "O6",
+   "claim": "omission macro triples Qwen/Qwen2-VL-7B-Instruct = 0.773",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen2-VL-7B-Instruct"
+   },
+   "col": "macro",
+   "value": 0.773,
+   "tol": 0.0005
+  },
+  {
+   "id": "O6_n",
+   "claim": "omission n_defined triples Qwen/Qwen2-VL-7B-Instruct = 1106",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen2-VL-7B-Instruct"
+   },
+   "col": "n_defined",
+   "value": 1106
+  },
+  {
+   "id": "O7",
+   "claim": "omission macro triples Qwen/Qwen3-VL-4B-Instruct = 0.684",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen3-VL-4B-Instruct"
+   },
+   "col": "macro",
+   "value": 0.684,
+   "tol": 0.0005
+  },
+  {
+   "id": "O7_n",
+   "claim": "omission n_defined triples Qwen/Qwen3-VL-4B-Instruct = 1116",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "Qwen/Qwen3-VL-4B-Instruct"
+   },
+   "col": "n_defined",
+   "value": 1116
+  },
+  {
+   "id": "O8",
+   "claim": "omission macro triples llava-hf/llava-onevision-qwen2-7b-ov-hf = 0.715",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "llava-hf/llava-onevision-qwen2-7b-ov-hf"
+   },
+   "col": "macro",
+   "value": 0.715,
+   "tol": 0.0005
+  },
+  {
+   "id": "O8_n",
+   "claim": "omission n_defined triples llava-hf/llava-onevision-qwen2-7b-ov-hf = 1034",
+   "file": "results/analysis/publication_v1/omission.csv",
+   "where": {
+    "task": "triples",
+    "identity": "spo",
+    "itemset": "primary",
+    "baseline": "llava-hf/llava-onevision-qwen2-7b-ov-hf"
+   },
+   "col": "n_defined",
+   "value": 1034
+  },
+  {
+   "id": "I1",
+   "claim": "independent check ok",
+   "file": "results/analysis/publication_v1/independent_check.json",
+   "path": [
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "I2",
+   "claim": "independent check 184 values",
+   "file": "results/analysis/publication_v1/independent_check.json",
+   "path": [
+    "values_checked"
+   ],
+   "value": 184
+  },
+  {
+   "id": "Q1",
+   "claim": "figure QA ok",
+   "file": "results/analysis/publication_v1/figures/figure_qa.json",
+   "path": [
+    "automated_checks_ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "CC1",
+   "claim": "concepts dispersion over slides with >=1 pair 0.697",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.697,
+   "tol": 0.0005
+  },
+  {
+   "id": "CC2",
+   "claim": "concepts slides with >=1 pair 1114",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "n_slides",
+   "value": 1114
+  },
+  {
+   "id": "CC3",
+   "claim": "triples dispersion over slides with >=1 pair 0.957",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "CC4",
+   "claim": "picture area SMD concepts 0.27",
+   "file": "results/analysis/complete_case_v1/features.csv",
+   "where": {
+    "task": "concepts",
+    "feature": "picture_area_frac"
+   },
+   "col": "smd_excluded_minus_included",
+   "value": 0.27,
+   "tol": 0.005
+  },
+  {
+   "id": "SRC1",
+   "claim": "source manifest 15,942 entries ok",
+   "file": "results/final_audit/source_integrity_2026-10-30.json",
+   "path": [
+    "entries_checked"
+   ],
+   "value": 15942
+  },
+  {
+   "id": "SRC2",
+   "claim": "source manifest ok",
+   "file": "results/final_audit/source_integrity_2026-10-30.json",
+   "path": [
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "P1",
+   "claim": "sequential throughput 91.0/s (mean of 5 trials)",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "sequential"
+   },
+   "field": [
+    "throughput_per_s"
+   ],
+   "value": 91.0,
+   "tol": 0.05
+  },
+  {
+   "id": "P2",
+   "claim": "concurrent_k4 throughput 188.2/s (mean of 5 trials)",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "concurrent_k4"
+   },
+   "field": [
+    "throughput_per_s"
+   ],
+   "value": 188.2,
+   "tol": 0.05
+  },
+  {
+   "id": "P3",
+   "claim": "concurrent_k16 throughput 259.0/s (mean of 5 trials)",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "concurrent_k16"
+   },
+   "field": [
+    "throughput_per_s"
+   ],
+   "value": 259.0,
+   "tol": 0.05
+  },
+  {
+   "id": "P4",
+   "claim": "batched_b10 throughput 359.5/s (mean of 5 trials)",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "batched_b10"
+   },
+   "field": [
+    "throughput_per_s"
+   ],
+   "value": 359.5,
+   "tol": 0.05
+  },
+  {
+   "id": "P5",
+   "claim": "batched_b50 throughput 541.0/s (mean of 5 trials)",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "batched_b50"
+   },
+   "field": [
+    "throughput_per_s"
+   ],
+   "value": 541.0,
+   "tol": 0.05
+  },
+  {
+   "id": "P6",
+   "claim": "sequential p50 latency 9.1 ms",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "sequential"
+   },
+   "field": [
+    "latency_ms",
+    "p50"
+   ],
+   "value": 9.05,
+   "tol": 0.06
+  },
+  {
+   "id": "P7",
+   "claim": "sequential p95 latency 14.1 ms",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "sequential"
+   },
+   "field": [
+    "latency_ms",
+    "p95"
+   ],
+   "value": 14.07,
+   "tol": 0.06
+  },
+  {
+   "id": "P8",
+   "claim": "sequential gas 266,315",
+   "file": "results/bench/local_full_v1_1_2026-10-29.json",
+   "list": [
+    "runs"
+   ],
+   "where": {
+    "mode": "sequential"
+   },
+   "field": [
+    "gas",
+    "mean"
+   ],
+   "value": 266314.7,
+   "tol": 0.5
+  },
+  {
+   "id": "G1",
+   "claim": "cost 1 gwei $892.42",
+   "file": "results/chain_analysis/cost_scenarios_l1.csv",
+   "where": {
+    "contract": "revised v1.1",
+    "mode": "sequential",
+    "gas_price_gwei": "1",
+    "eth_usd": "3000"
+   },
+   "col": "usd_per_1117_registrations",
+   "value": 892.42,
+   "tol": 0.005
+  },
+  {
+   "id": "G2",
+   "claim": "cost 30 gwei $26,772.61",
+   "file": "results/chain_analysis/cost_scenarios_l1.csv",
+   "where": {
+    "contract": "revised v1.1",
+    "mode": "sequential",
+    "gas_price_gwei": "30",
+    "eth_usd": "3000"
+   },
+   "col": "usd_per_1117_registrations",
+   "value": 26772.61,
+   "tol": 0.005
+  },
+  {
+   "id": "G3",
+   "claim": "legacy 30 gwei $23,265.66",
+   "file": "results/chain_analysis/legacy_reconciliation.csv",
+   "where": {
+    "contract": "legacy (as reported, unverified)",
+    "gas_price_gwei": "30",
+    "eth_usd": "3000"
+   },
+   "col": "usd_per_1117",
+   "value": 23265.66,
+   "tol": 0.005
+  },
+  {
+   "id": "BL_B1_unsigned_hash_manifest",
+   "claim": "B1_unsigned_hash_manifest publish mean ms 22.15",
+   "file": "results/baselines/costs_local.json",
+   "path": [
+    "summary",
+    "B1_unsigned_hash_manifest",
+    "publish_ms_mean"
+   ],
+   "value": 22.15,
+   "tol": 0.1
+  },
+  {
+   "id": "BL_B2_signed_hash_chained_log",
+   "claim": "B2_signed_hash_chained_log publish mean ms 84.85",
+   "file": "results/baselines/costs_local.json",
+   "path": [
+    "summary",
+    "B2_signed_hash_chained_log",
+    "publish_ms_mean"
+   ],
+   "value": 84.85,
+   "tol": 0.1
+  },
+  {
+   "id": "BL_B3_ssh_signed_git",
+   "claim": "B3_ssh_signed_git publish mean ms 50118.2",
+   "file": "results/baselines/costs_local.json",
+   "path": [
+    "summary",
+    "B3_ssh_signed_git",
+    "publish_ms_mean"
+   ],
+   "value": 50118.2,
+   "tol": 0.1
+  },
+  {
+   "id": "V1",
+   "claim": "drift versions 270",
+   "file": "results/drift/chain_report.json",
+   "path": [
+    "versions"
+   ],
+   "value": 270
+  },
+  {
+   "id": "V2",
+   "claim": "verifier ok",
+   "file": "results/drift/chain_report.json",
+   "path": [
+    "verification",
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "V3",
+   "claim": "historical retrieval 90 ok",
+   "file": "results/drift/chain_report.json",
+   "path": [
+    "historical_retrieval",
+    "ok"
+   ],
+   "value": 90
+  },
+  {
+   "id": "V4",
+   "claim": "stale latest detected 40",
+   "file": "results/drift/chain_report.json",
+   "path": [
+    "stale_latest",
+    "detected"
+   ],
+   "value": 40
+  },
+  {
+   "id": "V5",
+   "claim": "py/js mismatches 0",
+   "file": "results/drift/chain_report.json",
+   "path": [
+    "py_js_record_hash_mismatches"
+   ],
+   "value": 0
+  },
+  {
+   "id": "M_B1_A5b_K0",
+   "claim": "B1_unsigned_hash_manifest A5b_insider_appends_malicious_version K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B1_unsigned_hash_manifest",
+    "A5b_insider_appends_malicious_version",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B1_A5b_K1",
+   "claim": "B1_unsigned_hash_manifest A5b_insider_appends_malicious_version K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B1_unsigned_hash_manifest",
+    "A5b_insider_appends_malicious_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B1_A7_K0",
+   "claim": "B1_unsigned_hash_manifest A7_incorrect_record_at_publication K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B1_unsigned_hash_manifest",
+    "A7_incorrect_record_at_publication",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B1_A7_K1",
+   "claim": "B1_unsigned_hash_manifest A7_incorrect_record_at_publication K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B1_unsigned_hash_manifest",
+    "A7_incorrect_record_at_publication",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B2_A5b_K0",
+   "claim": "B2_signed_hash_chained_log A5b_insider_appends_malicious_version K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A5b_insider_appends_malicious_version",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B2_A5b_K1",
+   "claim": "B2_signed_hash_chained_log A5b_insider_appends_malicious_version K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A5b_insider_appends_malicious_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B2_A7_K0",
+   "claim": "B2_signed_hash_chained_log A7_incorrect_record_at_publication K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A7_incorrect_record_at_publication",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B2_A7_K1",
+   "claim": "B2_signed_hash_chained_log A7_incorrect_record_at_publication K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A7_incorrect_record_at_publication",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B3_A5b_K0",
+   "claim": "B3_ssh_signed_git A5b_insider_appends_malicious_version K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A5b_insider_appends_malicious_version",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B3_A5b_K1",
+   "claim": "B3_ssh_signed_git A5b_insider_appends_malicious_version K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A5b_insider_appends_malicious_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B3_A7_K0",
+   "claim": "B3_ssh_signed_git A7_incorrect_record_at_publication K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A7_incorrect_record_at_publication",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B3_A7_K1",
+   "claim": "B3_ssh_signed_git A7_incorrect_record_at_publication K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A7_incorrect_record_at_publication",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B4_A5b_K0",
+   "claim": "B4_versioned_registry_private_local_chain A5b_insider_appends_malicious_version K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A5b_insider_appends_malicious_version",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B4_A5b_K1",
+   "claim": "B4_versioned_registry_private_local_chain A5b_insider_appends_malicious_version K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A5b_insider_appends_malicious_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B4_A7_K0",
+   "claim": "B4_versioned_registry_private_local_chain A7_incorrect_record_at_publication K0_publisher_only: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A7_incorrect_record_at_publication",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B4_A7_K1",
+   "claim": "B4_versioned_registry_private_local_chain A7_incorrect_record_at_publication K1_with_prior_checkpoint: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A7_incorrect_record_at_publication",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "NOT_DETECTED"
+  },
+  {
+   "id": "M_B4_A2_K0",
+   "claim": "registry A2_serve_old_version_as_latest K0_publisher_only: DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A2_serve_old_version_as_latest",
+    "K0_publisher_only"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B4_A5_K0",
+   "claim": "registry A5_insider_rewrite_with_valid_key K0_publisher_only: PREVENTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A5_insider_rewrite_with_valid_key",
+    "K0_publisher_only"
+   ],
+   "value": "PREVENTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B4_A6b_K0",
+   "claim": "registry A6b (legitimate-key reset) K0: NOT_DETECTED",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A6b_reset_and_republish_with_legitimate_key",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A1_K1",
+   "claim": "B2_signed_hash_chained_log detects A1_edit_record with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A1_edit_record",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A2_K1",
+   "claim": "B2_signed_hash_chained_log detects A2_serve_old_version_as_latest with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A2_serve_old_version_as_latest",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A3_K1",
+   "claim": "B2_signed_hash_chained_log detects A3_forge_index_entry with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A3_forge_index_entry",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A4_K1",
+   "claim": "B2_signed_hash_chained_log detects A4_drop_latest_version with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A4_drop_latest_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A5_K1",
+   "claim": "B2_signed_hash_chained_log detects A5_insider_rewrite_with_valid_key with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A5_insider_rewrite_with_valid_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A6b_K1",
+   "claim": "signed log detects A6b with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A6b_reset_and_republish_with_legitimate_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A1_K1",
+   "claim": "B3_ssh_signed_git detects A1_edit_record with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A1_edit_record",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A2_K1",
+   "claim": "B3_ssh_signed_git detects A2_serve_old_version_as_latest with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A2_serve_old_version_as_latest",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A3_K1",
+   "claim": "B3_ssh_signed_git detects A3_forge_index_entry with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A3_forge_index_entry",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A4_K1",
+   "claim": "B3_ssh_signed_git detects A4_drop_latest_version with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A4_drop_latest_version",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A5_K1",
+   "claim": "B3_ssh_signed_git detects A5_insider_rewrite_with_valid_key with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A5_insider_rewrite_with_valid_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A6b_K1",
+   "claim": "signed Git detects A6b with checkpoint (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A6b_reset_and_republish_with_legitimate_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "EV_concepts_cc_estimate",
+   "claim": "concepts n_pairs=6 (frozen headline): estimate 0.701",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "estimate",
+   "value": 0.701,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_cc_ci_low",
+   "claim": "concepts n_pairs=6 (frozen headline): ci_low 0.691",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "ci_low",
+   "value": 0.691,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_cc_ci_high",
+   "claim": "concepts n_pairs=6 (frozen headline): ci_high 0.711",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "ci_high",
+   "value": 0.711,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_cc_n_model_pairs",
+   "claim": "concepts n_pairs=6 (frozen headline): n_model_pairs 4704",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "n_model_pairs",
+   "value": 4704,
+   "tol": 0
+  },
+  {
+   "id": "EV_triples_cc_estimate",
+   "claim": "triples n_pairs=6 (frozen headline): estimate 0.957",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "estimate",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_cc_ci_low",
+   "claim": "triples n_pairs=6 (frozen headline): ci_low 0.95",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "ci_low",
+   "value": 0.95,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_cc_ci_high",
+   "claim": "triples n_pairs=6 (frozen headline): ci_high 0.964",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "ci_high",
+   "value": 0.964,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_cc_n_model_pairs",
+   "claim": "triples n_pairs=6 (frozen headline): n_model_pairs 6138",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs=6 (frozen headline)"
+   },
+   "col": "n_model_pairs",
+   "value": 6138,
+   "tol": 0
+  },
+  {
+   "id": "EV_concepts_pa_estimate",
+   "claim": "concepts n_pairs>=1 (all slides with any pair): estimate 0.697",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "estimate",
+   "value": 0.697,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pa_ci_low",
+   "claim": "concepts n_pairs>=1 (all slides with any pair): ci_low 0.688",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "ci_low",
+   "value": 0.688,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pa_ci_high",
+   "claim": "concepts n_pairs>=1 (all slides with any pair): ci_high 0.707",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "ci_high",
+   "value": 0.707,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pa_n_model_pairs",
+   "claim": "concepts n_pairs>=1 (all slides with any pair): n_model_pairs 5622",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "n_model_pairs",
+   "value": 5622,
+   "tol": 0
+  },
+  {
+   "id": "EV_triples_pa_estimate",
+   "claim": "triples n_pairs>=1 (all slides with any pair): estimate 0.957",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "estimate",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pa_ci_low",
+   "claim": "triples n_pairs>=1 (all slides with any pair): ci_low 0.95",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "ci_low",
+   "value": 0.95,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pa_ci_high",
+   "claim": "triples n_pairs>=1 (all slides with any pair): ci_high 0.964",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "ci_high",
+   "value": 0.964,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pa_n_model_pairs",
+   "claim": "triples n_pairs>=1 (all slides with any pair): n_model_pairs 6418",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "n_pairs>=1 (all slides with any pair)"
+   },
+   "col": "n_model_pairs",
+   "value": 6418,
+   "tol": 0
+  },
+  {
+   "id": "EV_concepts_pw_estimate",
+   "claim": "concepts pair-weighted, all available pairs: estimate 0.699",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "estimate",
+   "value": 0.699,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pw_ci_low",
+   "claim": "concepts pair-weighted, all available pairs: ci_low 0.69",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "ci_low",
+   "value": 0.69,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pw_ci_high",
+   "claim": "concepts pair-weighted, all available pairs: ci_high 0.709",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "ci_high",
+   "value": 0.709,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_pw_n_model_pairs",
+   "claim": "concepts pair-weighted, all available pairs: n_model_pairs 5622",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "n_model_pairs",
+   "value": 5622,
+   "tol": 0
+  },
+  {
+   "id": "EV_triples_pw_estimate",
+   "claim": "triples pair-weighted, all available pairs: estimate 0.957",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "estimate",
+   "value": 0.957,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pw_ci_low",
+   "claim": "triples pair-weighted, all available pairs: ci_low 0.95",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "ci_low",
+   "value": 0.95,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pw_ci_high",
+   "claim": "triples pair-weighted, all available pairs: ci_high 0.964",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "ci_high",
+   "value": 0.964,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_pw_n_model_pairs",
+   "claim": "triples pair-weighted, all available pairs: n_model_pairs 6418",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "pair-weighted, all available pairs"
+   },
+   "col": "n_model_pairs",
+   "value": 6418,
+   "tol": 0
+  },
+  {
+   "id": "EV_concepts_ex_estimate",
+   "claim": "concepts excluded slides only, available pairs: estimate 0.688",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "estimate",
+   "value": 0.688,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_ex_ci_low",
+   "claim": "concepts excluded slides only, available pairs: ci_low 0.67",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "ci_low",
+   "value": 0.67,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_ex_ci_high",
+   "claim": "concepts excluded slides only, available pairs: ci_high 0.706",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "ci_high",
+   "value": 0.706,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_concepts_ex_n_model_pairs",
+   "claim": "concepts excluded slides only, available pairs: n_model_pairs 918",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "concepts",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "n_model_pairs",
+   "value": 918,
+   "tol": 0
+  },
+  {
+   "id": "EV_triples_ex_estimate",
+   "claim": "triples excluded slides only, available pairs: estimate 0.959",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "estimate",
+   "value": 0.959,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_ex_ci_low",
+   "claim": "triples excluded slides only, available pairs: ci_low 0.941",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "ci_low",
+   "value": 0.941,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_ex_ci_high",
+   "claim": "triples excluded slides only, available pairs: ci_high 0.975",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "ci_high",
+   "value": 0.975,
+   "tol": 0.0005
+  },
+  {
+   "id": "EV_triples_ex_n_model_pairs",
+   "claim": "triples excluded slides only, available pairs: n_model_pairs 280",
+   "file": "results/analysis/complete_case_v1/dispersion_views.csv",
+   "where": {
+    "task": "triples",
+    "view": "excluded slides only, available pairs"
+   },
+   "col": "n_model_pairs",
+   "value": 280,
+   "tol": 0
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_B1_matched_medium_IVL_concepts_jd",
+   "claim": "B1_matched_medium IVL concepts JD 0.278",
+   "col": "mean_jaccard_distance",
+   "value": 0.278,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_B1_matched_medium_IVL_concepts_n",
+   "claim": "B1_matched_medium IVL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_B1_matched_medium_IVL_triples_jd",
+   "claim": "B1_matched_medium IVL triples JD 0.503",
+   "col": "mean_jaccard_distance",
+   "value": 0.503,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_B1_matched_medium_IVL_triples_n",
+   "claim": "B1_matched_medium IVL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_B1_matched_medium_LL_concepts_jd",
+   "claim": "B1_matched_medium LL concepts JD 0.385",
+   "col": "mean_jaccard_distance",
+   "value": 0.385,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_B1_matched_medium_LL_concepts_n",
+   "claim": "B1_matched_medium LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 52
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_B1_matched_medium_LL_triples_jd",
+   "claim": "B1_matched_medium LL triples JD 0.739",
+   "col": "mean_jaccard_distance",
+   "value": 0.739,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_B1_matched_medium_LL_triples_n",
+   "claim": "B1_matched_medium LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 60
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_IVL_concepts_jd",
+   "claim": "B2_low IVL concepts JD 0.317",
+   "col": "mean_jaccard_distance",
+   "value": 0.317,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_IVL_concepts_n",
+   "claim": "B2_low IVL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_B2_low_IVL_triples_jd",
+   "claim": "B2_low IVL triples JD 0.615",
+   "col": "mean_jaccard_distance",
+   "value": 0.615,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_B2_low_IVL_triples_n",
+   "claim": "B2_low IVL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_Q2_concepts_jd",
+   "claim": "B2_low Q2 concepts JD 0.267",
+   "col": "mean_jaccard_distance",
+   "value": 0.267,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_Q2_concepts_n",
+   "claim": "B2_low Q2 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 38
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_B2_low_Q2_triples_jd",
+   "claim": "B2_low Q2 triples JD 0.58",
+   "col": "mean_jaccard_distance",
+   "value": 0.58,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_B2_low_Q2_triples_n",
+   "claim": "B2_low Q2 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_Q3_concepts_jd",
+   "claim": "B2_low Q3 concepts JD 0.375",
+   "col": "mean_jaccard_distance",
+   "value": 0.375,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_Q3_concepts_n",
+   "claim": "B2_low Q3 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_B2_low_Q3_triples_jd",
+   "claim": "B2_low Q3 triples JD 0.603",
+   "col": "mean_jaccard_distance",
+   "value": 0.603,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_B2_low_Q3_triples_n",
+   "claim": "B2_low Q3 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_LL_concepts_jd",
+   "claim": "B2_low LL concepts JD 0.479",
+   "col": "mean_jaccard_distance",
+   "value": 0.479,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_B2_low_LL_concepts_n",
+   "claim": "B2_low LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 52
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_B2_low_LL_triples_jd",
+   "claim": "B2_low LL triples JD 0.746",
+   "col": "mean_jaccard_distance",
+   "value": 0.746,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "B2_low",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_B2_low_LL_triples_n",
+   "claim": "B2_low LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 59
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_IVL_concepts_jd",
+   "claim": "prompt_v1_1p IVL concepts JD 0.377",
+   "col": "mean_jaccard_distance",
+   "value": 0.377,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_IVL_concepts_n",
+   "claim": "prompt_v1_1p IVL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 35
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_IVL_triples_jd",
+   "claim": "prompt_v1_1p IVL triples JD 0.602",
+   "col": "mean_jaccard_distance",
+   "value": 0.602,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_IVL_triples_n",
+   "claim": "prompt_v1_1p IVL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 34
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_Q2_concepts_jd",
+   "claim": "prompt_v1_1p Q2 concepts JD 0.322",
+   "col": "mean_jaccard_distance",
+   "value": 0.322,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_Q2_concepts_n",
+   "claim": "prompt_v1_1p Q2 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 47
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_Q2_triples_jd",
+   "claim": "prompt_v1_1p Q2 triples JD 0.584",
+   "col": "mean_jaccard_distance",
+   "value": 0.584,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_Q2_triples_n",
+   "claim": "prompt_v1_1p Q2 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_Q3_concepts_jd",
+   "claim": "prompt_v1_1p Q3 concepts JD 0.386",
+   "col": "mean_jaccard_distance",
+   "value": 0.386,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_Q3_concepts_n",
+   "claim": "prompt_v1_1p Q3 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_Q3_triples_jd",
+   "claim": "prompt_v1_1p Q3 triples JD 0.641",
+   "col": "mean_jaccard_distance",
+   "value": 0.641,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_Q3_triples_n",
+   "claim": "prompt_v1_1p Q3 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_LL_concepts_jd",
+   "claim": "prompt_v1_1p LL concepts JD 0.477",
+   "col": "mean_jaccard_distance",
+   "value": 0.477,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_prompt_v1_1p_LL_concepts_n",
+   "claim": "prompt_v1_1p LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 45
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_LL_triples_jd",
+   "claim": "prompt_v1_1p LL triples JD 0.695",
+   "col": "mean_jaccard_distance",
+   "value": 0.695,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "prompt_v1_1p",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_prompt_v1_1p_LL_triples_n",
+   "claim": "prompt_v1_1p LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 61
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_replay_IVL_concepts_answer_bytes_equal",
+   "claim": "replay IVL concepts answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_replay_IVL_concepts_generated_ids_equal",
+   "claim": "replay IVL concepts generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "concepts"
+   },
+   "id": "S_replay_IVL_concepts_normalized_set_identical",
+   "claim": "replay IVL concepts normalized_set_identical 69",
+   "col": "normalized_set_identical",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_replay_IVL_triples_answer_bytes_equal",
+   "claim": "replay IVL triples answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_replay_IVL_triples_generated_ids_equal",
+   "claim": "replay IVL triples generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "OpenGVLab/InternVL3-14B",
+    "task": "triples"
+   },
+   "id": "S_replay_IVL_triples_normalized_set_identical",
+   "claim": "replay IVL triples normalized_set_identical 69",
+   "col": "normalized_set_identical",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q2_concepts_answer_bytes_equal",
+   "claim": "replay Q2 concepts answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q2_concepts_generated_ids_equal",
+   "claim": "replay Q2 concepts generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q2_concepts_normalized_set_identical",
+   "claim": "replay Q2 concepts normalized_set_identical 48",
+   "col": "normalized_set_identical",
+   "value": 48
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q2_triples_answer_bytes_equal",
+   "claim": "replay Q2 triples answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q2_triples_generated_ids_equal",
+   "claim": "replay Q2 triples generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q2_triples_normalized_set_identical",
+   "claim": "replay Q2 triples normalized_set_identical 69",
+   "col": "normalized_set_identical",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q3_concepts_answer_bytes_equal",
+   "claim": "replay Q3 concepts answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q3_concepts_generated_ids_equal",
+   "claim": "replay Q3 concepts generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_replay_Q3_concepts_normalized_set_identical",
+   "claim": "replay Q3 concepts normalized_set_identical 68",
+   "col": "normalized_set_identical",
+   "value": 68
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q3_triples_answer_bytes_equal",
+   "claim": "replay Q3 triples answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q3_triples_generated_ids_equal",
+   "claim": "replay Q3 triples generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_replay_Q3_triples_normalized_set_identical",
+   "claim": "replay Q3 triples normalized_set_identical 69",
+   "col": "normalized_set_identical",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_replay_LL_concepts_answer_bytes_equal",
+   "claim": "replay LL concepts answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_replay_LL_concepts_generated_ids_equal",
+   "claim": "replay LL concepts generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_replay_LL_concepts_normalized_set_identical",
+   "claim": "replay LL concepts normalized_set_identical 57",
+   "col": "normalized_set_identical",
+   "value": 57
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_replay_LL_triples_answer_bytes_equal",
+   "claim": "replay LL triples answer_bytes_equal 69",
+   "col": "answer_bytes_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_replay_LL_triples_generated_ids_equal",
+   "claim": "replay LL triples generated_ids_equal 69",
+   "col": "generated_ids_equal",
+   "value": 69
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "replay",
+    "subset": "core",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_replay_LL_triples_normalized_set_identical",
+   "claim": "replay LL triples normalized_set_identical 65",
+   "col": "normalized_set_identical",
+   "value": 65
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_Q2_concepts_jd",
+   "claim": "sample_T07_seed1 Q2 concepts JD 0.538",
+   "col": "mean_jaccard_distance",
+   "value": 0.538,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_Q2_concepts_n",
+   "claim": "sample_T07_seed1 Q2 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 16
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_Q2_triples_jd",
+   "claim": "sample_T07_seed1 Q2 triples JD 0.878",
+   "col": "mean_jaccard_distance",
+   "value": 0.878,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_Q2_triples_n",
+   "claim": "sample_T07_seed1 Q2 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_Q3_concepts_jd",
+   "claim": "sample_T07_seed1 Q3 concepts JD 0.178",
+   "col": "mean_jaccard_distance",
+   "value": 0.178,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_Q3_concepts_n",
+   "claim": "sample_T07_seed1 Q3 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_Q3_triples_jd",
+   "claim": "sample_T07_seed1 Q3 triples JD 0.568",
+   "col": "mean_jaccard_distance",
+   "value": 0.568,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_Q3_triples_n",
+   "claim": "sample_T07_seed1 Q3 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_LL_concepts_jd",
+   "claim": "sample_T07_seed1 LL concepts JD 0.493",
+   "col": "mean_jaccard_distance",
+   "value": 0.493,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed1_LL_concepts_n",
+   "claim": "sample_T07_seed1 LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 19
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_LL_triples_jd",
+   "claim": "sample_T07_seed1 LL triples JD 0.886",
+   "col": "mean_jaccard_distance",
+   "value": 0.886,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed1",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed1_LL_triples_n",
+   "claim": "sample_T07_seed1 LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 18
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_Q2_concepts_jd",
+   "claim": "sample_T07_seed2 Q2 concepts JD 0.491",
+   "col": "mean_jaccard_distance",
+   "value": 0.491,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_Q2_concepts_n",
+   "claim": "sample_T07_seed2 Q2 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 16
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_Q2_triples_jd",
+   "claim": "sample_T07_seed2 Q2 triples JD 0.901",
+   "col": "mean_jaccard_distance",
+   "value": 0.901,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_Q2_triples_n",
+   "claim": "sample_T07_seed2 Q2 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_Q3_concepts_jd",
+   "claim": "sample_T07_seed2 Q3 concepts JD 0.223",
+   "col": "mean_jaccard_distance",
+   "value": 0.223,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_Q3_concepts_n",
+   "claim": "sample_T07_seed2 Q3 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_Q3_triples_jd",
+   "claim": "sample_T07_seed2 Q3 triples JD 0.41",
+   "col": "mean_jaccard_distance",
+   "value": 0.41,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_Q3_triples_n",
+   "claim": "sample_T07_seed2 Q3 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 23
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_LL_concepts_jd",
+   "claim": "sample_T07_seed2 LL concepts JD 0.49",
+   "col": "mean_jaccard_distance",
+   "value": 0.49,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed2_LL_concepts_n",
+   "claim": "sample_T07_seed2 LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 20
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_LL_triples_jd",
+   "claim": "sample_T07_seed2 LL triples JD 0.935",
+   "col": "mean_jaccard_distance",
+   "value": 0.935,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed2",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed2_LL_triples_n",
+   "claim": "sample_T07_seed2 LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 21
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_Q2_concepts_jd",
+   "claim": "sample_T07_seed3 Q2 concepts JD 0.503",
+   "col": "mean_jaccard_distance",
+   "value": 0.503,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_Q2_concepts_n",
+   "claim": "sample_T07_seed3 Q2 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 14
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_Q2_triples_jd",
+   "claim": "sample_T07_seed3 Q2 triples JD 0.854",
+   "col": "mean_jaccard_distance",
+   "value": 0.854,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_Q2_triples_n",
+   "claim": "sample_T07_seed3 Q2 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 23
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_Q3_concepts_jd",
+   "claim": "sample_T07_seed3 Q3 concepts JD 0.191",
+   "col": "mean_jaccard_distance",
+   "value": 0.191,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_Q3_concepts_n",
+   "claim": "sample_T07_seed3 Q3 concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 22
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_Q3_triples_jd",
+   "claim": "sample_T07_seed3 Q3 triples JD 0.475",
+   "col": "mean_jaccard_distance",
+   "value": 0.475,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_Q3_triples_n",
+   "claim": "sample_T07_seed3 Q3 triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 23
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_LL_concepts_jd",
+   "claim": "sample_T07_seed3 LL concepts JD 0.492",
+   "col": "mean_jaccard_distance",
+   "value": 0.492,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "id": "S_sample_T07_seed3_LL_concepts_n",
+   "claim": "sample_T07_seed3 LL concepts n both eligible",
+   "col": "n_both_eligible",
+   "value": 19
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_LL_triples_jd",
+   "claim": "sample_T07_seed3 LL triples JD 0.865",
+   "col": "mean_jaccard_distance",
+   "value": 0.865,
+   "tol": 0.0005
+  },
+  {
+   "file": "results/sensitivity/v1/paired_vs_primary.csv",
+   "where": {
+    "condition": "sample_T07_seed3",
+    "subset": "sampling_subset",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "id": "S_sample_T07_seed3_LL_triples_n",
+   "claim": "sample_T07_seed3 LL triples n both eligible",
+   "col": "n_both_eligible",
+   "value": 21
+  },
+  {
+   "id": "SD_B1_matched_medium_concepts_condition",
+   "claim": "dispersion B1_matched_medium concepts condition 0.672",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "task": "concepts",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.672,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B1_matched_medium_concepts_primary",
+   "claim": "dispersion B1_matched_medium concepts primary 0.682",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "task": "concepts",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.682,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B1_matched_medium_triples_condition",
+   "claim": "dispersion B1_matched_medium triples condition 0.954",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "task": "triples",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.954,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B1_matched_medium_triples_primary",
+   "claim": "dispersion B1_matched_medium triples primary 0.956",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B1_matched_medium",
+    "task": "triples",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.956,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B2_low_concepts_condition",
+   "claim": "dispersion B2_low concepts condition 0.671",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B2_low",
+    "task": "concepts",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.671,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B2_low_concepts_primary",
+   "claim": "dispersion B2_low concepts primary 0.682",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B2_low",
+    "task": "concepts",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.682,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B2_low_triples_condition",
+   "claim": "dispersion B2_low triples condition 0.947",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B2_low",
+    "task": "triples",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.947,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_B2_low_triples_primary",
+   "claim": "dispersion B2_low triples primary 0.956",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "B2_low",
+    "task": "triples",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.956,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_replay_concepts_condition",
+   "claim": "dispersion replay concepts condition 0.682",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "replay",
+    "task": "concepts",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.682,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_replay_concepts_primary",
+   "claim": "dispersion replay concepts primary 0.682",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "replay",
+    "task": "concepts",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.682,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_replay_triples_condition",
+   "claim": "dispersion replay triples condition 0.956",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "replay",
+    "task": "triples",
+    "records": "condition"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.956,
+   "tol": 0.0005
+  },
+  {
+   "id": "SD_replay_triples_primary",
+   "claim": "dispersion replay triples primary 0.956",
+   "file": "results/sensitivity/v1/dispersion_by_condition.csv",
+   "where": {
+    "condition": "replay",
+    "task": "triples",
+    "records": "primary"
+   },
+   "col": "slide_macro_dispersion",
+   "value": 0.956,
+   "tol": 0.0005
+  },
+  {
+   "id": "SA_ok",
+   "claim": "sensitivity audit ok",
+   "file": "results/sensitivity/v1/sensitivity_audit.json",
+   "path": [
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "SA_records",
+   "claim": "2,277 sensitivity records audited",
+   "file": "results/sensitivity/v1/sensitivity_audit.json",
+   "path": [
+    "n_records"
+   ],
+   "value": 2277
+  },
+  {
+   "id": "SA_problems",
+   "claim": "0 problems",
+   "file": "results/sensitivity/v1/sensitivity_audit.json",
+   "path": [
+    "n_problems"
+   ],
+   "value": 0
+  },
+  {
+   "id": "SA_frozen",
+   "claim": "9,028 frozen files unchanged",
+   "file": "results/sensitivity/v1/sensitivity_audit.json",
+   "path": [
+    "frozen_primary",
+    "files_checked"
+   ],
+   "value": 9028
+  },
+  {
+   "id": "SA_frozen_ok",
+   "claim": "frozen primary ok",
+   "file": "results/sensitivity/v1/sensitivity_audit.json",
+   "path": [
+    "frozen_primary",
+    "ok"
+   ],
+   "value": true
+  },
+  {
+   "id": "M_B2_A6a_K0",
+   "claim": "signed log detects unauthorized re-key (A6a) at K0 with pinned key",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A6a_unauthorized_rekey_and_republish",
+    "K0_publisher_only"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B3_A6a_K0",
+   "claim": "signed Git detects unauthorized re-key (A6a) at K0 with verifier-held allowed signers",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B3_ssh_signed_git",
+    "A6a_unauthorized_rekey_and_republish",
+    "K0_publisher_only"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B4_A6a_K0",
+   "claim": "registry detects unauthorized re-key (A6a) at K0 with pinned registrar",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A6a_unauthorized_rekey_and_republish",
+    "K0_publisher_only"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B4_A6b_K1",
+   "claim": "registry detects A6b with receipts (K1)",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A6b_reset_and_republish_with_legitimate_key",
+    "K1_with_prior_checkpoint"
+   ],
+   "value": "DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B2_A6c_K0",
+   "claim": "signed log does not detect A6c (verifier accepted substituted key) at K0",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A6c_substituted_key_accepted_by_verifier",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_B4_A6c_K0",
+   "claim": "registry does not detect A6c (verifier accepted substituted registrar) at K0",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "matrix",
+    "B4_versioned_registry_private_local_chain",
+    "A6c_substituted_key_accepted_by_verifier",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "M_schema",
+   "claim": "detection matrix schema v2",
+   "file": "results/baselines/detection_matrix_local.json",
+   "path": [
+    "schema"
+   ],
+   "value": "detection-matrix-v2"
+  },
+  {
+   "id": "M_v1_B2_A6_K0_superseded",
+   "claim": "superseded v1 matrix: B2 A6 K0 NOT_DETECTED (verifier given new key)",
+   "file": "results/baselines/superseded/detection_matrix_local_v1_90d4976.json",
+   "path": [
+    "matrix",
+    "B2_signed_hash_chained_log",
+    "A6_operator_reset_and_republish",
+    "K0_publisher_only"
+   ],
+   "value": "NOT_DETECTED",
+   "prefix": true
+  },
+  {
+   "id": "MOD_complete",
+   "claim": "modality ablation complete (3,864 records)",
+   "file": "results/modality_ablation/v1/run_provenance.json",
+   "path": [
+    "complete"
+   ],
+   "value": true
+  },
+  {
+   "id": "MOD_records_combined",
+   "claim": "966 records per condition",
+   "file": "results/modality_ablation/v1/run_provenance.json",
+   "path": [
+    "records",
+    "M_combined"
+   ],
+   "value": 966
+  },
+  {
+   "id": "MOD_Q2_M_image_only_conc_dist",
+   "claim": "Q2 M_image_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.84,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_transcript_only_conc_dist",
+   "claim": "Q2 M_transcript_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.61,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_blank_image_conc_dist",
+   "claim": "Q2 M_blank_image vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.63,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_frame_concepts",
+   "claim": "Q2 frame shift concepts",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.24,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_frame_triples",
+   "claim": "Q2 frame shift triples",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.42,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_combined_concepts_density",
+   "claim": "Q2 M_combined concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_combined",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.8,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_combined_concepts_eligible",
+   "claim": "Q2 M_combined concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_combined",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 115,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_combined_triples_density",
+   "claim": "Q2 M_combined triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_combined",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 7.44,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_combined_triples_eligible",
+   "claim": "Q2 M_combined triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_combined",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_image_only_concepts_density",
+   "claim": "Q2 M_image_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 2.93,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_image_only_concepts_eligible",
+   "claim": "Q2 M_image_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 154,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_image_only_triples_density",
+   "claim": "Q2 M_image_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_image_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 4.31,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_image_only_triples_eligible",
+   "claim": "Q2 M_image_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_image_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_transcript_only_concepts_density",
+   "claim": "Q2 M_transcript_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 9.88,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_transcript_only_concepts_eligible",
+   "claim": "Q2 M_transcript_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 117,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_transcript_only_triples_density",
+   "claim": "Q2 M_transcript_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.38,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_transcript_only_triples_eligible",
+   "claim": "Q2 M_transcript_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_blank_image_concepts_density",
+   "claim": "Q2 M_blank_image concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 9.92,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_blank_image_concepts_eligible",
+   "claim": "Q2 M_blank_image concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 115,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q2_M_blank_image_triples_density",
+   "claim": "Q2 M_blank_image triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_blank_image",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.52,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q2_M_blank_image_triples_eligible",
+   "claim": "Q2 M_blank_image triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "condition": "M_blank_image",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_image_only_conc_dist",
+   "claim": "Q3 M_image_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.79,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_transcript_only_conc_dist",
+   "claim": "Q3 M_transcript_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.57,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_blank_image_conc_dist",
+   "claim": "Q3 M_blank_image vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.59,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_frame_concepts",
+   "claim": "Q3 frame shift concepts",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.27,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_frame_triples",
+   "claim": "Q3 frame shift triples",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.39,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_combined_concepts_density",
+   "claim": "Q3 M_combined concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_combined",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 12.71,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_combined_concepts_eligible",
+   "claim": "Q3 M_combined concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_combined",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 157,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_combined_triples_density",
+   "claim": "Q3 M_combined triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_combined",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 6.58,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_combined_triples_eligible",
+   "claim": "Q3 M_combined triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_combined",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_image_only_concepts_density",
+   "claim": "Q3 M_image_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.25,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_image_only_concepts_eligible",
+   "claim": "Q3 M_image_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_image_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_image_only_triples_density",
+   "claim": "Q3 M_image_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_image_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 4.18,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_image_only_triples_eligible",
+   "claim": "Q3 M_image_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_image_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_transcript_only_concepts_density",
+   "claim": "Q3 M_transcript_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 11.35,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_transcript_only_concepts_eligible",
+   "claim": "Q3 M_transcript_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_transcript_only_triples_density",
+   "claim": "Q3 M_transcript_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 6.47,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_transcript_only_triples_eligible",
+   "claim": "Q3 M_transcript_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_transcript_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 161,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_blank_image_concepts_density",
+   "claim": "Q3 M_blank_image concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 10.88,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_blank_image_concepts_eligible",
+   "claim": "Q3 M_blank_image concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_blank_image",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MOD_Q3_M_blank_image_triples_density",
+   "claim": "Q3 M_blank_image triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_blank_image",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 6.44,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_Q3_M_blank_image_triples_eligible",
+   "claim": "Q3 M_blank_image triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "condition": "M_blank_image",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 161,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_image_only_conc_dist",
+   "claim": "LV M_image_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.89,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_transcript_only_conc_dist",
+   "claim": "LV M_transcript_only vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.55,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_blank_image_conc_dist",
+   "claim": "LV M_blank_image vs combined concept Jaccard distance",
+   "file": "results/modality_ablation/v1/within_model.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.54,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_frame_concepts",
+   "claim": "LV frame shift concepts",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.2,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_frame_triples",
+   "claim": "LV frame shift triples",
+   "file": "results/modality_ablation/v1/frame_check.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples"
+   },
+   "col": "mean_jaccard_distance",
+   "value": 0.33,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_combined_concepts_density",
+   "claim": "LV M_combined concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_combined",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 9.06,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_combined_concepts_eligible",
+   "claim": "LV M_combined concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_combined",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 144,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_combined_triples_density",
+   "claim": "LV M_combined triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_combined",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 7.64,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_combined_triples_eligible",
+   "claim": "LV M_combined triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_combined",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 152,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_image_only_concepts_density",
+   "claim": "LV M_image_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_image_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 5.94,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_image_only_concepts_eligible",
+   "claim": "LV M_image_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_image_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 132,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_image_only_triples_density",
+   "claim": "LV M_image_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_image_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 2.89,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_image_only_triples_eligible",
+   "claim": "LV M_image_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_image_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 145,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_transcript_only_concepts_density",
+   "claim": "LV M_transcript_only concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_transcript_only",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.21,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_transcript_only_concepts_eligible",
+   "claim": "LV M_transcript_only concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_transcript_only",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 147,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_transcript_only_triples_density",
+   "claim": "LV M_transcript_only triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_transcript_only",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 7.49,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_transcript_only_triples_eligible",
+   "claim": "LV M_transcript_only triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_transcript_only",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 152,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_blank_image_concepts_density",
+   "claim": "LV M_blank_image concepts density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_blank_image",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 9.39,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_blank_image_concepts_eligible",
+   "claim": "LV M_blank_image concepts eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_blank_image",
+    "task": "concepts"
+   },
+   "col": "eligible",
+   "value": 143,
+   "tol": 0
+  },
+  {
+   "id": "MOD_LV_M_blank_image_triples_density",
+   "claim": "LV M_blank_image triples density",
+   "file": "results/modality_ablation/v1/density.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_blank_image",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "mean_items",
+   "value": 8.7,
+   "tol": 0.005
+  },
+  {
+   "id": "MOD_LV_M_blank_image_triples_eligible",
+   "claim": "LV M_blank_image triples eligible",
+   "file": "results/modality_ablation/v1/failures.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "condition": "M_blank_image",
+    "task": "triples"
+   },
+   "col": "eligible",
+   "value": 146,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_concepts_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank concepts direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.24,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q2_concepts_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank concepts direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.37,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q2_concepts_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank concepts matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": 0.003,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_Q2_concepts_n_both_eligible",
+   "claim": "post-hoc concepts n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 99,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_concepts_n_eligible_transcript_only",
+   "claim": "post-hoc concepts n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 117,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_concepts_n_eligible_blank_image",
+   "claim": "post-hoc concepts n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 115,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_triples_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank triples direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.48,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q2_triples_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank triples direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.31,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q2_triples_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank triples matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": 0.002,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_Q2_triples_n_both_eligible",
+   "claim": "post-hoc triples n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 157,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_triples_n_eligible_transcript_only",
+   "claim": "post-hoc triples n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q2_triples_n_eligible_blank_image",
+   "claim": "post-hoc triples n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 159,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_concepts_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank concepts direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.29,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q3_concepts_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank concepts direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.21,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q3_concepts_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank concepts matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": -0.014,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_Q3_concepts_n_both_eligible",
+   "claim": "post-hoc concepts n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_concepts_n_eligible_transcript_only",
+   "claim": "post-hoc concepts n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_concepts_n_eligible_blank_image",
+   "claim": "post-hoc concepts n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 160,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_triples_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank triples direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.56,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q3_triples_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank triples direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.16,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_Q3_triples_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank triples matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": 0.008,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_Q3_triples_n_both_eligible",
+   "claim": "post-hoc triples n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 161,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_triples_n_eligible_transcript_only",
+   "claim": "post-hoc triples n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 161,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_Q3_triples_n_eligible_blank_image",
+   "claim": "post-hoc triples n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 161,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_concepts_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank concepts direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.34,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_LV_concepts_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank concepts direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.21,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_LV_concepts_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank concepts matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": 0.003,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_LV_concepts_n_both_eligible",
+   "claim": "post-hoc concepts n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 134,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_concepts_n_eligible_transcript_only",
+   "claim": "post-hoc concepts n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 147,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_concepts_n_eligible_blank_image",
+   "claim": "post-hoc concepts n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "concepts",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 143,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_triples_direct_mean_jaccard_distance",
+   "claim": "post-hoc transcript-only vs blank triples direct_mean_jaccard_distance",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_mean_jaccard_distance",
+   "value": 0.81,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_LV_triples_direct_share_identical_sets",
+   "claim": "post-hoc transcript-only vs blank triples direct_share_identical_sets",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "direct_share_identical_sets",
+   "value": 0.04,
+   "tol": 0.005
+  },
+  {
+   "id": "MODPH_LV_triples_matched_diff_tc_minus_bc",
+   "claim": "post-hoc transcript-only vs blank triples matched_diff_tc_minus_bc",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "matched_diff_tc_minus_bc",
+   "value": -0.006,
+   "tol": 0.0005
+  },
+  {
+   "id": "MODPH_LV_triples_n_both_eligible",
+   "claim": "post-hoc triples n_both_eligible",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_both_eligible",
+   "value": 139,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_triples_n_eligible_transcript_only",
+   "claim": "post-hoc triples n_eligible_transcript_only",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_transcript_only",
+   "value": 152,
+   "tol": 0
+  },
+  {
+   "id": "MODPH_LV_triples_n_eligible_blank_image",
+   "claim": "post-hoc triples n_eligible_blank_image",
+   "file": "results/modality_ablation/v1_posthoc/transcript_vs_blank.csv",
+   "where": {
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "task": "triples",
+    "content_type": "all"
+   },
+   "col": "n_eligible_blank_image",
+   "value": 146,
+   "tol": 0
+  }
+ ]
+}

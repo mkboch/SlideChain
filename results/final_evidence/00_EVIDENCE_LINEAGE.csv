@@ -1,0 +1,10 @@
+output,inputs,script,compared_with,status
+generation/*,"frozen analysis_input_manifest + 8,936 generation records",scripts/s01_generation.py,results/production/freeze_v1/failure_audit.csv; publication_v1/outcomes_by_model_task.csv,RAW-RECOMPUTED
+semantic/*,item sets re-parsed by s01,scripts/s02_semantic.py,results/analysis/publication_v1/*,RAW-RECOMPUTED
+matching/*,item sets + preserved embedding cache (spot-checked by fresh encodings),"scripts/s03_matching.py, s03b_embedding_probes.py","matching_sensitivity_v1, embedding_sensitivity_v1",RAW-RECOMPUTED
+modality/*,"3,864 modality generation records",scripts/s04_modality.py,results/modality_ablation/v1*,RAW-RECOMPUTED (grid: AGGREGATE-VERIFIED)
+ai_evaluation/*,"output1-4.csv (protected, hash-verified)",scripts/s05_ai_evaluation.py,results/human_eval/four_rater_pilot_v1/agreement.json; supplied_analysis,RAW-RECOMPUTED
+provenance/*,"history manifest + 9,102 canonical records + fresh in-process replay","scripts/s06a_gas_ledger_trial.mjs, s06_provenance.py",history_registration_report.json; matched trials,RAW-RECOMPUTED (verifier: AGGREGATE-VERIFIED; tests: PIPELINE-REPRODUCED 2026-11-13)
+security/*,harness result matrices (5 preserved runs),scripts/s07_security.py,rerun_comparison.json,PIPELINE-REPRODUCED
+performance/*,10 raw trial JSON files + replay receipts,scripts/s08_performance_gas.py,trials.csv; summary.json,RAW-RECOMPUTED
+figure_inventory/*,repository records (original assets unavailable),scripts/s09_figure_inventory.py,-,SOURCE-REPORTED (figure types)

@@ -1,0 +1,18 @@
+{
+ "generated_utc": "2026-11-01T03:28:52Z",
+ "config_sha256": "01031d070a701b19d2f9c875237d69fb64329159c12b5de54ddd1a3332665531",
+ "node": "v22.10.0",
+ "tlog_bin_sha256": {
+  "sctlog": "1ad24e71aebcc26a1091fabf9ec8f5adfd981ec70ae062ddf8532b6e90446d03",
+  "litewitness": "c9c56d12882452ea10264f2c3547caaf47c8a38c9feeb0e5ee96a5134a754719",
+  "witnessctl": "48f4548118340e0f8cf92f8727ab7246813f1bc55738c133db30c5f0fb0326f8"
+ },
+ "cpu": "AMD EPYC 7282 16-Core Processor",
+ "logical_cpus": 64,
+ "scripts_sha256": {
+  "chain/bench/registry_trial.js": "9640b4f2348ad6f9ef9b00cfbdb1d3aa01c60212c25c1e25868206ca054b2117",
+  "chain/bench/tlog_perf.js": "175c4ae2766c42d4405b4651d4bd09371cb17850e329b25a1a8df859e143c207",
+  "chain/lib/verifier.js": "6c6fb8795fdc1d77f307be2335ec77e578ac05a11cc8d1cd691eeacbf116160f",
+  "scripts/run_matched_perf_trials.py": "93dd87d358e48efdc6bdece8a726ccf78898c3e75f2649a810cd1ce60af72ed7"
+ }
+}

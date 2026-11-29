@@ -1,0 +1,99 @@
+{
+ "kind": "LOCAL_WALL_CLOCK",
+ "host": "axis1",
+ "cpu": "AMD EPYC 7282 16-Core Processor",
+ "node": "v22.10.0",
+ "n_records": 1117,
+ "record_bytes_total": 263433,
+ "git": "git version 2.43.0",
+ "generated_utc": "2026-10-29T11:22:25.495Z",
+ "summary": {
+  "B1_unsigned_hash_manifest": {
+   "trials": 3,
+   "publish_ms_mean": 22.154564333341835,
+   "verify_all_ms_mean": 124.0445486666752,
+   "metadata_bytes": 88713
+  },
+  "B2_signed_hash_chained_log": {
+   "trials": 3,
+   "publish_ms_mean": 84.84939399999939,
+   "verify_all_ms_mean": 166.81089266665984,
+   "metadata_bytes": 338928
+  },
+  "B3_ssh_signed_git": {
+   "trials": 3,
+   "publish_ms_mean": 50118.183883666665,
+   "verify_all_ms_mean": 35777.98200966667,
+   "metadata_bytes": 28651520
+  }
+ },
+ "runs": [
+  {
+   "backend": "B1_unsigned_hash_manifest",
+   "trial": 1,
+   "publish_ms": 28.138694999999984,
+   "verify_all_ms": 129.298267,
+   "metadata_bytes": 88713
+  },
+  {
+   "backend": "B2_signed_hash_chained_log",
+   "trial": 1,
+   "publish_ms": 89.50343999999996,
+   "verify_all_ms": 166.84498500000007,
+   "metadata_bytes": 338928
+  },
+  {
+   "backend": "B3_ssh_signed_git",
+   "trial": 1,
+   "publish_ms": 48852.233737999995,
+   "verify_all_ms": 35897.592073,
+   "metadata_bytes": 28651520,
+   "metadata_note": "du -sk of .git (includes record blobs)"
+  },
+  {
+   "backend": "B1_unsigned_hash_manifest",
+   "trial": 2,
+   "publish_ms": 18.149405000003753,
+   "verify_all_ms": 122.71386099999654,
+   "metadata_bytes": 88713
+  },
+  {
+   "backend": "B2_signed_hash_chained_log",
+   "trial": 2,
+   "publish_ms": 81.73803199999384,
+   "verify_all_ms": 165.3052369999932,
+   "metadata_bytes": 338928
+  },
+  {
+   "backend": "B3_ssh_signed_git",
+   "trial": 2,
+   "publish_ms": 49862.53534399999,
+   "verify_all_ms": 36028.164869,
+   "metadata_bytes": 28651520,
+   "metadata_note": "du -sk of .git (includes record blobs)"
+  },
+  {
+   "backend": "B1_unsigned_hash_manifest",
+   "trial": 3,
+   "publish_ms": 20.175593000021763,
+   "verify_all_ms": 120.12151800002903,
+   "metadata_bytes": 88713
+  },
+  {
+   "backend": "B2_signed_hash_chained_log",
+   "trial": 3,
+   "publish_ms": 83.30671000000439,
+   "verify_all_ms": 168.28245599998627,
+   "metadata_bytes": 338928
+  },
+  {
+   "backend": "B3_ssh_signed_git",
+   "trial": 3,
+   "publish_ms": 51639.782569,
+   "verify_all_ms": 35408.189087000006,
+   "metadata_bytes": 28659712,
+   "metadata_note": "du -sk of .git (includes record blobs)"
+  }
+ ],
+ "note": "Synthetic records. Excludes key management, hosting and checkpoint distribution costs; B4 measured separately (bench/)."
+}

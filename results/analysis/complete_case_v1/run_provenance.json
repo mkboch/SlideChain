@@ -1,0 +1,15 @@
+{
+ "script_sha256": "3283c8419f78b2d4deb4df2889f6860bedd49ce3562169af6ddc924799b16662",
+ "analysis_dir": "results/analysis/publication_v1",
+ "inputs_sha256": {
+  "slide_agreement.csv": "d336373ea681fb48b8f057bdca13cfe0eac0893609688c95931743bd17044ee8",
+  "inventory.csv": "50cd6b9a8b452dd2f98aa67ec4e9fe8071d5b244f1e41cdcad3b08ebe89d6895"
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261028,
+  "unit": "lecture"
+ },
+ "generated_utc": "2026-10-30T18:41:45Z",
+ "note": "descriptive selection analysis; frozen metrics unchanged"
+}

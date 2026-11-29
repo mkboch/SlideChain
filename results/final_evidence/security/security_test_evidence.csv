@@ -1,0 +1,59 @@
+backend,attack,harness,result_files,identical_across_runs
+B1_unsigned_hash_manifest,A1_edit_record,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A2_serve_old_version_as_latest,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A3_forge_index_entry,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A4_drop_latest_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A5_insider_rewrite_with_valid_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A5b_insider_appends_malicious_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A6a_unauthorized_rekey_and_republish,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A6b_reset_and_republish_with_legitimate_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A6c_substituted_key_accepted_by_verifier,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A7_incorrect_record_at_publication,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B1_unsigned_hash_manifest,A8_delete_offchain_content,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A1_edit_record,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A2_serve_old_version_as_latest,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A3_forge_index_entry,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A4_drop_latest_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A5_insider_rewrite_with_valid_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A5b_insider_appends_malicious_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A6a_unauthorized_rekey_and_republish,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A6b_reset_and_republish_with_legitimate_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A6c_substituted_key_accepted_by_verifier,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A7_incorrect_record_at_publication,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B2_signed_hash_chained_log,A8_delete_offchain_content,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A1_edit_record,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A2_serve_old_version_as_latest,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A3_forge_index_entry,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A4_drop_latest_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A5_insider_rewrite_with_valid_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A5b_insider_appends_malicious_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A6a_unauthorized_rekey_and_republish,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A6b_reset_and_republish_with_legitimate_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A6c_substituted_key_accepted_by_verifier,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A7_incorrect_record_at_publication,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B3_ssh_signed_git,A8_delete_offchain_content,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A1_edit_record,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A2_serve_old_version_as_latest,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A3_forge_index_entry,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A4_drop_latest_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A5_insider_rewrite_with_valid_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A5b_insider_appends_malicious_version,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A6a_unauthorized_rekey_and_republish,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A6b_reset_and_republish_with_legitimate_key,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A6c_substituted_key_accepted_by_verifier,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A7_incorrect_record_at_publication,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B4_versioned_registry_private_local_chain,A8_delete_offchain_content,chain/test/baselines.test.js,B1-B4 original (2026-10-31); B1-B4 rerun 2026-11-01; B1-B4 audit rerun 2026-11-13,True
+B5_witnessed_transparency_log,A1_edit_record,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A2_serve_old_version_as_latest,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A3_forge_index_entry,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A4_drop_latest_version,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A5_insider_rewrite_with_valid_key,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A5b_insider_appends_malicious_version,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A6a_unauthorized_rekey_and_republish,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A6b_reset_and_republish_with_legitimate_key,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A6c_substituted_key_accepted_by_verifier,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A7_incorrect_record_at_publication,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5_witnessed_transparency_log,A8_delete_offchain_content,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5s_transparency_log_files_in_attacker_storage,A2_serve_old_version_as_latest,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5s_transparency_log_files_in_attacker_storage,A3_forge_index_entry,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True
+B5s_transparency_log_files_in_attacker_storage,A4_drop_latest_version,chain/bench/tlog_matrix.js + tlog/bin/sctlog,B5 original (2026-11-01); B5 rerun 2026-11-01,True

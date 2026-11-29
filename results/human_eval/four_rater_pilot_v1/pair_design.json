@@ -1,0 +1,54 @@
+{
+ "generated_utc": "2026-11-01T13:09:42Z",
+ "config": "configs/human_eval_four_rater_pilot_v1.json",
+ "seed": 20261102,
+ "cap_proposed_per_slide_task": 10,
+ "controls_per_slide_task": 2,
+ "tau": 0.85,
+ "dice": 0.8,
+ "n_pairs": 647,
+ "n_slides": 48,
+ "strata": {
+  "concepts|proposed": {
+   "N_universe": 133,
+   "n_selected": 120
+  },
+  "concepts|control": {
+   "N_universe": 12404,
+   "n_selected": 96
+  },
+  "triples|proposed": {
+   "N_universe": 498,
+   "n_selected": 335
+  },
+  "triples|control": {
+   "N_universe": 11788,
+   "n_selected": 96
+  }
+ },
+ "selected_pairs_by_proposer": {
+  "concepts|E": 99,
+  "concepts|M1": 16,
+  "concepts|M2": 68,
+  "triples|M1": 6,
+  "triples|M2": 15,
+  "triples|T_emb_full": 311,
+  "triples|T_emb_so": 166,
+  "triples|T_pred_strict": 29
+ },
+ "inputs_sha256": {
+  "concept_items.csv": "63a328afa4160621463de470158755b6ca8f06c156e9e68a36da98431a6af6b3",
+  "triple_items.csv": "47df33e399ea7b83af3e080a3ad1d724a7b4160d6161c82ba436cbe1810c3f88",
+  "pilot_manifest": "94040dac888325dae7f8311c4c32f146fef58cfd0db84f9c149c5647a1300b95"
+ },
+ "outputs_sha256": {
+  "pair_manifest.csv": "e8e5b23d759e3ccf4bbdb234aa6453914555c14ebb222cabb6a6888caa6af566",
+  "sealed_pair_source_key": "f3106da217eb2777179be04bc9880a1dec7835319712448a897bf393d84a9e22"
+ },
+ "embedding_model": {
+  "id": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+ },
+ "sentence_transformers": "3.0.1",
+ "statement": "Candidate pairs for expert judgement only. A proposed pair is not an equivalence; no label exists."
+}

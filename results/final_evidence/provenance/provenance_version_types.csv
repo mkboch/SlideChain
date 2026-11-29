@@ -1,0 +1,17 @@
+kind,version_index,n_versions,definition,model
+Correction,2,4358,metadata correction adding the checked code-file digest; tasks/items byte-identical to the parent; NOT a new inference,
+Initial,1,4468,frozen-derived canonical record of the primary generation (v1),
+Revision,2,6,real alternative generation under the pre-registered B2_low image budget (69 core slides x 4 models),
+Revision,3,270,real alternative generation under the pre-registered B2_low image budget (69 core slides x 4 models),
+Correction,all,1117,,OpenGVLab/InternVL3-14B
+Initial,all,1117,,OpenGVLab/InternVL3-14B
+Revision,all,69,,OpenGVLab/InternVL3-14B
+Correction,all,1117,,Qwen/Qwen2-VL-7B-Instruct
+Initial,all,1117,,Qwen/Qwen2-VL-7B-Instruct
+Revision,all,69,,Qwen/Qwen2-VL-7B-Instruct
+Correction,all,1062,,Qwen/Qwen3-VL-4B-Instruct
+Initial,all,1117,,Qwen/Qwen3-VL-4B-Instruct
+Revision,all,69,,Qwen/Qwen3-VL-4B-Instruct
+Correction,all,1062,,llava-hf/llava-onevision-qwen2-7b-ov-hf
+Initial,all,1117,,llava-hf/llava-onevision-qwen2-7b-ov-hf
+Revision,all,69,,llava-hf/llava-onevision-qwen2-7b-ov-hf

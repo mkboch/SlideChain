@@ -1,0 +1,22 @@
+column,definition
+model,HF model id
+lecture,lecture number
+slide,slide number
+task,concepts|triples
+attempt_number,attempt of the final record (1 = first attempt)
+generation_status,completed_eos|hit_token_limit|generation_error
+error_class,exception class for harness errors
+parse_status,parser-v2.1 answer status (spec §2b)
+eligible,True if parse_status in ok_nonempty/ok_empty
+json_valid,parser layer
+schema_valid,parser layer
+n_items_raw,items parsed
+n_items_schema_valid,schema-valid items
+n_items_permitted,allowed category/predicate
+n_items_grounded,transcript-grounded (lexical)
+n_duplicate_items,within-output duplicates
+exceeds_item_cap,more items than the prompt cap
+generated_token_count,answer tokens incl. EOS
+run,run directory
+parser_version,parser version recorded in the record
+output_sha256,SHA-256 of the record file

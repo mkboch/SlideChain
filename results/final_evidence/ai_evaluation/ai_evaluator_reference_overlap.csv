@@ -1,0 +1,11 @@
+pair,matched_exact_strings,n_x,n_y,dice_overlap,previous_repo,note
+P01-P02,201,444,452,0.4486607143,0.4486607143,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P01-P03,187,444,421,0.4323699422,0.4323699422,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P01-P04,207,444,484,0.4461206897,0.4461206897,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P02-P03,190,452,421,0.4352806415,0.4352806415,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P02-P04,214,452,484,0.4572649573,0.4572649573,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P03-P04,207,421,484,0.4574585635,0.4574585635,exact norm-v1 string overlap between two AI outputs' reference lists; a lower bound on inventory agreement; NOT a recall/F1 against truth
+P01 (inventory size),,444,207,,,n_x = unique normalised reference concepts; n_y = reference relations with a subject
+P02 (inventory size),,452,186,,,n_x = unique normalised reference concepts; n_y = reference relations with a subject
+P03 (inventory size),,421,183,,,n_x = unique normalised reference concepts; n_y = reference relations with a subject
+P04 (inventory size),,484,211,,,n_x = unique normalised reference concepts; n_y = reference relations with a subject
