@@ -1,0 +1,174 @@
+{
+ "alt_traces": 546,
+ "alt_trace_success": 546,
+ "alt_by_pair": {
+  "Initial->Correction|success=True|semantic=False": 270,
+  "Initial->Revision|success=True|semantic=True": 260,
+  "Initial->Revision|success=True|semantic=False": 16
+ },
+ "alt_js_python_agree": 546,
+ "alt_summary": {
+  "label": "alternative_generation",
+  "verifier": "verifier-2.2.0",
+  "chain": "fresh in-process Hardhat EDR (isolated test registry)",
+  "generated_utc": "2026-11-30T02:16:40.921Z",
+  "subjects": 276,
+  "versions": 822,
+  "checkpoints": {
+   "1": 7,
+   "2": 13,
+   "3": 19
+  },
+  "traces": 546,
+  "trace_success": 546,
+  "per_check": {
+   "T1_semantic_change_recovered": 260,
+   "T3_parent_chain_ok": 546,
+   "T3_direct_parent_ok": 546,
+   "T4_head_at_checkpoint_ok": 546,
+   "T5_served_as_v1_detected": 546,
+   "T5_verify_rejects": 546,
+   "T5_stale_head_claim_detected": 546,
+   "T6_offchain_available_and_consistent": 546
+  },
+  "onchain_fields_changed": {
+   "codeDigest": 546
+  },
+  "verifier_honest": {
+   "ok": true,
+   "complete": true,
+   "versionsChecked": 822,
+   "findings": 0
+  },
+  "verifier_record_withheld": {
+   "ok": false,
+   "complete": true,
+   "finding_types": "content_missing"
+  },
+  "verifier_record_substituted": {
+   "ok": false,
+   "complete": true,
+   "finding_types": "record_hash_mismatch;metadata_contradiction"
+  },
+  "totalVersions": 822
+ },
+ "modality_traces": 2898,
+ "modality_js_python_agree": 2898,
+ "modality_summary_all": [
+  {
+   "variant": "current",
+   "comparison": "M_combined -> M_image_only",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 483,
+   "inputsDigest_changed": 0,
+   "promptDigest_changed": 483,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 481,
+   "concepts_n_both_eligible": 386,
+   "concepts_mean_exact_distance": 0.8375813742433813,
+   "triples_n_both_eligible": 454,
+   "triples_mean_exact_distance": 0.9442194853101176
+  },
+  {
+   "variant": "current",
+   "comparison": "M_combined -> M_transcript_only",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 483,
+   "inputsDigest_changed": 0,
+   "promptDigest_changed": 483,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 482,
+   "concepts_n_both_eligible": 379,
+   "concepts_mean_exact_distance": 0.573058083560643,
+   "triples_n_both_eligible": 462,
+   "triples_mean_exact_distance": 0.8831766428498063
+  },
+  {
+   "variant": "current",
+   "comparison": "M_combined -> M_blank_image",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 322,
+   "inputsDigest_changed": 0,
+   "promptDigest_changed": 0,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 483,
+   "concepts_n_both_eligible": 380,
+   "concepts_mean_exact_distance": 0.5790662770269787,
+   "triples_n_both_eligible": 455,
+   "triples_mean_exact_distance": 0.878849189855722
+  },
+  {
+   "variant": "extended",
+   "comparison": "M_combined -> M_image_only",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 483,
+   "inputsDigest_changed": 483,
+   "promptDigest_changed": 483,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 481,
+   "concepts_n_both_eligible": 386,
+   "concepts_mean_exact_distance": 0.8375813742433813,
+   "triples_n_both_eligible": 454,
+   "triples_mean_exact_distance": 0.9442194853101176
+  },
+  {
+   "variant": "extended",
+   "comparison": "M_combined -> M_transcript_only",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 483,
+   "inputsDigest_changed": 483,
+   "promptDigest_changed": 483,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 482,
+   "concepts_n_both_eligible": 379,
+   "concepts_mean_exact_distance": 0.573058083560643,
+   "triples_n_both_eligible": 462,
+   "triples_mean_exact_distance": 0.8831766428498063
+  },
+  {
+   "variant": "extended",
+   "comparison": "M_combined -> M_blank_image",
+   "model": "ALL",
+   "n_pairs": 483,
+   "trace_success": 483,
+   "condition_change_visible_onchain": 483,
+   "inputsDigest_changed": 483,
+   "promptDigest_changed": 0,
+   "codeDigest_changed": 322,
+   "condition_declared_in_committed_record": 483,
+   "semantic_output_changed": 483,
+   "concepts_n_both_eligible": 380,
+   "concepts_mean_exact_distance": 0.5790662770269787,
+   "triples_n_both_eligible": 455,
+   "triples_mean_exact_distance": 0.878849189855722
+  }
+ ],
+ "example_subject": {
+  "lecture": "3",
+  "slide": "38",
+  "model_short": "InternVL3-14B",
+  "concepts_jaccard_distance": "0.3571428571",
+  "triples_jaccard_distance": "0.0"
+ },
+ "invisible_onchain_by_model_current": {
+  "ALL": 161,
+  "LLaVA-OV-7B": 161,
+  "Qwen2-VL-7B": 0,
+  "Qwen3-VL-4B": 0
+ }
+}

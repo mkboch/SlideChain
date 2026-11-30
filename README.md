@@ -1,12 +1,17 @@
-# SlideChain: Verifiable Semantic Provenance for Multimodal Lecture Artifacts
+# SlideChain: Auditable Semantic Change in Multimodal Lecture Artifacts
 
-SlideChain is the research implementation behind the IEEE Transactions on Multimedia submission of the same title (under review).
+SlideChain is the research implementation behind the IEEE Transactions on Multimedia paper of the same title.
 
 **What it does:**
 - Extracts structured semantics from lecture slides with vision–language models (VLMs): concepts, and subject–predicate–object triples.
-- Binds each extraction, together with its generation context, to cryptographic commitments.
-- Registers those commitments as **parent-linked versions** in an Ethereum Virtual Machine (EVM) provenance registry.
-- Verifies complete version histories with an independent verifier.
+- Binds each extraction, together with its generation context, to a canonical record and cryptographic commitments.
+- Registers those commitments as **parent-linked versions** of a subject.
+- Verifies complete version histories, and traces which statements and which committed context changed between versions (Section VI).
+
+**Backend-neutral record and verifier.** The record format (canonical-json-v1), the four context commitments, the subject key and the version key are defined independently of the ledger, and so are the history checks (parent links, heads, record hashes, content availability, subject inventory). The evaluated backends commit to byte-identical registrations:
+- an Ethereum Virtual Machine (EVM) registry, the backend evaluated in full (`chain/`);
+- a Tessera transparency log (`tlog/`);
+- three non-ledger baselines (hash manifest, signed hash-chained log, signed Git).
 
 **Scope:**
 - The study covers one medical-imaging course (23 lectures, 1,117 slides).
@@ -23,7 +28,7 @@ SlideChain records each output as one **version** of a **subject**, one subject 
 - **Commitments:** the version commits to the record and to its inputs, model, prompt/configuration and code.
 - **Parent link:** the version is linked to the previous head of the subject.
 - **Contract rules:** the contract rejects stale or forked parents, accepts only allowlisted registrars, and offers no way to rewrite a version in place.
-- **Verifier:** an independent verifier checks the complete history against contract storage and the event logs. It also checks the off-chain records and, optionally, a verifier-held inventory and trusted-registrar list.
+- **Verifier:** the verifier checks the complete history against the backend's own state (for the EVM registry: contract storage and the event logs). It also checks the off-chain records and, optionally, a verifier-held inventory and trusted-registrar list.
 
 **Limits:**
 - A matching hash proves that the bytes are the registered bytes. **It does not prove that the semantic content is correct.**
@@ -31,6 +36,8 @@ SlideChain records each output as one **version** of a **subject**, one subject 
 - The measured disagreement between models is a lexical statistic, not a correctness rate.
 
 ## Architecture
+
+The diagram shows the EVM backend; the transparency-log backend logs the same Registration and version key.
 
 ```
  slide image + transcript ──► VLM (4 models, frozen protocol) ──► answer ──► parser-v2.1 ──► structured JSON
@@ -56,7 +63,7 @@ SlideChain records each output as one **version** of a **subject**, one subject 
 |---|---|
 | Versioned, parent-linked EVM registry. Kinds: Initial / Revision / Correction (plus Retraction / Migrated) | `chain/contracts/VersionedProvenanceRegistry.sol` |
 | Canonical serialisation, subject and version keys (JavaScript); the same canonical bytes in Python | `chain/lib/canonical.js`, `src/slidechain_rev/provenance_record.py` |
-| Independent full-history verifier | `chain/lib/verifier.js` |
+| Full-history verifier: EVM backend; transparency-log backend | `chain/lib/verifier.js`; `tlog/cmd/sctlog` |
 | Five provenance backends and the attack harness. B1 unsigned hash manifest, B2 signed hash-chained log, B3 SSH-signed Git, B4 versioned private EVM registry, B5 Tessera transparency log with a local witness | `chain/baselines/backends.js`, `chain/test/baselines.test.js`, `tlog/`, `chain/bench/tlog_matrix.js` |
 | VLM inference harness, frozen protocol, strict parser and failure taxonomy | `scripts/run_inference.py`, `scripts/run_production.py`, `src/slidechain_rev/parser_v2.py`, `configs/production_v2.json` |
 | Semantic metrics: pairwise Jaccard distance, union-relative omission, lecture-cluster bootstrap | `src/slidechain_rev/metrics.py`, `scripts/analyze_corpus.py`, `docs/04_metrics_spec.md` |
@@ -65,24 +72,25 @@ SlideChain records each output as one **version** of a **subject**, one subject 
 | AI-generated assessment tooling and agreement analysis | `scripts/build_human_eval_*.py`, `scripts/validate_human_eval_returns.py`, `scripts/human_eval_four_rater.py`, `src/slidechain_rev/human_eval.py` |
 | Matched B4/B5 performance trials and gas analysis | `chain/bench/registry_trial.js`, `chain/bench/tlog_perf.js`, `scripts/run_matched_perf_trials.py`, `scripts/check_matched_perf.py` |
 | Independent re-implementation of every reported number, with its validation suite | `analysis/independent_recalculation/` → `results/final_evidence/` |
+| Section VI: semantic-change trace harness, retrospective modality registrations, condition-aware effective-input record-builder variant, multi-writer concurrent-append test | `chain/section6/version_trace.js`, `scripts/section6/`, `src/slidechain_rev/effective_input.py`, `chain/test/multiwriter.test.js` → `results/section6/` |
 
 ## Repository layout
 
 ```
-chain/       Hardhat project: contract, canonical.js, verifier.js, baselines, tests, benchmarks, examples/
+chain/       Hardhat project: contract, canonical.js, verifier.js, baselines, tests, benchmarks, examples/, section6/
 tlog/        Go transparency-log baseline (Tessera v1.0.4) and its verifier `sctlog`
 src/slidechain_rev/   Python package: parser, metrics, loader, provenance records, assessment tooling
-scripts/     inference, analysis, audits, checks (see the table above)
+scripts/     inference, analysis, audits, checks (see the table above); section6/ (Section VI)
 analysis/independent_recalculation/   independent recalculation scripts (s01–s11)
 configs/     frozen production config, prompt specs, predeclared analysis configs
-results/     privacy-safe aggregate results (CSV/JSON), figures, final_evidence/ (the verified numbers)
+results/     privacy-safe aggregate results (CSV/JSON), figures, final_evidence/ (the verified numbers), section6/ (Section VI)
 annotations/ sampling manifests, assessment templates and content-free row/pair manifests
 tests/       Python unit tests
 docs/        metric specification, threat model, contract design, generation protocol
 requirements/  Python environments (analysis / embedding / inference)
 ```
 
-`RELEASE_MANIFEST.md` lists what is included, what is withheld, and the decisions that remain open.
+`RELEASE_MANIFEST.md` lists what is included and what is not redistributed.
 
 ## Installation
 
@@ -139,10 +147,11 @@ It prints a JSON summary and exits non-zero if any expectation fails. All record
 
 ```bash
 # from the repository root
-(cd chain && npx hardhat test nodejs)                # 36 tests: contract rules, key binding, verifier completeness,
-                                                     # registrar policy, B1–B4 attack harness
+(cd chain && npx hardhat test nodejs)                # 47 tests: contract rules, key binding, verifier completeness,
+                                                     # registrar policy, B1–B4 attack harness, multi-writer (11)
 (cd tlog && go test ./...)                           # 10 tests: transparency-log verifier
-python3 -m unittest discover -s tests                # 119 tests; some skip without restricted data or numpy/scipy
+python3 -m pytest tests                              # 124 tests; some skip without restricted data or numpy/scipy
+                                                     # (python3 -m unittest discover -s tests runs the same tests)
 ```
 
 **B5 attack harness:**
@@ -165,6 +174,7 @@ python3 scripts/claim_check.py configs/claims_v2_submission_evidence.json claim_
 python3 scripts/claim_check.py configs/claims_v1.json claim_check_v1.json                       # 385 checks; 2 read a withheld file
 python3 scripts/check_reconciliation_numbers.py                                                 # 63 checks
 python3 scripts/check_matched_perf.py                                                           # recomputes B4/B5 trial statistics
+python3 scripts/section6/s6_validate.py                                                         # Section VI invariants
 ```
 
 **Full recalculation** (`analysis/independent_recalculation/`):
@@ -224,6 +234,31 @@ python3 scripts/check_matched_perf.py                                           
 - Gas: 2,301,655,416 for the full history.
 - Projected fees at an illustrative $3,000/ETH: $6,905 at 1 gwei and $207,149 at 30 gwei. **These are projections; no fee was paid.**
 
+## Section VI: auditable semantic change
+
+Section VI asks whether the version history lets an auditor see **which statements changed** between two versions of a subject and **which committed context changed** with them. `results/section6/README.md` maps every file to the claim it supports, and gives the commands.
+
+| File | What it holds |
+|---|---|
+| `chain/section6/version_trace.js` | Trace harness: registers a history on a fresh in-process registry and runs checks T1–T6 on every (version 1, version k) pair, plus whole-registry verifier runs (honest, withheld record, substituted record) |
+| `scripts/section6/s6_alternative_generations.py` | Inventory and semantic differences of the 276 R-low regenerations; per-model image-token counts, R-base vs R-low |
+| `scripts/section6/s6_guarded_semantic_differences.py` | Guarded embedding-matching distances (MPNet, BGE; τ 0.85) for the same pairs |
+| `scripts/section6/s6_build_modality_records.py` | Retrospective versioned records for the modality study, with current and condition-aware commitments |
+| `src/slidechain_rev/effective_input.py` | Proposed condition-aware effective-input commitment (record-builder variant); tests in `tests/test_effective_input.py` |
+| `scripts/section6/s6_merge_traces.py` | Merges the traces with an independent Python diff; per-condition summaries; figure data |
+| `chain/test/multiwriter.test.js` | Multi-writer concurrent-append test (11 checks) |
+| `scripts/section6/s6_validate.py` | Re-checks the invariants below from the files in `results/section6/` |
+| `results/section6/` | `alternative_generation_semantic_differences.csv`, `alternative_generation_inventory.csv`, `image_tokens_by_model.csv`, `version_trace_experiment.csv`, `alternative_generation_summary.json`, `modality_version_trace_summary.csv`, `modality_version_trace_experiment.csv`, `trace_merge_summary.json`, `multiwriter_results.json` and further summaries |
+
+**Headline results:**
+- **R-low regenerations.** 276 Revisions (69 slides × 4 models, 23 lectures) regenerate a slide with the pre-registered low image budget (R-low; recorded as `B2_low`). The model, prompt, decoding and seed are unchanged. Mean image tokens fall from 2,349 to 256 (InternVL3), 1,182 to 299 (Qwen2-VL), 870 to 251 (Qwen3-VL) and 5,913 to 1,156 (LLaVA-OV).
+- **Semantic change.** 260 of 276 change their semantic output. Mean exact Jaccard distance is 0.363 for concepts (227 subjects) and 0.632 for triples (264 subjects), and guarded matching lowers it only to 0.328 and 0.606 (MPNet). A replay of R-base reproduces the original answers byte-identically for all 276.
+- **Traces.** The 822 versions of these subjects were replayed into a fresh registry, and all 546 traces succeed. The on-chain inputs, model and prompt digests do not change, so the image budget is visible only in the record's `derivation` block, which `recordHash` binds.
+- **Modality registrations.** 483 subjects × 4 input conditions were registered retrospectively in an isolated test registry, and all 2,898 traces succeed. Under the current commitments, 966 condition changes are visible through `promptDigest` and 322 only through `codeDigest`. The other 161 (blank image, all LLaVA-OV) are not visible on-chain. The condition-aware effective-input commitment makes all 1,449 visible.
+- **Multiple writers.** Two authorised writers appending to the same parent in the same block: one succeeds and the other reverts (`StaleParent`), so there is no fork. All 11 checks pass, on one operator's local chain.
+
+These traces show *that* the committed context changed and *which* statements changed. They do not establish why the semantics changed, or whether either version is correct.
+
 ## Security assumptions and deployment limitations
 
 - **Local, single operator.** All chain results come from a local Hardhat EDR chain run by one operator, with automine. The chain provides no decentralisation, no independent finality, and no protection against the operator resetting or replacing the chain (A6b). The verifier detects such a reset only with pinned deployment data or receipts.
@@ -235,14 +270,7 @@ python3 scripts/check_matched_perf.py                                           
 
 ## Data availability
 
-**Not distributed:**
-- Lecture slides and transcripts.
-- Raw VLM outputs and the canonical records that embed them.
-- The four evaluator output files.
-- The embedding cache.
-- Model weights.
-
-The course material belongs to the research team and was used under its authorisation. Patient-identifier screening and an inventory of third-party images in the slides have not been completed, so slide content cannot be redistributed.
+**Not redistributed.** Lecture media (slides and transcripts), raw VLM generations (and the canonical records, item sets and embedding cache that embed them) and the evaluator output files are restricted course-derived material. Model weights are not redistributed either.
 
 **Models:** pinned by Hugging Face revision and weight SHA-256 in `configs/production_v2.json`, and subject to their own licences.
 
@@ -250,13 +278,13 @@ The course material belongs to the research team and was used under its authoris
 
 ## Licence
 
-**No licence has been chosen for this repository yet.** The decision is pending with the authors (see `RELEASE_MANIFEST.md`).
-- The Solidity source carries an SPDX MIT identifier from its development. It is left unchanged because any edit changes the compiled code hash pinned by the experiments.
-- Third-party dependencies keep their own licences (npm, Go and Python packages are not vendored).
+MIT (`LICENSE`), © 2026 Md Motaleb Hossen Manik, Md Zabirul Islam and Ge Wang.
+- The Solidity source carries the matching `SPDX-License-Identifier: MIT`.
+- Third-party dependencies keep their own licences (npm, Go and Python packages are not vendored). The models are subject to their own licences.
 
 ## Citation
 
-The manuscript is under review at IEEE Transactions on Multimedia. Citation information (authors, DOI) will be added here and in a `CITATION.cff` file on acceptance.
+Citation information (DOI) for the IEEE Transactions on Multimedia paper will be added here and in a `CITATION.cff` file when it is available.
 
 ## Reproducibility notes
 

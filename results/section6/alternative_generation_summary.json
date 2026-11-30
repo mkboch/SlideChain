@@ -1,0 +1,45 @@
+{
+ "label": "alternative_generation",
+ "verifier": "verifier-2.2.0",
+ "chain": "fresh in-process Hardhat EDR (isolated test registry)",
+ "generated_utc": "2026-11-30T02:16:40.921Z",
+ "subjects": 276,
+ "versions": 822,
+ "checkpoints": {
+  "1": 7,
+  "2": 13,
+  "3": 19
+ },
+ "traces": 546,
+ "trace_success": 546,
+ "per_check": {
+  "T1_semantic_change_recovered": 260,
+  "T3_parent_chain_ok": 546,
+  "T3_direct_parent_ok": 546,
+  "T4_head_at_checkpoint_ok": 546,
+  "T5_served_as_v1_detected": 546,
+  "T5_verify_rejects": 546,
+  "T5_stale_head_claim_detected": 546,
+  "T6_offchain_available_and_consistent": 546
+ },
+ "onchain_fields_changed": {
+  "codeDigest": 546
+ },
+ "verifier_honest": {
+  "ok": true,
+  "complete": true,
+  "versionsChecked": 822,
+  "findings": 0
+ },
+ "verifier_record_withheld": {
+  "ok": false,
+  "complete": true,
+  "finding_types": "content_missing"
+ },
+ "verifier_record_substituted": {
+  "ok": false,
+  "complete": true,
+  "finding_types": "record_hash_mismatch;metadata_contradiction"
+ },
+ "totalVersions": 822
+}

@@ -1,0 +1,91 @@
+{
+ "versions": 276,
+ "subjects": 276,
+ "slides": 69,
+ "lectures": 23,
+ "models": [
+  "InternVL3-14B",
+  "LLaVA-OV-7B",
+  "Qwen2-VL-7B",
+  "Qwen3-VL-4B"
+ ],
+ "by_model": {
+  "InternVL3-14B": 69,
+  "Qwen2-VL-7B": 69,
+  "Qwen3-VL-4B": 69,
+  "LLaVA-OV-7B": 69
+ },
+ "history_patterns": {
+  "Initial-Correction-Revision": 270,
+  "Initial-Revision": 6
+ },
+ "records_rehash_ok": 276,
+ "onchain_readback_ok": 276,
+ "revision_is_head": 276,
+ "digest_changes_vs_initial": {
+  "inputsDigest": 0,
+  "modelDigest": 0,
+  "promptDigest": 0,
+  "codeDigest": 276
+ },
+ "prompt_spec_same": 276,
+ "decoding_same": 276,
+ "session_fields_changed": {
+  "git": 276
+ },
+ "image_tokens_by_model": {
+  "ALL": [
+   2578.5978260869565,
+   490.64130434782606
+  ],
+  "InternVL3-14B": [
+   2348.521739130435,
+   256.0
+  ],
+  "Qwen2-VL-7B": [
+   1182.4347826086957,
+   299.04347826086956
+  ],
+  "Qwen3-VL-4B": [
+   870.4347826086956,
+   251.2173913043478
+  ],
+  "LLaVA-OV-7B": [
+   5913.0,
+   1156.304347826087
+  ]
+ },
+ "replay_control_reproduces": 276,
+ "answer_bytes_changed": 271,
+ "semantic_changed": 260,
+ "summary_all": {
+  "group": "ALL",
+  "n_versions": 276,
+  "n_slides": 69,
+  "n_answer_bytes_changed": 271,
+  "n_semantic_output_changed": 260,
+  "concepts_n_both_eligible": 227,
+  "concepts_n_set_changed": 219,
+  "concepts_n_status_changed": 33,
+  "concepts_mean_jaccard_distance_both_eligible": 0.3629967793838931,
+  "concepts_median_jaccard_distance_both_eligible": 0.3529411764705882,
+  "concepts_mean_token_normalized_distance_both_eligible": 0.35291618254088075,
+  "concepts_total_added": 585,
+  "concepts_total_removed": 649,
+  "concepts_total_unchanged": 1657,
+  "concepts_mean_delta_n_both_eligible": -0.28193832599118945,
+  "triples_n_both_eligible": 264,
+  "triples_n_set_changed": 228,
+  "triples_n_status_changed": 13,
+  "triples_mean_jaccard_distance_both_eligible": 0.6320893163847182,
+  "triples_median_jaccard_distance_both_eligible": 0.75,
+  "triples_mean_token_normalized_distance_both_eligible": 0.623303371318693,
+  "triples_total_added": 959,
+  "triples_total_removed": 941,
+  "triples_total_unchanged": 647,
+  "triples_mean_delta_n_both_eligible": 0.06818181818181818,
+  "triples_predicate_changed_on_same_so": 85,
+  "triples_polarity_changed_on_same_so": 0,
+  "triples_direction_reversed": 13
+ }
+}

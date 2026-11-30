@@ -1,0 +1,70 @@
+{
+ "chain": "fresh in-process Hardhat EDR; all accounts are development accounts controlled by one operator",
+ "source": "chain/test/multiwriter.test.js",
+ "results": [
+  {
+   "scenario": "setup",
+   "step": "r1 registers Initial",
+   "ok": true
+  },
+  {
+   "scenario": "W1",
+   "step": "two authorized writers, same parent, same block",
+   "ok": true,
+   "detail": "same block true; r1 success; r2 reverted; head==winner true; count 2"
+  },
+  {
+   "scenario": "W2",
+   "step": "losing writer re-reads head() and appends",
+   "ok": true
+  },
+  {
+   "scenario": "W3",
+   "step": "unauthorized account appends",
+   "ok": true,
+   "detail": "NotRegistrar"
+  },
+  {
+   "scenario": "W4",
+   "step": "owner revokes r2",
+   "ok": true
+  },
+  {
+   "scenario": "W4",
+   "step": "revoked r2 appends",
+   "ok": true,
+   "detail": "NotRegistrar"
+  },
+  {
+   "scenario": "W7",
+   "step": "non-owner adds a registrar",
+   "ok": true,
+   "detail": "NotOwner"
+  },
+  {
+   "scenario": "W5",
+   "step": "owner adds r3",
+   "ok": true
+  },
+  {
+   "scenario": "W5",
+   "step": "r3 (added by the operator) appends; verifier without policy",
+   "ok": true,
+   "detail": "findings 0"
+  },
+  {
+   "scenario": "W5",
+   "step": "verifier with verifier-held trusted registrars {r1,r2}",
+   "ok": true,
+   "detail": "registrar_not_trusted"
+  },
+  {
+   "scenario": "W6",
+   "step": "batch with one valid and one stale registration",
+   "ok": true,
+   "detail": "StaleParent"
+  }
+ ],
+ "passed": 11,
+ "total": 11
+}

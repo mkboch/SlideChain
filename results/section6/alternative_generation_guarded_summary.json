@@ -1,0 +1,14 @@
+{
+ "concepts_mpnet_mean_guarded_distance_both_eligible": 0.32828210289054743,
+ "concepts_mpnet_n_guarded_distance_zero": 44,
+ "concepts_bge_mean_guarded_distance_both_eligible": 0.2969217089622567,
+ "concepts_bge_n_guarded_distance_zero": 46,
+ "concepts_exact_mean_distance_both_eligible": 0.36299677938546254,
+ "concepts_n_both_eligible": 227,
+ "triples_mpnet_mean_guarded_distance_both_eligible": 0.6058612063832124,
+ "triples_mpnet_n_guarded_distance_zero": 49,
+ "triples_bge_mean_guarded_distance_both_eligible": 0.5802202798192102,
+ "triples_bge_n_guarded_distance_zero": 51,
+ "triples_exact_mean_distance_both_eligible": 0.6320893163871213,
+ "triples_n_both_eligible": 264
+}

@@ -1,0 +1,151 @@
+{
+ "n": 29,
+ "passed": 29,
+ "checks": [
+  {
+   "check": "276 R-low Revisions = 69 slides x 4 models, 23 lectures",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history patterns: 270 Initial-Correction-Revision, 6 Initial-Revision",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "all 276 records re-hash, match the on-chain read-back, and the Revision is the head",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/model/prompt digests identical to Initial in all 276; codeDigest differs in all 276",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "the only session difference vs R-base is the code commit (git)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "replay control (R-base re-run) reproduces the Initial answers byte-identically for all 276",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "image tokens: R-low < R-base for every subject; the non-image part of the input is unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "image_tokens_by_model.csv recomputes from the inventory",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "concepts: added+unchanged = n_revision and removed+unchanged = n_initial (276 rows)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "concepts: exact Jaccard distance recomputes from added/removed/unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "concepts: guarded distance <= exact distance (MPNet and BGE)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "triples: added+unchanged = n_revision and removed+unchanged = n_initial (276 rows)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "triples: exact Jaccard distance recomputes from added/removed/unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "triples: guarded distance <= exact distance (MPNet and BGE)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "260/276 change semantic output; 271/276 change answer bytes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "summary totals equal the per-subject sums",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R-low history replay: 276 subjects, 822 versions; honest verifier ok+complete with 0 findings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "546 history traces, all successful, JS and Python agree on semantic change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "270 Initial->Correction traces show no semantic change; 260 of 276 Initial->Revision traces show change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R-low Revisions: the only changed on-chain commitment field is codeDigest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "2,898 modality traces (2 variants x 483 subjects x 3 later conditions), all successful, JS and Python agree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "current commitments: inputsDigest never changes; visible 966 (image-only + transcript-only, via promptDigest) + 322 (blank image, via codeDigest only) ; invisible 161 (blank image, all LLaVA)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "condition-aware effective-input commitment (extended): inputsDigest changes in all 1,449",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "modality_version_trace_summary.csv recomputes from the per-trace file",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "alternative_generation_summary.json: honest verifier ok+complete; withheld record -> content_missing; substituted record -> record_hash_mismatch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "modality_current_summary.json: honest verifier ok+complete; withheld record -> content_missing; substituted record -> record_hash_mismatch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "modality_extended_summary.json: honest verifier ok+complete; withheld record -> content_missing; substituted record -> record_hash_mismatch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "trace_merge_summary.json: 546/546 and 2,898 traces, JS/Python agreement on all",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "multi-writer concurrent append: 11/11 checks",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+variant,comparison,model,n_pairs,trace_success,condition_change_visible_onchain,inputsDigest_changed,promptDigest_changed,codeDigest_changed,condition_declared_in_committed_record,semantic_output_changed,concepts_n_both_eligible,concepts_mean_exact_distance,triples_n_both_eligible,triples_mean_exact_distance
+current,M_combined -> M_image_only,ALL,483,483,483,0,483,322,483,481,386,0.8375813742,454,0.9442194853
+current,M_combined -> M_image_only,LLaVA-OV-7B,161,161,161,0,161,0,161,161,119,0.8920135902,138,0.9801491081
+current,M_combined -> M_image_only,Qwen2-VL-7B,161,161,161,0,161,161,161,160,110,0.8447071342,158,0.9629811706
+current,M_combined -> M_image_only,Qwen3-VL-4B,161,161,161,0,161,161,161,160,157,0.791331264,158,0.8940762307
+current,M_combined -> M_transcript_only,ALL,483,483,483,0,483,322,483,482,379,0.5730580836,462,0.8831766428
+current,M_combined -> M_transcript_only,LLaVA-OV-7B,161,161,161,0,161,0,161,161,135,0.5468323732,145,0.8981897492
+current,M_combined -> M_transcript_only,Qwen2-VL-7B,161,161,161,0,161,161,161,161,87,0.6128006887,158,0.8758456883
+current,M_combined -> M_transcript_only,Qwen3-VL-4B,161,161,161,0,161,161,161,160,157,0.5735858813,159,0.8767702932
+current,M_combined -> M_blank_image,ALL,483,483,322,0,0,322,483,483,380,0.579066277,455,0.8788491899
+current,M_combined -> M_blank_image,LLaVA-OV-7B,161,161,0,0,0,0,161,161,132,0.5353435937,138,0.894578067
+current,M_combined -> M_blank_image,Qwen2-VL-7B,161,161,161,0,0,161,161,161,91,0.627683074,158,0.8756348031
+current,M_combined -> M_blank_image,Qwen3-VL-4B,161,161,161,0,0,161,161,161,157,0.5876475871,159,0.8683918821
+extended,M_combined -> M_image_only,ALL,483,483,483,483,483,322,483,481,386,0.8375813742,454,0.9442194853
+extended,M_combined -> M_image_only,LLaVA-OV-7B,161,161,161,161,161,0,161,161,119,0.8920135902,138,0.9801491081
+extended,M_combined -> M_image_only,Qwen2-VL-7B,161,161,161,161,161,161,161,160,110,0.8447071342,158,0.9629811706
+extended,M_combined -> M_image_only,Qwen3-VL-4B,161,161,161,161,161,161,161,160,157,0.791331264,158,0.8940762307
+extended,M_combined -> M_transcript_only,ALL,483,483,483,483,483,322,483,482,379,0.5730580836,462,0.8831766428
+extended,M_combined -> M_transcript_only,LLaVA-OV-7B,161,161,161,161,161,0,161,161,135,0.5468323732,145,0.8981897492
+extended,M_combined -> M_transcript_only,Qwen2-VL-7B,161,161,161,161,161,161,161,161,87,0.6128006887,158,0.8758456883
+extended,M_combined -> M_transcript_only,Qwen3-VL-4B,161,161,161,161,161,161,161,160,157,0.5735858813,159,0.8767702932
+extended,M_combined -> M_blank_image,ALL,483,483,483,483,0,322,483,483,380,0.579066277,455,0.8788491899
+extended,M_combined -> M_blank_image,LLaVA-OV-7B,161,161,161,161,0,0,161,161,132,0.5353435937,138,0.894578067
+extended,M_combined -> M_blank_image,Qwen2-VL-7B,161,161,161,161,0,161,161,161,91,0.627683074,158,0.8756348031
+extended,M_combined -> M_blank_image,Qwen3-VL-4B,161,161,161,161,0,161,161,161,157,0.5876475871,159,0.8683918821
